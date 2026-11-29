@@ -168,20 +168,49 @@ public final class RecipeTreeCalculator {
 
 		private TreeNode buildDisplayTree() {
 			Set<String> displayed = new LinkedHashSet<>();
-			return buildNode(root.output().id(), displayed, true);
+			return buildNode(root.output().id(), targetAmount, displayed, true);
 		}
 
-		private TreeNode buildNode(String itemId, Set<String> displayed, boolean rootNode) {
+		private TreeNode buildNode(String itemId, long branchRequired, Set<String> displayed, boolean rootNode) {
 			Entry value = entries.get(itemId);
 			if (value == null) return null;
-			if (!displayed.add(itemId) && !rootNode) return null;
 
 			RecipeSnapshot recipe = rootNode ? root : recipeFor(value);
-			boolean expandable = value.expandable && recipe != null && !recipe.ingredients().isEmpty();
+			boolean hasRecipe = recipe != null && !recipe.ingredients().isEmpty();
+			boolean repeatedReference = !rootNode && !displayed.add(itemId);
+
+			if (repeatedReference) {
+				long localRequired = Math.max(1L, branchRequired);
+				long localBatches = 1L;
+				long localProduced = localRequired;
+				if (hasRecipe) {
+					long outputPerBatch = Math.max(1L, recipe.output() == null ? 1L : recipe.output().count());
+					localBatches = ceilDiv(localRequired, outputPerBatch);
+					localProduced = safeMultiply(localBatches, outputPerBatch);
+				}
+
+				return new TreeNode(
+					itemId,
+					RecipeSnapshotCatalog.itemName(itemId),
+					localRequired,
+					localProduced,
+					localBatches,
+					recipe == null ? null : recipe.key(),
+					recipe == null ? "Base material" : recipe.title(),
+					List.of(),
+					false,
+					cyclicItems.contains(itemId),
+					!hasRecipe
+				);
+			}
+			if (rootNode) displayed.add(itemId);
+
+			boolean expandable = value.expandable && hasRecipe;
 			List<TreeNode> children = new ArrayList<>();
 			if (expandable) {
 				for (IngredientDefinition ingredient : mergeIngredients(recipe.ingredients()).values()) {
-					TreeNode child = buildNode(ingredient.id(), displayed, false);
+					long childBranchRequired = safeMultiply(Math.max(1L, ingredient.count()), Math.max(1L, value.batches));
+					TreeNode child = buildNode(ingredient.id(), childBranchRequired, displayed, false);
 					if (child != null) children.add(child);
 				}
 			}

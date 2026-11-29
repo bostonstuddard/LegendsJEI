@@ -1,12 +1,12 @@
 package com.legendsrpg.jei.client;
 
 import com.legendsrpg.jei.config.LegendsConfig;
-import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
 
 public final class JeiButtonStyle {
 	private JeiButtonStyle() {}
 
-	public static void draw(GuiGraphics graphics, boolean active, boolean hovered, boolean pressed, int x, int y, int width, int height) {
+	public static void draw(GuiGraphicsExtractor graphics, boolean active, boolean hovered, boolean pressed, int x, int y, int width, int height) {
 		ThemePalette palette = ThemePalette.current();
 		if (LegendsConfig.THEME_MINECRAFT.equals(LegendsConfig.get().theme())) {
 			drawMinecraft(graphics, active, hovered, pressed, x, y, width, height, palette);
@@ -36,7 +36,7 @@ public final class JeiButtonStyle {
 	}
 
 	private static void drawMinecraft(
-		GuiGraphics graphics,
+		GuiGraphicsExtractor graphics,
 		boolean active,
 		boolean hovered,
 		boolean pressed,
@@ -59,7 +59,7 @@ public final class JeiButtonStyle {
 		if (hovered && active && !pressed) drawOutline(graphics, x, y, width, height, palette.secondary());
 	}
 
-	public static void drawOutline(GuiGraphics graphics, int x, int y, int width, int height, int color) {
+	public static void drawOutline(GuiGraphicsExtractor graphics, int x, int y, int width, int height, int color) {
 		if (width <= 0 || height <= 0) return;
 		graphics.fill(x, y, x + width, y + 1, color);
 		graphics.fill(x, y + height - 1, x + width, y + height, color);

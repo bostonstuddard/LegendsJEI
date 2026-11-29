@@ -23,7 +23,9 @@ public final class LegendsConfig {
 	public static final String THEME_CRIMSON = "CRIMSON";
 	public static final String THEME_SLATE = "SLATE";
 	public static final String THEME_DARK = "DARK";
+	public static final String THEME_DISCORD_AMOLED = "DISCORD_AMOLED";
 	public static final String THEME_MINECRAFT = "MINECRAFT";
+	public static final String THEME_JEI_CLASSIC = "JEI_CLASSIC";
 	public static final String PAGE_SHOP_FIRST = "SHOP_FIRST";
 	public static final String PAGE_SOURCE_FIRST = "SOURCE_FIRST";
 	public static final String PAGE_ORIGINAL = "ORIGINAL";
@@ -36,6 +38,7 @@ public final class LegendsConfig {
 	private boolean rawRecipesEnabled = true;
 	private boolean abbreviatePinnedAmounts = true;
 	private boolean showJeiButtons = false;
+	private boolean pinLegendsServer = true;
 	private String pinnedHudSide = SIDE_LEFT;
 	private double pinnedHudScale = 0.9D;
 	private String theme = THEME_CRIMSON;
@@ -59,6 +62,7 @@ public final class LegendsConfig {
 	public boolean rawRecipesEnabled() { return rawRecipesEnabled; }
 	public boolean abbreviatePinnedAmounts() { return abbreviatePinnedAmounts; }
 	public boolean showJeiButtons() { return showJeiButtons; }
+	public boolean pinLegendsServer() { return pinLegendsServer; }
 	public String pinnedHudSide() { return pinnedHudSide; }
 	public boolean pinnedHudOnLeft() { return SIDE_LEFT.equals(pinnedHudSide); }
 	public double pinnedHudScale() { return pinnedHudScale; }
@@ -79,7 +83,9 @@ public final class LegendsConfig {
 		return switch (theme) {
 			case THEME_SLATE -> "Dark Slate";
 			case THEME_DARK -> "True Dark";
+			case THEME_DISCORD_AMOLED -> "Discord AMOLED";
 			case THEME_MINECRAFT -> "Minecraft Classic";
+			case THEME_JEI_CLASSIC -> "JEI Classic";
 			default -> "Inventory Crimson";
 		};
 	}
@@ -120,6 +126,15 @@ public final class LegendsConfig {
 		setShowJeiButtons(!showJeiButtons);
 	}
 
+	public void setPinLegendsServer(boolean pinLegendsServer) {
+		this.pinLegendsServer = pinLegendsServer;
+		save();
+	}
+
+	public void togglePinLegendsServer() {
+		setPinLegendsServer(!pinLegendsServer);
+	}
+
 	public void setPinnedHudSide(String pinnedHudSide) {
 		this.pinnedHudSide = normalizeSide(pinnedHudSide);
 		save();
@@ -143,7 +158,9 @@ public final class LegendsConfig {
 		setTheme(switch (theme) {
 			case THEME_CRIMSON -> THEME_SLATE;
 			case THEME_SLATE -> THEME_DARK;
-			case THEME_DARK -> THEME_MINECRAFT;
+			case THEME_DARK -> THEME_DISCORD_AMOLED;
+			case THEME_DISCORD_AMOLED -> THEME_MINECRAFT;
+			case THEME_MINECRAFT -> THEME_JEI_CLASSIC;
 			default -> THEME_CRIMSON;
 		});
 	}
@@ -265,7 +282,9 @@ public final class LegendsConfig {
 		return switch (normalized) {
 			case THEME_SLATE -> THEME_SLATE;
 			case THEME_DARK -> THEME_DARK;
+			case THEME_DISCORD_AMOLED -> THEME_DISCORD_AMOLED;
 			case THEME_MINECRAFT -> THEME_MINECRAFT;
+			case THEME_JEI_CLASSIC -> THEME_JEI_CLASSIC;
 			default -> THEME_CRIMSON;
 		};
 	}

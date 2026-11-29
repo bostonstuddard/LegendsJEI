@@ -1577,81 +1577,6 @@
     "maxStackSize": 64
   },
   {
-    "id": "azalea_clippers",
-    "item": "minecraft:shears",
-    "name": "Azalea Clippers",
-    "nameJson": "{\"text\": \"Azalea Clippers\", \"color\": \"#c84de8\", \"italic\": false, \"bold\": false}",
-    "loreJson": [
-      "[{\"color\": \"gray\", \"bold\": false, \"italic\": false, \"underlined\": false, \"strikethrough\": false, \"obfuscated\": false, \"text\": \"Speed: \"}, {\"color\": \"green\", \"italic\": false, \"text\": \"+5%\"}]",
-      "{\"text\": \" \", \"color\": \"white\", \"italic\": false, \"bold\": false}",
-      "[{\"color\": \"yellow\", \"bold\": false, \"italic\": false, \"underlined\": false, \"strikethrough\": false, \"obfuscated\": false, \"text\": \"Ability: \"}, {\"color\": \"gold\", \"italic\": false, \"text\": \"Clipping Time!\"}]",
-      "{\"color\": \"gray\", \"bold\": false, \"italic\": false, \"underlined\": false, \"strikethrough\": false, \"obfuscated\": false, \"text\": \"Right-Click a Azalea Bush to harvest it!\"}",
-      "{\"text\": \" \", \"color\": \"white\", \"italic\": false, \"bold\": false}",
-      "{\"color\": \"#461EC9\", \"bold\": false, \"italic\": false, \"underlined\": false, \"strikethrough\": false, \"obfuscated\": false, \"text\": \"2.5 Second Cooldown\"}",
-      "{\"text\": \" \", \"color\": \"white\", \"italic\": false, \"bold\": false}",
-      "{\"color\": \"gray\", \"bold\": false, \"italic\": false, \"underlined\": false, \"strikethrough\": false, \"obfuscated\": false, \"text\": \"It's time to go bee-shearing!\"}",
-      "{\"text\": \" \", \"color\": \"white\", \"italic\": false, \"bold\": false}",
-      "[{\"color\": \"dark_red\", \"bold\": false, \"italic\": false, \"underlined\": false, \"strikethrough\": false, \"obfuscated\": false, \"text\": \"❣ \"}, {\"color\": \"red\", \"italic\": false, \"text\": \"Requires \"}, {\"color\": \"dark_green\", \"italic\": false, \"text\": \"Foraging Level 33\"}]",
-      "{\"color\": \"#C84DE8\", \"bold\": true, \"italic\": false, \"underlined\": false, \"strikethrough\": false, \"obfuscated\": false, \"text\": \"EPIC TOOL\"}"
-    ],
-    "modelData": 1.0,
-    "itemModel": null,
-    "tooltipStyle": "lrpg:epic",
-    "rarity": "epic",
-    "itemType": "tool",
-    "requirement": "Foraging Level 33",
-    "researchRequirement": 0,
-    "gameModeRequirement": "",
-    "soulbound": false,
-    "info": [
-      "Rarity: Epic",
-      "Type: Tool",
-      "Requires: Foraging Level 33"
-    ],
-    "headUuid": null,
-    "headTexture": null,
-    "dyeColor": null,
-    "trimMaterial": null,
-    "trimPattern": null,
-    "potionType": null,
-    "glint": false,
-    "maxStackSize": 64
-  },
-  {
-    "id": "azalea_petals",
-    "item": "minecraft:wheat_seeds",
-    "name": "Azalea Petals",
-    "nameJson": "{\"text\": \"Azalea Petals\", \"color\": \"#99ff73\", \"italic\": false, \"bold\": false}",
-    "loreJson": [
-      "{\"color\": \"gray\", \"bold\": false, \"italic\": false, \"underlined\": false, \"strikethrough\": false, \"obfuscated\": false, \"text\": \"A clipping from an azalea bush.\"}",
-      "{\"text\": \" \", \"color\": \"white\", \"italic\": false, \"bold\": false}",
-      "{\"color\": \"#E9E673\", \"bold\": false, \"italic\": false, \"underlined\": false, \"strikethrough\": false, \"obfuscated\": false, \"text\": \"2 Sell Value ⛃\"}",
-      "{\"text\": \" \", \"color\": \"white\", \"italic\": false, \"bold\": false}",
-      "{\"color\": \"#99FF73\", \"bold\": true, \"italic\": false, \"underlined\": false, \"strikethrough\": false, \"obfuscated\": false, \"text\": \"ENCHANTED ITEM\"}"
-    ],
-    "modelData": 1.0,
-    "itemModel": null,
-    "tooltipStyle": "lrpg:enchanted",
-    "rarity": "enchanted",
-    "itemType": "item",
-    "requirement": "",
-    "researchRequirement": 0,
-    "gameModeRequirement": "",
-    "soulbound": false,
-    "info": [
-      "Rarity: Enchanted",
-      "Type: Item"
-    ],
-    "headUuid": null,
-    "headTexture": null,
-    "dyeColor": null,
-    "trimMaterial": null,
-    "trimPattern": null,
-    "potionType": null,
-    "glint": false,
-    "maxStackSize": 64
-  },
-  {
     "id": "bag_with_a_coin",
     "item": "minecraft:player_head",
     "name": "Bag With a Coin",
@@ -1839,40 +1764,6 @@
     "maxStackSize": 64
   },
   {
-    "id": "basic_apiary",
-    "item": "minecraft:honeycomb_block",
-    "name": "Basic Apiary",
-    "nameJson": "{\"text\": \"Basic Apiary\", \"color\": \"#c84de8\", \"italic\": false, \"bold\": false}",
-    "loreJson": [
-      "{\"color\": \"gray\", \"bold\": false, \"italic\": false, \"underlined\": false, \"strikethrough\": false, \"obfuscated\": false, \"text\": \"A shoddy and crudely constructed\"}",
-      "{\"color\": \"gray\", \"bold\": false, \"italic\": false, \"underlined\": false, \"strikethrough\": false, \"obfuscated\": false, \"text\": \"apiary, used to make more\"}",
-      "{\"color\": \"gray\", \"bold\": false, \"italic\": false, \"underlined\": false, \"strikethrough\": false, \"obfuscated\": false, \"text\": \"refined and exquiste apiaries.\"}",
-      "{\"text\": \" \", \"color\": \"white\", \"italic\": false, \"bold\": false}",
-      "{\"color\": \"#C84DE8\", \"bold\": true, \"italic\": false, \"underlined\": false, \"strikethrough\": false, \"obfuscated\": false, \"text\": \"EPIC APIARY\"}"
-    ],
-    "modelData": 1.0,
-    "itemModel": null,
-    "tooltipStyle": "lrpg:epic",
-    "rarity": "epic",
-    "itemType": "apiary",
-    "requirement": "",
-    "researchRequirement": 0,
-    "gameModeRequirement": "",
-    "soulbound": false,
-    "info": [
-      "Rarity: Epic",
-      "Type: Apiary"
-    ],
-    "headUuid": null,
-    "headTexture": null,
-    "dyeColor": null,
-    "trimMaterial": null,
-    "trimPattern": null,
-    "potionType": null,
-    "glint": false,
-    "maxStackSize": 64
-  },
-  {
     "id": "basic_drill",
     "item": "minecraft:golden_pickaxe",
     "name": "Basic Drill",
@@ -1908,38 +1799,6 @@
     "trimPattern": null,
     "potionType": null,
     "glint": true,
-    "maxStackSize": 64
-  },
-  {
-    "id": "beautiful_apiary",
-    "item": "minecraft:honeycomb_block",
-    "name": "Beautiful Apiary",
-    "nameJson": "{\"text\": \"Beautiful Apiary\", \"color\": \"#c84de8\", \"italic\": false, \"bold\": false}",
-    "loreJson": [
-      "{\"color\": \"gray\", \"bold\": false, \"italic\": false, \"underlined\": false, \"strikethrough\": false, \"obfuscated\": false, \"text\": \"An apiary ahead of its time. Check back later?\"}",
-      "{\"text\": \" \", \"color\": \"white\", \"italic\": false, \"bold\": false}",
-      "{\"color\": \"#C84DE8\", \"bold\": true, \"italic\": false, \"underlined\": false, \"strikethrough\": false, \"obfuscated\": false, \"text\": \"EPIC APIARY\"}"
-    ],
-    "modelData": 6.0,
-    "itemModel": null,
-    "tooltipStyle": "lrpg:epic",
-    "rarity": "epic",
-    "itemType": "apiary",
-    "requirement": "",
-    "researchRequirement": 0,
-    "gameModeRequirement": "",
-    "soulbound": false,
-    "info": [
-      "Rarity: Epic",
-      "Type: Apiary"
-    ],
-    "headUuid": null,
-    "headTexture": null,
-    "dyeColor": null,
-    "trimMaterial": null,
-    "trimPattern": null,
-    "potionType": null,
-    "glint": false,
     "maxStackSize": 64
   },
   {
@@ -5495,38 +5354,6 @@
     "maxStackSize": 1
   },
   {
-    "id": "crimson_apiary",
-    "item": "minecraft:honeycomb_block",
-    "name": "Crimson Apiary",
-    "nameJson": "{\"text\": \"Crimson Apiary\", \"color\": \"#c84de8\", \"italic\": false, \"bold\": false}",
-    "loreJson": [
-      "{\"color\": \"gray\", \"bold\": false, \"italic\": false, \"underlined\": false, \"strikethrough\": false, \"obfuscated\": false, \"text\": \"An apiary ahead of its time. Check back later?\"}",
-      "{\"text\": \" \", \"color\": \"white\", \"italic\": false, \"bold\": false}",
-      "{\"color\": \"#C84DE8\", \"bold\": true, \"italic\": false, \"underlined\": false, \"strikethrough\": false, \"obfuscated\": false, \"text\": \"EPIC APIARY\"}"
-    ],
-    "modelData": 7.0,
-    "itemModel": null,
-    "tooltipStyle": "lrpg:epic",
-    "rarity": "epic",
-    "itemType": "apiary",
-    "requirement": "",
-    "researchRequirement": 0,
-    "gameModeRequirement": "",
-    "soulbound": false,
-    "info": [
-      "Rarity: Epic",
-      "Type: Apiary"
-    ],
-    "headUuid": null,
-    "headTexture": null,
-    "dyeColor": null,
-    "trimMaterial": null,
-    "trimPattern": null,
-    "potionType": null,
-    "glint": false,
-    "maxStackSize": 64
-  },
-  {
     "id": "critter_lasso",
     "item": "minecraft:lead",
     "name": "Critter Lasso",
@@ -5604,40 +5431,6 @@
       "Rarity: Rare",
       "Type: Weapon",
       "Requires: Magic Level 14"
-    ],
-    "headUuid": null,
-    "headTexture": null,
-    "dyeColor": null,
-    "trimMaterial": null,
-    "trimPattern": null,
-    "potionType": null,
-    "glint": false,
-    "maxStackSize": 64
-  },
-  {
-    "id": "dandelion_petals",
-    "item": "minecraft:wheat_seeds",
-    "name": "Dandelion Petals",
-    "nameJson": "{\"text\": \"Dandelion Petals\", \"color\": \"#99ff73\", \"italic\": false, \"bold\": false}",
-    "loreJson": [
-      "{\"color\": \"gray\", \"bold\": false, \"italic\": false, \"underlined\": false, \"strikethrough\": false, \"obfuscated\": false, \"text\": \"no lore yet\"}",
-      "{\"text\": \" \", \"color\": \"white\", \"italic\": false, \"bold\": false}",
-      "{\"color\": \"#E9E673\", \"bold\": false, \"italic\": false, \"underlined\": false, \"strikethrough\": false, \"obfuscated\": false, \"text\": \"2 Sell Value ⛃\"}",
-      "{\"text\": \" \", \"color\": \"white\", \"italic\": false, \"bold\": false}",
-      "{\"color\": \"#99FF73\", \"bold\": true, \"italic\": false, \"underlined\": false, \"strikethrough\": false, \"obfuscated\": false, \"text\": \"ENCHANTED ITEM\"}"
-    ],
-    "modelData": 2.0,
-    "itemModel": null,
-    "tooltipStyle": "lrpg:enchanted",
-    "rarity": "enchanted",
-    "itemType": "item",
-    "requirement": "",
-    "researchRequirement": 0,
-    "gameModeRequirement": "",
-    "soulbound": false,
-    "info": [
-      "Rarity: Enchanted",
-      "Type: Item"
     ],
     "headUuid": null,
     "headTexture": null,
@@ -12910,40 +12703,6 @@
     "maxStackSize": 1
   },
   {
-    "id": "honey_jar",
-    "item": "minecraft:honeycomb",
-    "name": "Honey Jar",
-    "nameJson": "{\"text\": \"Honey Jar\", \"color\": \"#c84de8\", \"italic\": false, \"bold\": false}",
-    "loreJson": [
-      "{\"color\": \"gray\", \"bold\": false, \"italic\": false, \"underlined\": false, \"strikethrough\": false, \"obfuscated\": false, \"text\": \"No lore.\"}",
-      "{\"text\": \" \", \"color\": \"white\", \"italic\": false, \"bold\": false}",
-      "{\"color\": \"#E9E673\", \"bold\": false, \"italic\": false, \"underlined\": false, \"strikethrough\": false, \"obfuscated\": false, \"text\": \"1 Sell Value ⛃\"}",
-      "{\"text\": \" \", \"color\": \"white\", \"italic\": false, \"bold\": false}",
-      "{\"color\": \"#C84DE8\", \"bold\": true, \"italic\": false, \"underlined\": false, \"strikethrough\": false, \"obfuscated\": false, \"text\": \"EPIC ITEM\"}"
-    ],
-    "modelData": 1.0,
-    "itemModel": null,
-    "tooltipStyle": "lrpg:epic",
-    "rarity": "epic",
-    "itemType": "item",
-    "requirement": "",
-    "researchRequirement": 0,
-    "gameModeRequirement": "",
-    "soulbound": false,
-    "info": [
-      "Rarity: Epic",
-      "Type: Item"
-    ],
-    "headUuid": null,
-    "headTexture": null,
-    "dyeColor": null,
-    "trimMaterial": null,
-    "trimPattern": null,
-    "potionType": null,
-    "glint": false,
-    "maxStackSize": 64
-  },
-  {
     "id": "ice_bait",
     "item": "minecraft:player_head",
     "name": "Ice Bait",
@@ -17602,41 +17361,6 @@
     "maxStackSize": 64
   },
   {
-    "id": "mystical_apiary",
-    "item": "minecraft:honeycomb_block",
-    "name": "Mystical Apiary",
-    "nameJson": "{\"text\": \"Mystical Apiary\", \"color\": \"#c84de8\", \"italic\": false, \"bold\": false}",
-    "loreJson": [
-      "{\"color\": \"gray\", \"bold\": false, \"italic\": false, \"underlined\": false, \"strikethrough\": false, \"obfuscated\": false, \"text\": \"An apiary made of strange\"}",
-      "{\"color\": \"gray\", \"bold\": false, \"italic\": false, \"underlined\": false, \"strikethrough\": false, \"obfuscated\": false, \"text\": \"materials. Has a weird aura\"}",
-      "{\"color\": \"gray\", \"bold\": false, \"italic\": false, \"underlined\": false, \"strikethrough\": false, \"obfuscated\": false, \"text\": \"to it that attracts unique\"}",
-      "{\"color\": \"gray\", \"bold\": false, \"italic\": false, \"underlined\": false, \"strikethrough\": false, \"obfuscated\": false, \"text\": \"bees of wide varities.\"}",
-      "{\"text\": \" \", \"color\": \"white\", \"italic\": false, \"bold\": false}",
-      "{\"color\": \"#C84DE8\", \"bold\": true, \"italic\": false, \"underlined\": false, \"strikethrough\": false, \"obfuscated\": false, \"text\": \"EPIC APIARY\"}"
-    ],
-    "modelData": 5.0,
-    "itemModel": null,
-    "tooltipStyle": "lrpg:epic",
-    "rarity": "epic",
-    "itemType": "apiary",
-    "requirement": "",
-    "researchRequirement": 0,
-    "gameModeRequirement": "",
-    "soulbound": false,
-    "info": [
-      "Rarity: Epic",
-      "Type: Apiary"
-    ],
-    "headUuid": null,
-    "headTexture": null,
-    "dyeColor": null,
-    "trimMaterial": null,
-    "trimPattern": null,
-    "potionType": null,
-    "glint": false,
-    "maxStackSize": 64
-  },
-  {
     "id": "mythrons_deciphered_clue",
     "item": "minecraft:book",
     "name": "Mythron's Deciphered Clue",
@@ -18127,40 +17851,6 @@
     "info": [
       "Rarity: Unique",
       "Binding: Soulbound"
-    ],
-    "headUuid": null,
-    "headTexture": null,
-    "dyeColor": null,
-    "trimMaterial": null,
-    "trimPattern": null,
-    "potionType": null,
-    "glint": false,
-    "maxStackSize": 64
-  },
-  {
-    "id": "oozing_apiary",
-    "item": "minecraft:honeycomb_block",
-    "name": "Oozing Apiary",
-    "nameJson": "{\"text\": \"Oozing Apiary\", \"color\": \"#c84de8\", \"italic\": false, \"bold\": false}",
-    "loreJson": [
-      "{\"color\": \"gray\", \"bold\": false, \"italic\": false, \"underlined\": false, \"strikethrough\": false, \"obfuscated\": false, \"text\": \"An apiary made of such fine\"}",
-      "{\"color\": \"gray\", \"bold\": false, \"italic\": false, \"underlined\": false, \"strikethrough\": false, \"obfuscated\": false, \"text\": \"materials the bees dance\"}",
-      "{\"color\": \"gray\", \"bold\": false, \"italic\": false, \"underlined\": false, \"strikethrough\": false, \"obfuscated\": false, \"text\": \"for joy inside!\"}",
-      "{\"text\": \" \", \"color\": \"white\", \"italic\": false, \"bold\": false}",
-      "{\"color\": \"#C84DE8\", \"bold\": true, \"italic\": false, \"underlined\": false, \"strikethrough\": false, \"obfuscated\": false, \"text\": \"EPIC APIARY\"}"
-    ],
-    "modelData": 4.0,
-    "itemModel": null,
-    "tooltipStyle": "lrpg:epic",
-    "rarity": "epic",
-    "itemType": "apiary",
-    "requirement": "",
-    "researchRequirement": 0,
-    "gameModeRequirement": "",
-    "soulbound": false,
-    "info": [
-      "Rarity: Epic",
-      "Type: Apiary"
     ],
     "headUuid": null,
     "headTexture": null,
@@ -19736,40 +19426,6 @@
     "info": [
       "Rarity: Common",
       "Type: Weapon"
-    ],
-    "headUuid": null,
-    "headTexture": null,
-    "dyeColor": null,
-    "trimMaterial": null,
-    "trimPattern": null,
-    "potionType": null,
-    "glint": false,
-    "maxStackSize": 64
-  },
-  {
-    "id": "poppy_petals",
-    "item": "minecraft:wheat_seeds",
-    "name": "Poppy Petals",
-    "nameJson": "{\"text\": \"Poppy Petals\", \"color\": \"#99ff73\", \"italic\": false, \"bold\": false}",
-    "loreJson": [
-      "{\"color\": \"gray\", \"bold\": false, \"italic\": false, \"underlined\": false, \"strikethrough\": false, \"obfuscated\": false, \"text\": \"no lore yet\"}",
-      "{\"text\": \" \", \"color\": \"white\", \"italic\": false, \"bold\": false}",
-      "{\"color\": \"#E9E673\", \"bold\": false, \"italic\": false, \"underlined\": false, \"strikethrough\": false, \"obfuscated\": false, \"text\": \"2 Sell Value ⛃\"}",
-      "{\"text\": \" \", \"color\": \"white\", \"italic\": false, \"bold\": false}",
-      "{\"color\": \"#99FF73\", \"bold\": true, \"italic\": false, \"underlined\": false, \"strikethrough\": false, \"obfuscated\": false, \"text\": \"ENCHANTED ITEM\"}"
-    ],
-    "modelData": 3.0,
-    "itemModel": null,
-    "tooltipStyle": "lrpg:enchanted",
-    "rarity": "enchanted",
-    "itemType": "item",
-    "requirement": "",
-    "researchRequirement": 0,
-    "gameModeRequirement": "",
-    "soulbound": false,
-    "info": [
-      "Rarity: Enchanted",
-      "Type: Item"
     ],
     "headUuid": null,
     "headTexture": null,
@@ -22180,40 +21836,6 @@
     "maxStackSize": 64
   },
   {
-    "id": "reinforced_apiary",
-    "item": "minecraft:honeycomb_block",
-    "name": "Reinforced Apiary",
-    "nameJson": "{\"text\": \"Reinforced Apiary\", \"color\": \"#c84de8\", \"italic\": false, \"bold\": false}",
-    "loreJson": [
-      "{\"color\": \"gray\", \"bold\": false, \"italic\": false, \"underlined\": false, \"strikethrough\": false, \"obfuscated\": false, \"text\": \"A finely constructed apiary.\"}",
-      "{\"color\": \"gray\", \"bold\": false, \"italic\": false, \"underlined\": false, \"strikethrough\": false, \"obfuscated\": false, \"text\": \"Capable of breeding\"}",
-      "{\"color\": \"gray\", \"bold\": false, \"italic\": false, \"underlined\": false, \"strikethrough\": false, \"obfuscated\": false, \"text\": \"strong and unique bees.\"}",
-      "{\"text\": \" \", \"color\": \"white\", \"italic\": false, \"bold\": false}",
-      "{\"color\": \"#C84DE8\", \"bold\": true, \"italic\": false, \"underlined\": false, \"strikethrough\": false, \"obfuscated\": false, \"text\": \"EPIC APIARY\"}"
-    ],
-    "modelData": 3.0,
-    "itemModel": null,
-    "tooltipStyle": "lrpg:epic",
-    "rarity": "epic",
-    "itemType": "apiary",
-    "requirement": "",
-    "researchRequirement": 0,
-    "gameModeRequirement": "",
-    "soulbound": false,
-    "info": [
-      "Rarity: Epic",
-      "Type: Apiary"
-    ],
-    "headUuid": null,
-    "headTexture": null,
-    "dyeColor": null,
-    "trimMaterial": null,
-    "trimPattern": null,
-    "potionType": null,
-    "glint": false,
-    "maxStackSize": 64
-  },
-  {
     "id": "rekindled_shortbow",
     "item": "minecraft:bow",
     "name": "Rekindled Shortbow",
@@ -23071,9 +22693,9 @@
       "Rarity: Mythical",
       "Type: Item",
       "Binding: Soulbound",
-      "Obtained from: Noblequeen Shop",
+      "Obtained from: Noblequeen Shop — 1,000,000 Coins + Broken Royal Gold",
       "Use: Elevator upgrade",
-      "Use: 5 required to complete the Shattered Locket"
+      "Use: 5 required to charge the Shattered Locket"
     ],
     "headUuid": null,
     "headTexture": null,
@@ -24371,40 +23993,6 @@
       "Rarity: Common",
       "Type: Weapon",
       "Binding: Soulbound"
-    ],
-    "headUuid": null,
-    "headTexture": null,
-    "dyeColor": null,
-    "trimMaterial": null,
-    "trimPattern": null,
-    "potionType": null,
-    "glint": false,
-    "maxStackSize": 64
-  },
-  {
-    "id": "spruce_apiary",
-    "item": "minecraft:honeycomb_block",
-    "name": "Spruce Apiary",
-    "nameJson": "{\"text\": \"Spruce Apiary\", \"color\": \"#c84de8\", \"italic\": false, \"bold\": false}",
-    "loreJson": [
-      "{\"color\": \"gray\", \"bold\": false, \"italic\": false, \"underlined\": false, \"strikethrough\": false, \"obfuscated\": false, \"text\": \"Your first real apiary!\"}",
-      "{\"color\": \"gray\", \"bold\": false, \"italic\": false, \"underlined\": false, \"strikethrough\": false, \"obfuscated\": false, \"text\": \"Time to get to bee\"}",
-      "{\"color\": \"gray\", \"bold\": false, \"italic\": false, \"underlined\": false, \"strikethrough\": false, \"obfuscated\": false, \"text\": \"breeding and producing!\"}",
-      "{\"text\": \" \", \"color\": \"white\", \"italic\": false, \"bold\": false}",
-      "{\"color\": \"#C84DE8\", \"bold\": true, \"italic\": false, \"underlined\": false, \"strikethrough\": false, \"obfuscated\": false, \"text\": \"EPIC APIARY\"}"
-    ],
-    "modelData": 2.0,
-    "itemModel": null,
-    "tooltipStyle": "lrpg:epic",
-    "rarity": "epic",
-    "itemType": "apiary",
-    "requirement": "",
-    "researchRequirement": 0,
-    "gameModeRequirement": "",
-    "soulbound": false,
-    "info": [
-      "Rarity: Epic",
-      "Type: Apiary"
     ],
     "headUuid": null,
     "headTexture": null,

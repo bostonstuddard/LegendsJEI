@@ -4,6 +4,7 @@ import com.legendsrpg.jei.data.IngredientDefinition;
 import com.legendsrpg.jei.data.ItemStackFactory;
 import com.legendsrpg.jei.data.OreForgeRecipeData;
 import com.legendsrpg.jei.data.RecipeSnapshot;
+import com.legendsrpg.jei.data.RecipeSnapshotCatalog;
 import mezz.jei.api.gui.builder.IRecipeLayoutBuilder;
 import mezz.jei.api.gui.builder.ITooltipBuilder;
 import mezz.jei.api.gui.drawable.IDrawable;
@@ -17,7 +18,7 @@ import mezz.jei.api.recipe.category.IRecipeCategory;
 import mezz.jei.api.recipe.types.IRecipeType;
 import net.minecraft.ChatFormatting;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.navigation.ScreenRectangle;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
@@ -118,10 +119,10 @@ public final class OreForgeCategory implements IRecipeCategory<OreForgeRecipeDat
 	}
 
 	@Override
-	public void draw(OreForgeRecipeData recipe, IRecipeSlotsView slots, GuiGraphics graphics, double mouseX, double mouseY) {
+	public void draw(OreForgeRecipeData recipe, IRecipeSlotsView slots, GuiGraphicsExtractor graphics, double mouseX, double mouseY) {
 		CategoryUi.drawPanel(graphics, HEIGHT, ACCENT, "forge");
 		var font = Minecraft.getInstance().font;
-		graphics.drawString(font, "Forge Level", 10, 39, 0xffd9b28a, false);
+		graphics.text(font, "Forge Level", 10, 39, 0xffd9b28a, false);
 		for (int tier = 1; tier <= 7; tier++) {
 			int x = tierX(tier);
 			boolean selected = tier == selectedTier;
@@ -129,17 +130,17 @@ public final class OreForgeCategory implements IRecipeCategory<OreForgeRecipeDat
 			int fill = selected ? 0xffa84b31 : (usable ? 0xff183347 : 0xff251b24);
 			int outline = selected ? 0xffffb061 : (usable ? 0xff4e87a6 : 0xff744052);
 			graphics.fill(x, TIER_Y, x + TIER_WIDTH, TIER_Y + 18, fill);
-			graphics.renderOutline(x, TIER_Y, TIER_WIDTH, 18, outline);
-			graphics.drawCenteredString(font, Integer.toString(tier), x + TIER_WIDTH / 2, TIER_Y + 5, selected ? 0xffffffff : 0xffb8cad8);
+			graphics.outline(x, TIER_Y, TIER_WIDTH, 18, outline);
+			graphics.centeredText(font, Integer.toString(tier), x + TIER_WIDTH / 2, TIER_Y + 5, selected ? 0xffffffff : 0xffb8cad8);
 		}
-		graphics.drawString(font, "Ore", 25, 76, 0xff8fa3b5, false);
-		graphics.drawString(font, "Fuel", 55, 76, 0xff8fa3b5, false);
-		graphics.drawString(font, "Output", 136, 76, 0xff8fa3b5, false);
+		graphics.text(font, "Ore", 25, 76, 0xff8fa3b5, false);
+		graphics.text(font, "Fuel", 55, 76, 0xff8fa3b5, false);
+		graphics.text(font, "Output", 136, 76, 0xff8fa3b5, false);
 		CategoryUi.drawArrow(graphics, 100, 90, 0xffc6a183);
 
 		String details = CategoryUi.compactAmount(recipe.amountAt(selectedTier)) + "x • " + recipe.minutesAt(selectedTier) + "m • "
 			+ CategoryUi.compactAmount(recipe.smithingXpAt(selectedTier)) + " XP";
-		graphics.drawCenteredString(font, CategoryUi.fit(details, 164), CategoryUi.WIDTH / 2, 118, 0xff8ee6c2);
+		graphics.centeredText(font, CategoryUi.fit(details, 164), CategoryUi.WIDTH / 2, 118, 0xff8ee6c2);
 		CategoryUi.drawActionButtons(graphics, snapshot(recipe), mouseX, mouseY, ACCENT);
 	}
 
@@ -175,17 +176,7 @@ public final class OreForgeCategory implements IRecipeCategory<OreForgeRecipeDat
 	}
 
 	private static RecipeSnapshot snapshot(OreForgeRecipeData recipe) {
-		int amount = recipe.amountAt(selectedTier);
-		return new RecipeSnapshot(
-			"ore_forge/" + recipe.id() + "/tier_" + selectedTier,
-			CategoryUi.itemName(recipe.ingotId()) + " — Forge Level " + selectedTier,
-			List.of(
-				new IngredientDefinition(recipe.oreId(), amount, null),
-				new IngredientDefinition("enchanted_coal_block", recipe.coalCost(), null)
-			),
-			new IngredientDefinition(recipe.ingotId(), amount, null),
-			List.of(recipe.minutesAt(selectedTier) + " minutes", CategoryUi.exactAmount(recipe.smithingXpAt(selectedTier)) + " Smithing XP")
-		);
+		return RecipeSnapshotCatalog.get().byKey("ore_forge/" + recipe.id() + "/tier_" + selectedTier);
 	}
 
 	private static int tierX(int tier) { return TIER_X + (tier - 1) * (TIER_WIDTH + TIER_GAP); }

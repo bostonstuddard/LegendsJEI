@@ -74,6 +74,9 @@ public final class ItemStackFactory {
 
 	public static ItemStack createIngredient(IngredientDefinition ingredient) {
 		ItemStack stack = create(ingredient.id(), ingredient.count());
+		if (AddonData.get().item(ingredient.id()) != null) {
+			return stack;
+		}
 		if (ingredient.label() == null || ingredient.label().isBlank()) {
 			return stack;
 		}
@@ -230,6 +233,22 @@ public final class ItemStackFactory {
 		return customItemId(stack) != null;
 	}
 
+	public static ItemStack canonicalBookmarkStack(ItemStack stack) {
+		String id = customItemId(stack);
+		if (id == null || AddonData.get().item(id) == null) return ItemStack.EMPTY;
+		return create(id, 1);
+	}
+
+	public static boolean isUnbookmarkableGuiElement(ItemStack stack) {
+		if (!canonicalBookmarkStack(stack).isEmpty()) return false;
+		return stack.has(DataComponents.CUSTOM_NAME)
+			|| stack.has(DataComponents.LORE)
+			|| stack.has(DataComponents.CUSTOM_MODEL_DATA)
+			|| stack.has(DataComponents.ITEM_MODEL)
+			|| stack.has(DataComponents.TOOLTIP_STYLE)
+			|| stack.has(DataComponents.CUSTOM_DATA);
+	}
+
 	private static String findString(CompoundTag tag, String key, int depth) {
 		if (depth > 4) {
 			return null;
@@ -341,7 +360,10 @@ public final class ItemStackFactory {
 
 	private static Item resolve(String id) {
 		try {
-			Identifier identifier = Identifier.parse(id);
+			String compatibleId = "minecraft:chain".equals(id) || "chain".equals(id)
+				? "minecraft:iron_chain"
+				: id;
+			Identifier identifier = Identifier.parse(compatibleId);
 			return BuiltInRegistries.ITEM.get(identifier)
 				.map(reference -> reference.value())
 				.orElse(Items.BARRIER);

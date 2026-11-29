@@ -17,22 +17,55 @@ import mezz.jei.api.recipe.IRecipeManager;
 import mezz.jei.api.recipe.category.IRecipeCategory;
 import mezz.jei.api.recipe.types.IRecipeType;
 
+import java.lang.ref.WeakReference;
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.List;
 
 public final class FavoriteRecipeIndex {
+	private static final int PRIORITY_CACHE_LIMIT = 48;
+	private static final List<PrioritizedCache> PRIORITY_CACHE = new ArrayList<>();
+
 	private FavoriteRecipeIndex() {}
 
 	public static List<?> prioritize(List<?> recipes) {
-		if (recipes == null || recipes.size() < 2 || LegendsConfig.get().favoriteCount() == 0) {
+		LegendsConfig config = LegendsConfig.get();
+		if (recipes == null || recipes.size() < 2 || config.favoriteCount() == 0) {
 			if (recipes != null && !recipes.isEmpty()) applyVariant(recipes.get(0));
 			return recipes;
 		}
+
+		List<String> favoriteKeys = config.favoriteRecipeKeys();
+		List<?> cached = cachedPriority(recipes, favoriteKeys);
+		if (cached != null) {
+			if (!cached.isEmpty()) applyVariant(cached.get(0));
+			return cached;
+		}
+
 		List<Object> sorted = new ArrayList<>(recipes);
 		sorted.sort(Comparator.comparingInt(FavoriteRecipeIndex::rank).reversed());
-		if (!sorted.isEmpty()) applyVariant(sorted.get(0));
-		return List.copyOf(sorted);
+		List<?> result = List.copyOf(sorted);
+		cachePriority(recipes, favoriteKeys, result);
+		if (!result.isEmpty()) applyVariant(result.get(0));
+		return result;
+	}
+
+	private static synchronized List<?> cachedPriority(List<?> recipes, List<String> favoriteKeys) {
+		for (int index = PRIORITY_CACHE.size() - 1; index >= 0; index--) {
+			PrioritizedCache entry = PRIORITY_CACHE.get(index);
+			List<?> source = entry.source().get();
+			if (source == null) {
+				PRIORITY_CACHE.remove(index);
+				continue;
+			}
+			if (source == recipes && entry.favoriteKeys() == favoriteKeys) return entry.result();
+		}
+		return null;
+	}
+
+	private static synchronized void cachePriority(List<?> recipes, List<String> favoriteKeys, List<?> result) {
+		PRIORITY_CACHE.add(new PrioritizedCache(new WeakReference<>(recipes), favoriteKeys, result));
+		while (PRIORITY_CACHE.size() > PRIORITY_CACHE_LIMIT) PRIORITY_CACHE.remove(0);
 	}
 
 	public static int categoryRank(IRecipeManager manager, IFocusGroup focuses, IRecipeCategory<?> category) {
@@ -46,14 +79,22 @@ public final class FavoriteRecipeIndex {
 	}
 
 	private static String favoriteCategoryPath(IRecipeCategory<?> category) {
-		String path = category.getRecipeType().getUid().getPath();
+		String path = categoryPath(category);
 		if (path.startsWith("shop/")) return path;
 		return switch (path) {
 			case "raw_materials" -> "raw";
 			case "mining_research" -> "research";
+			case "expert_items" -> "item";
 			case "item_info" -> "item";
 			default -> path;
 		};
+	}
+
+	private static String categoryPath(IRecipeCategory<?> category) {
+		Object uid = category.getRecipeType().getUid();
+		String value = String.valueOf(uid);
+		int separator = value.indexOf(':');
+		return separator >= 0 && separator + 1 < value.length() ? value.substring(separator + 1) : value;
 	}
 
 	@SuppressWarnings({"rawtypes", "unchecked"})
@@ -68,11 +109,13 @@ public final class FavoriteRecipeIndex {
 	}
 
 	public static int defaultCategoryPriority(IRecipeCategory<?> category) {
-		String path = category.getRecipeType().getUid().getPath();
+		String path = categoryPath(category);
 		String preference = LegendsConfig.get().defaultRecipePage();
 		if (LegendsConfig.PAGE_ORIGINAL.equals(preference)) return 0;
 		if (path.startsWith("shop/")) return LegendsConfig.PAGE_SHOP_FIRST.equals(preference) ? 0 : 1;
 		if (path.equals("source")) return LegendsConfig.PAGE_SOURCE_FIRST.equals(preference) ? 0 : 1;
+		if (path.equals("expert_items")) return 1;
+		if (path.equals("raw_materials")) return 90;
 		if (path.equals("item_info")) return 100;
 		if (path.equals("mob_drop") || path.equals("mining_treasure")) return 3;
 		return 2;
@@ -123,4 +166,7 @@ public final class FavoriteRecipeIndex {
 	private static String sanitize(String id) {
 		return id.toLowerCase().replaceAll("[^a-z0-9/._-]", "_");
 	}
+
+	private record PrioritizedCache(WeakReference<List<?>> source, List<String> favoriteKeys, List<?> result) {}
 }
+

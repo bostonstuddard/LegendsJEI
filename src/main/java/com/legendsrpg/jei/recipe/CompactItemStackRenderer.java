@@ -7,7 +7,7 @@ import mezz.jei.api.ingredients.IIngredientRenderer;
 import net.minecraft.ChatFormatting;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.Font;
-import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.TooltipFlag;
@@ -35,7 +35,7 @@ public final class CompactItemStackRenderer implements IIngredientRenderer<ItemS
 	}
 
 	@Override
-	public void render(GuiGraphics graphics, ItemStack stack) {
+	public void render(GuiGraphicsExtractor graphics, ItemStack stack) {
 		int count = stack.getCount();
 		if (!CategoryUi.isCompactAmount(count)) {
 			delegate.render(graphics, stack);
@@ -49,7 +49,7 @@ public final class CompactItemStackRenderer implements IIngredientRenderer<ItemS
 		String amount = CategoryUi.compactAmount(count);
 		Font font = delegate.getFontRenderer(Minecraft.getInstance(), visual);
 		int x = Math.max(0, 17 - font.width(amount));
-		graphics.drawString(font, amount, x, 9, 0xffffffff, true);
+		graphics.text(font, amount, x, 9, 0xffffffff, true);
 	}
 
 	@Override

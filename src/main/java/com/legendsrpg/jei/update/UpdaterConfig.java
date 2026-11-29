@@ -8,6 +8,8 @@ import net.fabricmc.loader.api.FabricLoader;
 import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
+import java.util.LinkedHashSet;
+import java.util.List;
 import java.util.Locale;
 
 public final class UpdaterConfig {
@@ -34,10 +36,29 @@ public final class UpdaterConfig {
 	public String channel() { return CHANNEL_DEV.equals(channel) ? CHANNEL_DEV : CHANNEL_STABLE; }
 	public String channelDisplayName() { return CHANNEL_DEV.equals(channel()) ? "Development" : "Stable"; }
 
+	public String stableManifestUrl() {
+		return normalizedManifestUrl(stableManifestUrl, DEFAULT_STABLE_MANIFEST_URL);
+	}
+
+	public String devManifestUrl() {
+		return normalizedManifestUrl(devManifestUrl, DEFAULT_DEV_MANIFEST_URL);
+	}
+
+	/**
+	 * Stable users only check the stable manifest. Development users check stable first and then
+	 * development, allowing a newer full release to beat an older development build.
+	 */
+	public List<String> manifestUrls() {
+		LinkedHashSet<String> urls = new LinkedHashSet<>();
+		urls.add(stableManifestUrl());
+		if (CHANNEL_DEV.equals(channel())) urls.add(devManifestUrl());
+		urls.removeIf(String::isBlank);
+		return List.copyOf(urls);
+	}
+
+	/** Kept for compatibility with older callers and configs. */
 	public String manifestUrl() {
-		String value = CHANNEL_DEV.equals(channel()) ? devManifestUrl : stableManifestUrl;
-		value = value == null ? "" : value.trim();
-		return value.isBlank() ? (CHANNEL_DEV.equals(channel()) ? DEFAULT_DEV_MANIFEST_URL : DEFAULT_STABLE_MANIFEST_URL) : value;
+		return CHANNEL_DEV.equals(channel()) ? devManifestUrl() : stableManifestUrl();
 	}
 
 	public void toggleChannel() {
@@ -54,6 +75,11 @@ public final class UpdaterConfig {
 		if (stableManifestUrl == null || stableManifestUrl.isBlank()) stableManifestUrl = DEFAULT_STABLE_MANIFEST_URL;
 		if (devManifestUrl == null || devManifestUrl.isBlank()) devManifestUrl = DEFAULT_DEV_MANIFEST_URL;
 		manifestUrl = stableManifestUrl;
+	}
+
+	private static String normalizedManifestUrl(String value, String fallback) {
+		String normalized = value == null ? "" : value.trim();
+		return normalized.isBlank() ? fallback : normalized;
 	}
 
 	private static UpdaterConfig load() {

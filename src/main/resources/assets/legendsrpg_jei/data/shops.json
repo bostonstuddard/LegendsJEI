@@ -781,68 +781,6 @@
     }
   },
   {
-    "id": "kimi_basic_apiary_1130",
-    "sourceKey": "kimi",
-    "source": "Kimi",
-    "costText": "64x Spruce Singularity\n48x Dark Oak Singularity",
-    "inputs": [
-      {
-        "id": "spruce_singularity",
-        "count": 64
-      },
-      {
-        "id": "dark_oak_singularity",
-        "count": 48
-      }
-    ],
-    "anyOf": false,
-    "unresolved": [],
-    "shopRequirements": [],
-    "tradeRequirements": [],
-    "researchLevel": 0,
-    "output": {
-      "id": "basic_apiary",
-      "count": 1
-    }
-  },
-  {
-    "id": "kimi_spruce_apiary_1134",
-    "sourceKey": "kimi",
-    "source": "Kimi",
-    "costText": "1x Basic Apiary\n8x Spruce Bark\n64x Dark Oak Singularity\n64x Azalea Petals\n64x Block of Steel",
-    "inputs": [
-      {
-        "id": "basic_apiary",
-        "count": 1
-      },
-      {
-        "id": "spruce_bark",
-        "count": 8
-      },
-      {
-        "id": "dark_oak_singularity",
-        "count": 64
-      },
-      {
-        "id": "azalea_petals",
-        "count": 64
-      },
-      {
-        "id": "block_of_steel",
-        "count": 64
-      }
-    ],
-    "anyOf": false,
-    "unresolved": [],
-    "shopRequirements": [],
-    "tradeRequirements": [],
-    "researchLevel": 0,
-    "output": {
-      "id": "spruce_apiary",
-      "count": 1
-    }
-  },
-  {
     "id": "costen_guard_corrupt_helmet_7",
     "sourceKey": "costen_guard",
     "source": "Costen Guard",
@@ -12916,19 +12854,19 @@
     "id": "shady_guy_red_research_pack_38",
     "sourceKey": "shady_guy",
     "source": "Shady Guy",
-    "costText": "1x Enchanted Hardened Stone\n1x Gemstone Ingot\n1x Pure Redstone",
+    "costText": "2x Enchanted Hardened Stone\n8x Gemstone Ingot\n8x Pure Redstone",
     "inputs": [
       {
         "id": "enchanted_hardened_stone",
-        "count": 1
+        "count": 2
       },
       {
         "id": "gemstone_ingot",
-        "count": 1
+        "count": 8
       },
       {
         "id": "pure_redstone",
-        "count": 1
+        "count": 8
       }
     ],
     "anyOf": false,
@@ -14208,50 +14146,6 @@
     "output": {
       "id": "arachnid_eye",
       "count": 4
-    }
-  },
-  {
-    "id": "the_hunt_developers_scroll_13",
-    "sourceKey": "the_hunt",
-    "source": "The Hunt",
-    "costText": "10,000 Coins",
-    "inputs": [
-      {
-        "id": "minecraft:gold_nugget",
-        "count": 1,
-        "label": "10,000 Coins"
-      }
-    ],
-    "anyOf": false,
-    "unresolved": [],
-    "shopRequirements": [],
-    "tradeRequirements": [],
-    "researchLevel": 0,
-    "output": {
-      "id": "developers_scroll",
-      "count": 1
-    }
-  },
-  {
-    "id": "the_hunt_the_hunt_ii_shard_18",
-    "sourceKey": "the_hunt",
-    "source": "The Hunt",
-    "costText": "250,000 Coins",
-    "inputs": [
-      {
-        "id": "minecraft:gold_nugget",
-        "count": 1,
-        "label": "250,000 Coins"
-      }
-    ],
-    "anyOf": false,
-    "unresolved": [],
-    "shopRequirements": [],
-    "tradeRequirements": [],
-    "researchLevel": 0,
-    "output": {
-      "id": "the_hunt_ii_shard",
-      "count": 1
     }
   },
   {

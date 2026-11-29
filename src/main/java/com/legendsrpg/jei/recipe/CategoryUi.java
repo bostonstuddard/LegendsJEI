@@ -11,7 +11,7 @@ import mezz.jei.api.gui.inputs.IJeiGuiEventListener;
 import mezz.jei.api.gui.widgets.IRecipeExtrasBuilder;
 import net.minecraft.ChatFormatting;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.navigation.ScreenRectangle;
 import net.minecraft.network.chat.Component;
 
@@ -36,11 +36,11 @@ final class CategoryUi {
 
 	private CategoryUi() {}
 
-	static void drawPanel(GuiGraphics graphics, int height, int accent) {
+	static void drawPanel(GuiGraphicsExtractor graphics, int height, int accent) {
 		drawPanel(graphics, height, accent, "default");
 	}
 
-	static void drawPanel(GuiGraphics graphics, int height, int accent, String theme) {
+	static void drawPanel(GuiGraphicsExtractor graphics, int height, int accent, String theme) {
 		ThemePalette palette = ThemePalette.current();
 		graphics.fill(0, 0, WIDTH, height, palette.panel());
 		graphics.fill(2, 2, WIDTH - 2, HEADER_HEIGHT, palette.header());
@@ -134,7 +134,7 @@ final class CategoryUi {
 		};
 	}
 
-	static void drawActionButtons(GuiGraphics graphics, RecipeSnapshot snapshot, double mouseX, double mouseY, int accent) {
+	static void drawActionButtons(GuiGraphicsExtractor graphics, RecipeSnapshot snapshot, double mouseX, double mouseY, int accent) {
 		boolean favorite = RecipeActionManager.isFavorite(snapshot.key());
 		boolean pinned = RecipeActionManager.isPinned(snapshot.key());
 		drawActionButton(graphics, FAVORITE_X, mouseX, mouseY, favorite, accent);
@@ -145,7 +145,7 @@ final class CategoryUi {
 		drawInfo(graphics, INFO_X, ThemePalette.current().text());
 	}
 
-	private static void drawActionButton(GuiGraphics graphics, int x, double mouseX, double mouseY, boolean active, int accent) {
+	private static void drawActionButton(GuiGraphicsExtractor graphics, int x, double mouseX, double mouseY, boolean active, int accent) {
 		ThemePalette palette = ThemePalette.current();
 		boolean hovered = isHovered(x, mouseX, mouseY);
 		int fill = active ? palette.divider() : (hovered ? palette.slotOutline() : palette.slot());
@@ -154,7 +154,7 @@ final class CategoryUi {
 		drawOutline(graphics, x, ACTION_Y, ACTION_SIZE, ACTION_SIZE, outline);
 	}
 
-	private static void drawStar(GuiGraphics graphics, int x, int color) {
+	private static void drawStar(GuiGraphicsExtractor graphics, int x, int color) {
 		int centerX = x + ACTION_SIZE / 2;
 		int centerY = ACTION_Y + ACTION_SIZE / 2;
 		graphics.fill(centerX - 1, ACTION_Y + 3, centerX + 1, ACTION_Y + 13, color);
@@ -166,14 +166,14 @@ final class CategoryUi {
 		graphics.fill(x + 10, ACTION_Y + 10, x + 12, ACTION_Y + 12, color);
 	}
 
-	private static void drawPin(GuiGraphics graphics, int x, int color) {
+	private static void drawPin(GuiGraphicsExtractor graphics, int x, int color) {
 		graphics.fill(x + 5, ACTION_Y + 3, x + 10, ACTION_Y + 5, color);
 		graphics.fill(x + 6, ACTION_Y + 5, x + 9, ACTION_Y + 9, color);
 		graphics.fill(x + 4, ACTION_Y + 8, x + 11, ACTION_Y + 10, color);
 		graphics.fill(x + 7, ACTION_Y + 10, x + 8, ACTION_Y + 13, color);
 	}
 
-	private static void drawInfo(GuiGraphics graphics, int x, int color) {
+	private static void drawInfo(GuiGraphicsExtractor graphics, int x, int color) {
 		graphics.fill(x + 7, ACTION_Y + 3, x + 10, ACTION_Y + 6, color);
 		graphics.fill(x + 7, ACTION_Y + 8, x + 10, ACTION_Y + 13, color);
 		graphics.fill(x + 6, ACTION_Y + 12, x + 11, ACTION_Y + 14, color);
@@ -193,7 +193,7 @@ final class CategoryUi {
 		return false;
 	}
 
-	static void drawArrow(GuiGraphics graphics, int x, int y, int color) {
+	static void drawArrow(GuiGraphicsExtractor graphics, int x, int y, int color) {
 		graphics.fill(x, y + 5, x + 14, y + 9, color);
 		graphics.fill(x + 12, y + 2, x + 16, y + 12, color);
 		graphics.fill(x + 16, y + 4, x + 22, y + 10, color);
@@ -284,7 +284,7 @@ final class CategoryUi {
 
 	static String sanitize(String id) { return id.toLowerCase().replaceAll("[^a-z0-9/._-]", "_"); }
 
-	private static void drawOutline(GuiGraphics graphics, int x, int y, int width, int height, int color) {
+	private static void drawOutline(GuiGraphicsExtractor graphics, int x, int y, int width, int height, int color) {
 		if (width <= 0 || height <= 0) return;
 		graphics.fill(x, y, x + width, y + 1, color);
 		graphics.fill(x, y + height - 1, x + width, y + height, color);

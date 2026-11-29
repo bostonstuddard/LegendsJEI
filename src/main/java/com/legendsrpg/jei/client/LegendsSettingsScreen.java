@@ -5,7 +5,7 @@ import com.legendsrpg.jei.config.LegendsConfig;
 import com.legendsrpg.jei.update.UpdateManager;
 import com.legendsrpg.jei.update.UpdaterConfig;
 import net.minecraft.ChatFormatting;
-import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.components.AbstractSliderButton;
 import net.minecraft.client.gui.components.Button;
 import net.minecraft.client.gui.screens.Screen;
@@ -15,22 +15,29 @@ import net.minecraft.network.chat.Component;
 import java.util.Locale;
 
 public final class LegendsSettingsScreen extends Screen {
-	private static final int PANEL_WIDTH = 390;
-	private static final int PANEL_HEIGHT = 366;
+	private static final int PANEL_WIDTH = 430;
+	private static final int PANEL_HEIGHT = 270;
 	private final Screen parent;
-	private Button viewerButton;
-	private Button rawButton;
-	private Button jeiButtonsButton;
-	private Button defaultPageButton;
 	private Button sideButton;
 	private Button abbreviateButton;
 	private Button themeButton;
+	private Button layoutButton;
+	private Button recipeTreeButton;
 	private Button clearPinnedButton;
 	private Button resetFavoritesButton;
+	private Button restoreDefaultsButton;
 	private Button updateChannelButton;
+	private Button pinServerButton;
 	private ScaleSlider scaleSlider;
 	private Component statusMessage = Component.empty();
 	private int statusColor = 0xff8fa3b5;
+	private int panelWidth;
+	private int panelHeight;
+	private int panelLeft;
+	private int panelTop;
+	private int panelBottom;
+	private int columnWidth;
+	private int rowGap;
 
 	public LegendsSettingsScreen(Screen parent) {
 		super(Component.literal("LegendsRPG + JEI Settings"));
@@ -40,89 +47,90 @@ public final class LegendsSettingsScreen extends Screen {
 	@Override
 	protected void init() {
 		super.init();
-		int panelWidth = Math.min(PANEL_WIDTH, this.width - 24);
-		int left = (this.width - panelWidth) / 2;
-		int top = (this.height - PANEL_HEIGHT) / 2;
-		int columnWidth = (panelWidth - 40) / 2;
+		updateGeometry();
+		int rightColumn = panelLeft + 24 + columnWidth;
 
-		viewerButton = this.addRenderableWidget(Button.builder(viewerText(), button -> {
-			JeiRuntimeController.toggle();
-			refreshButtons();
-		}).bounds(left + 16, top + 58, columnWidth, 20).build());
-
-		rawButton = this.addRenderableWidget(Button.builder(rawText(), button -> {
-			JeiRuntimeController.toggleRawRecipes();
-			refreshButtons();
-		}).bounds(left + 24 + columnWidth, top + 58, columnWidth, 20).build());
-
-		jeiButtonsButton = this.addRenderableWidget(Button.builder(jeiButtonsText(), button -> {
-			LegendsConfig.get().toggleShowJeiButtons();
-			refreshButtons();
-			statusMessage = Component.literal("JEI overlay buttons updated.");
-			statusColor = 0xff79d279;
-		}).bounds(left + 16, top + 86, columnWidth, 20).build());
-
-		defaultPageButton = this.addRenderableWidget(Button.builder(defaultPageText(), button -> {
-			LegendsConfig.get().cycleDefaultRecipePage();
-			refreshButtons();
-		}).bounds(left + 24 + columnWidth, top + 86, columnWidth, 20).build());
-
-		sideButton = this.addRenderableWidget(Button.builder(sideText(), button -> {
+		sideButton = addButton(0, false, sideText(), button -> {
 			LegendsConfig.get().togglePinnedHudSide();
 			refreshButtons();
-		}).bounds(left + 16, top + 114, columnWidth, 20).build());
+		});
 
-		abbreviateButton = this.addRenderableWidget(Button.builder(abbreviateText(), button -> {
+		abbreviateButton = addButton(0, true, abbreviateText(), button -> {
 			LegendsConfig.get().toggleAbbreviatePinnedAmounts();
 			refreshButtons();
-		}).bounds(left + 24 + columnWidth, top + 114, columnWidth, 20).build());
+		});
 
-		themeButton = this.addRenderableWidget(Button.builder(themeText(), button -> {
+		themeButton = addButton(1, false, themeText(), button -> {
 			LegendsConfig.get().cycleTheme();
 			refreshButtons();
 			statusMessage = Component.literal("Theme applied to JEI and the recipe viewer.");
 			statusColor = 0xffffcf63;
-		}).bounds(left + 16, top + 142, columnWidth, 20).build());
+		});
 
-		this.addRenderableWidget(Button.builder(
+		layoutButton = this.addRenderableWidget(Button.builder(
 			Component.literal("JEI Layout...").withStyle(ChatFormatting.AQUA),
-			button -> this.minecraft.setScreen(new JeiLayoutSettingsScreen(this))
-		).bounds(left + 24 + columnWidth, top + 142, columnWidth, 20).build());
+			button -> this.minecraft.gui.setScreen(new JeiLayoutSettingsScreen(this))
+		).bounds(rightColumn, rowY(1), columnWidth, 18).build());
 
-		scaleSlider = this.addRenderableWidget(new ScaleSlider(left + 16, top + 174, panelWidth - 32, 20));
+		scaleSlider = this.addRenderableWidget(new ScaleSlider(panelLeft + 16, rowY(2), panelWidth - 32, 18));
 
-		this.addRenderableWidget(Button.builder(
-			Component.literal("Recipe Tree").withStyle(ChatFormatting.AQUA),
-			button -> RecipeActionManager.openFavoriteTree(null)
-		).bounds(left + 16, top + 206, columnWidth, 20).build());
+		recipeTreeButton = addButton(3, false, Component.literal("Recipe Tree").withStyle(ChatFormatting.AQUA),
+			button -> RecipeActionManager.openFavoriteTree(null));
 
-		clearPinnedButton = this.addRenderableWidget(Button.builder(pinnedText(), button -> {
+		clearPinnedButton = addButton(3, true, pinnedText(), button -> {
 			RecipeActionManager.clearPinned();
 			refreshButtons();
 			statusMessage = Component.literal("Pinned recipe cleared.");
 			statusColor = 0xff79d279;
-		}).bounds(left + 24 + columnWidth, top + 206, columnWidth, 20).build());
+		});
 
-		resetFavoritesButton = this.addRenderableWidget(Button.builder(favoritesText(), button -> confirmResetFavorites())
-			.bounds(left + 16, top + 234, columnWidth, 20).build());
-
-		this.addRenderableWidget(Button.builder(
+		resetFavoritesButton = addButton(4, false, favoritesText(), button -> confirmResetFavorites());
+		restoreDefaultsButton = addButton(4, true,
 			Component.literal("Restore Defaults...").withStyle(ChatFormatting.YELLOW),
-			button -> confirmRestoreDefaults()
-		).bounds(left + 24 + columnWidth, top + 234, columnWidth, 20).build());
+			button -> confirmRestoreDefaults());
 
-		updateChannelButton = this.addRenderableWidget(Button.builder(updateChannelText(), button -> {
+		updateChannelButton = addButton(5, false, updateChannelText(), button -> {
 			UpdaterConfig.get().toggleChannel();
 			UpdateManager.checkForUpdates();
 			refreshButtons();
 			statusMessage = Component.literal("Updater channel changed to " + UpdaterConfig.get().channelDisplayName() + ".");
 			statusColor = 0xff79d279;
-		}).bounds(left + 16, top + 266, panelWidth - 32, 20).build());
+		});
+
+		pinServerButton = addButton(5, true, pinServerText(), button -> {
+			LegendsConfig.get().togglePinLegendsServer();
+			refreshButtons();
+			statusMessage = Component.literal(LegendsConfig.get().pinLegendsServer()
+				? "LegendsRPG will be pinned on the multiplayer list."
+				: "Server-list pin disabled.");
+			statusColor = 0xff79d279;
+		});
 
 		this.addRenderableWidget(Button.builder(CommonComponents.GUI_DONE, button -> this.onClose())
-			.bounds(left + panelWidth / 2 - 55, top + 314, 110, 20).build());
+			.bounds(panelLeft + panelWidth / 2 - 55, panelBottom - 23, 110, 20).build());
 
 		refreshButtons();
+	}
+
+	private Button addButton(int row, boolean right, Component message, Button.OnPress press) {
+		int x = right ? panelLeft + 24 + columnWidth : panelLeft + 16;
+		return this.addRenderableWidget(Button.builder(message, press)
+			.bounds(x, rowY(row), columnWidth, 18).build());
+	}
+
+	private void updateGeometry() {
+		panelWidth = Math.min(PANEL_WIDTH, Math.max(220, this.width - 16));
+		panelHeight = Math.min(PANEL_HEIGHT, Math.max(220, this.height - 8));
+		panelLeft = (this.width - panelWidth) / 2;
+		panelTop = Math.max(4, (this.height - panelHeight) / 2);
+		panelBottom = panelTop + panelHeight;
+		columnWidth = Math.max(80, (panelWidth - 40) / 2);
+		int availableForRows = panelHeight - 48 - 18 - 29;
+		rowGap = Math.max(18, Math.min(26, availableForRows / 5));
+	}
+
+	private int rowY(int row) {
+		return panelTop + 48 + row * rowGap;
 	}
 
 	@Override
@@ -132,32 +140,39 @@ public final class LegendsSettingsScreen extends Screen {
 	}
 
 	private void refreshButtons() {
-		viewerButton.setMessage(viewerText());
-		rawButton.setMessage(rawText());
-		jeiButtonsButton.setMessage(jeiButtonsText());
-		defaultPageButton.setMessage(defaultPageText());
 		sideButton.setMessage(sideText());
 		abbreviateButton.setMessage(abbreviateText());
 		themeButton.setMessage(themeText());
 		if (updateChannelButton != null) updateChannelButton.setMessage(updateChannelText());
+		if (pinServerButton != null) pinServerButton.setMessage(pinServerText());
 		refreshActionStates();
 		if (scaleSlider != null) scaleSlider.syncFromConfig();
 	}
 
 	private void refreshActionStates() {
+		boolean enabled = LegendsConfig.get().enabled();
+		boolean inWorld = this.minecraft != null && this.minecraft.player != null && this.minecraft.level != null;
+		if (sideButton != null) sideButton.active = enabled;
+		if (abbreviateButton != null) abbreviateButton.active = enabled;
+		if (themeButton != null) themeButton.active = enabled;
+		if (layoutButton != null) layoutButton.active = true;
+		if (scaleSlider != null) scaleSlider.active = enabled;
+		if (recipeTreeButton != null) recipeTreeButton.active = enabled && inWorld && LegendsConfig.get().favoriteCount() > 0;
 		if (clearPinnedButton != null) {
 			clearPinnedButton.setMessage(pinnedText());
-			clearPinnedButton.active = LegendsConfig.get().pinnedRecipe() != null;
+			clearPinnedButton.active = enabled && LegendsConfig.get().pinnedRecipe() != null;
 		}
 		if (resetFavoritesButton != null) {
 			resetFavoritesButton.setMessage(favoritesText());
-			resetFavoritesButton.active = LegendsConfig.get().favoriteCount() > 0;
+			resetFavoritesButton.active = enabled && LegendsConfig.get().favoriteCount() > 0;
 		}
+		if (restoreDefaultsButton != null) restoreDefaultsButton.active = enabled;
+		if (pinServerButton != null) pinServerButton.active = enabled;
 	}
 
 	private void confirmRestoreDefaults() {
 		if (this.minecraft == null) return;
-		this.minecraft.setScreen(new LegendsConfirmScreen(
+		this.minecraft.gui.setScreen(new LegendsConfirmScreen(
 			this,
 			Component.literal("Restore LegendsRPG + JEI Defaults?"),
 			Component.literal("This replaces your viewer and JEI layout settings."),
@@ -167,7 +182,7 @@ public final class LegendsSettingsScreen extends Screen {
 
 	private void confirmResetFavorites() {
 		if (this.minecraft == null) return;
-		this.minecraft.setScreen(new LegendsConfirmScreen(
+		this.minecraft.gui.setScreen(new LegendsConfirmScreen(
 			this,
 			Component.literal("Reset All Favorite Recipes?"),
 			Component.literal("This removes all " + LegendsConfig.get().favoriteCount() + " saved favorites."),
@@ -185,35 +200,13 @@ public final class LegendsSettingsScreen extends Screen {
 		LegendsConfig.reload();
 		JeiRuntimeController.apply();
 		if (result.successful()) {
-			statusMessage = Component.literal("Defaults restored — restart to fully reload JEI.");
+			statusMessage = Component.literal("Defaults restored — reopen the inventory to refresh JEI.");
 			statusColor = 0xff79d279;
 		} else {
 			statusMessage = Component.literal("Restore failed; check the game log.");
 			statusColor = 0xffff6b6b;
 		}
 		refreshButtons();
-	}
-
-	private Component viewerText() {
-		return LegendsConfig.get().enabled()
-			? Component.literal("Viewer: ON").withStyle(ChatFormatting.GREEN)
-			: Component.literal("Viewer: OFF").withStyle(ChatFormatting.RED);
-	}
-
-	private Component rawText() {
-		return LegendsConfig.get().rawRecipesEnabled()
-			? Component.literal("Raw Pages: ON").withStyle(ChatFormatting.GREEN)
-			: Component.literal("Raw Pages: OFF").withStyle(ChatFormatting.RED);
-	}
-
-	private Component jeiButtonsText() {
-		return LegendsConfig.get().showJeiButtons()
-			? Component.literal("JEI Overlay Buttons: ON").withStyle(ChatFormatting.GREEN)
-			: Component.literal("JEI Overlay Buttons: OFF").withStyle(ChatFormatting.RED);
-	}
-
-	private Component defaultPageText() {
-		return Component.literal("Default Page: " + LegendsConfig.get().defaultRecipePageDisplayName()).withStyle(ChatFormatting.AQUA);
 	}
 
 	private Component sideText() {
@@ -233,9 +226,15 @@ public final class LegendsSettingsScreen extends Screen {
 	}
 
 	private Component updateChannelText() {
-		return Component.literal("Update Channel: " + UpdaterConfig.get().channelDisplayName()).withStyle(
+		return Component.literal("Updates: " + UpdaterConfig.get().channelDisplayName()).withStyle(
 			UpdaterConfig.CHANNEL_DEV.equals(UpdaterConfig.get().channel()) ? ChatFormatting.LIGHT_PURPLE : ChatFormatting.GREEN
 		);
+	}
+
+	private Component pinServerText() {
+		return LegendsConfig.get().pinLegendsServer()
+			? Component.literal("Pin Server: ON").withStyle(ChatFormatting.GREEN)
+			: Component.literal("Pin Server: OFF").withStyle(ChatFormatting.RED);
 	}
 
 	private Component pinnedText() {
@@ -252,48 +251,33 @@ public final class LegendsSettingsScreen extends Screen {
 	}
 
 	@Override
-	public void render(GuiGraphics graphics, int mouseX, int mouseY, float delta) {
-		int panelWidth = Math.min(PANEL_WIDTH, this.width - 24);
-		int left = (this.width - panelWidth) / 2;
-		int top = (this.height - PANEL_HEIGHT) / 2;
-		int right = left + panelWidth;
-		int bottom = top + PANEL_HEIGHT;
+	public void extractRenderState(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float delta) {
 		ThemePalette palette = ThemePalette.current();
-
+		int right = panelLeft + panelWidth;
 		graphics.fillGradient(0, 0, this.width, this.height, palette.screenTop(), palette.screenBottom());
-		graphics.fill(left, top, right, bottom, palette.panel());
-		graphics.renderOutline(left, top, panelWidth, PANEL_HEIGHT, palette.outline());
-		graphics.fill(left, top, right, top + 3, palette.stripe());
-		graphics.fill(left + 12, top + 48, right - 12, top + 49, palette.divider());
-		graphics.fill(left + 12, top + 166, right - 12, top + 167, palette.divider());
-		graphics.fill(left + 12, top + 198, right - 12, top + 199, palette.divider());
-		graphics.fill(left + 12, top + 258, right - 12, top + 259, palette.divider());
-		graphics.fill(left + 12, top + 294, right - 12, top + 295, palette.divider());
+		graphics.fill(panelLeft, panelTop, right, panelBottom, palette.panel());
+		graphics.outline(panelLeft, panelTop, panelWidth, panelHeight, palette.outline());
+		graphics.fill(panelLeft, panelTop, right, panelTop + 3, palette.stripe());
+		graphics.fill(panelLeft + 12, panelTop + 43, right - 12, panelTop + 44, palette.divider());
+		graphics.fill(panelLeft + 12, panelBottom - 28, right - 12, panelBottom - 27, palette.divider());
 
-		super.render(graphics, mouseX, mouseY, delta);
+		super.extractRenderState(graphics, mouseX, mouseY, delta);
 
-		graphics.drawCenteredString(this.font, Component.literal("LegendsRPG + JEI").withStyle(ChatFormatting.GOLD), this.width / 2, top + 12, palette.secondary());
-		graphics.drawCenteredString(this.font, Component.literal("Fast, focused recipe-viewer settings"), this.width / 2, top + 27, palette.text());
-		graphics.drawCenteredString(this.font, Component.literal("Open with K, Mod Menu, or JEI's config button."), this.width / 2, top + 38, palette.muted());
+		graphics.centeredText(this.font, Component.literal("LegendsRPG + JEI").withStyle(ChatFormatting.GOLD), this.width / 2, panelTop + 10, palette.secondary());
+		graphics.centeredText(this.font, "Core viewer tools — JEI display options are under JEI Layout.", this.width / 2, panelTop + 26, palette.muted());
 
-		if (!statusMessage.getString().isBlank()) {
-			graphics.drawCenteredString(this.font, statusMessage, this.width / 2, top + 298, statusColor);
-		} else {
-			graphics.drawCenteredString(this.font, Component.literal("Favorites saved: " + LegendsConfig.get().favoriteCount()), this.width / 2, top + 298, palette.muted());
+		int statusY = panelBottom - 39;
+		if (rowY(5) + 18 < statusY - 2) {
+			Component status = statusMessage.getString().isBlank()
+				? Component.literal("Favorites saved: " + LegendsConfig.get().favoriteCount())
+				: statusMessage;
+			graphics.centeredText(this.font, status, this.width / 2, statusY, statusMessage.getString().isBlank() ? palette.muted() : statusColor);
 		}
-
-		graphics.drawCenteredString(
-			this.font,
-			Component.literal("Hold " + ClientInputState.exactPinnedAmountsKeyName() + " to invert pinned amount formatting."),
-			this.width / 2,
-			bottom - 10,
-			palette.secondary()
-		);
 	}
 
 	@Override
 	public void onClose() {
-		if (this.minecraft != null) this.minecraft.setScreen(parent);
+		if (this.minecraft != null) this.minecraft.gui.setScreen(parent);
 	}
 
 	private final class ScaleSlider extends AbstractSliderButton {

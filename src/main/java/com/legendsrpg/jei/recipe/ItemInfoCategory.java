@@ -7,6 +7,7 @@ import com.legendsrpg.jei.data.ItemDefinition;
 import com.legendsrpg.jei.data.ItemInfoRecipeData;
 import com.legendsrpg.jei.data.ItemStackFactory;
 import com.legendsrpg.jei.data.RecipeSnapshot;
+import com.legendsrpg.jei.data.RecipeSnapshotCatalog;
 import mezz.jei.api.gui.builder.IRecipeLayoutBuilder;
 import mezz.jei.api.gui.builder.ITooltipBuilder;
 import mezz.jei.api.gui.drawable.IDrawable;
@@ -18,7 +19,7 @@ import mezz.jei.api.recipe.category.IRecipeCategory;
 import mezz.jei.api.recipe.types.IRecipeType;
 import net.minecraft.ChatFormatting;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.item.Items;
@@ -68,23 +69,23 @@ public final class ItemInfoCategory implements IRecipeCategory<ItemInfoRecipeDat
 	}
 
 	@Override
-	public void draw(ItemInfoRecipeData recipe, IRecipeSlotsView recipeSlotsView, GuiGraphics graphics, double mouseX, double mouseY) {
+	public void draw(ItemInfoRecipeData recipe, IRecipeSlotsView recipeSlotsView, GuiGraphicsExtractor graphics, double mouseX, double mouseY) {
 		CategoryUi.drawPanel(graphics, HEIGHT, ACCENT, "guide");
 		ItemDefinition definition = AddonData.get().item(recipe.id());
 		boolean hasRequirement = definition != null && definition.researchRequirement() > 0;
 		var font = Minecraft.getInstance().font;
 		ThemePalette palette = ThemePalette.current();
 		if (hasRequirement) {
-			graphics.drawCenteredString(font, "Research", 57, 39, palette.secondary());
+			graphics.centeredText(font, "Research", 57, 39, palette.secondary());
 			CategoryUi.drawArrow(graphics, 78, 53, palette.muted());
-			graphics.drawCenteredString(font, "Item", 119, 39, palette.secondary());
+			graphics.centeredText(font, "Item", 119, 39, palette.secondary());
 		} else {
-			graphics.drawCenteredString(font, "Item", CategoryUi.WIDTH / 2, 39, palette.secondary());
+			graphics.centeredText(font, "Item", CategoryUi.WIDTH / 2, 39, palette.secondary());
 		}
 		String methodText = recipe.methods().isEmpty()
 			? "No automatic acquisition source found"
 			: recipe.methods().size() + " known acquisition method" + (recipe.methods().size() == 1 ? "" : "s");
-		graphics.drawCenteredString(font, CategoryUi.fit(methodText, 154), CategoryUi.WIDTH / 2, 82, palette.secondary());
+		graphics.centeredText(font, CategoryUi.fit(methodText, 154), CategoryUi.WIDTH / 2, 82, palette.secondary());
 		CategoryUi.drawActionButtons(graphics, snapshot(recipe), mouseX, mouseY, ACCENT);
 	}
 
@@ -110,21 +111,7 @@ public final class ItemInfoCategory implements IRecipeCategory<ItemInfoRecipeDat
 	}
 
 	private static RecipeSnapshot snapshot(ItemInfoRecipeData recipe) {
-		ItemDefinition definition = AddonData.get().item(recipe.id());
-		List<IngredientDefinition> requirements = new ArrayList<>();
-		if (definition != null && definition.researchRequirement() > 0) {
-			requirements.add(new IngredientDefinition("minecraft:knowledge_book", 1, "Mining Research Tier " + definition.researchRequirement()));
-		}
-		List<String> notes = new ArrayList<>();
-		if (definition != null) notes.addAll(definition.info());
-		notes.addAll(recipe.methods());
-		return new RecipeSnapshot(
-			"item/" + CategoryUi.sanitize(recipe.id()),
-			definition == null ? CategoryUi.itemName(recipe.id()) : definition.name(),
-			requirements,
-			new IngredientDefinition(recipe.output().id(), 1, recipe.output().label()),
-			notes
-		);
+		return RecipeSnapshotCatalog.get().byKey("item/" + CategoryUi.sanitize(recipe.id()));
 	}
 
 	@Override public boolean needsRecipeBorder() { return false; }

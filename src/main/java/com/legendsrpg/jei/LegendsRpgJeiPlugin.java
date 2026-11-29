@@ -6,6 +6,7 @@ import com.legendsrpg.jei.data.ItemDefinition;
 import com.legendsrpg.jei.data.ItemStackFactory;
 import com.legendsrpg.jei.data.ShopGroupData;
 import com.legendsrpg.jei.recipe.CraftingCategory;
+import com.legendsrpg.jei.recipe.ExpertItemCategory;
 import com.legendsrpg.jei.recipe.ForgeCategory;
 import com.legendsrpg.jei.recipe.ItemInfoCategory;
 import com.legendsrpg.jei.recipe.LegendsRecipeTypes;
@@ -95,7 +96,6 @@ public final class LegendsRpgJeiPlugin implements IModPlugin {
 		CompactItemStackRenderer.install(helpers.getIngredientManager().getIngredientRenderer(VanillaTypes.ITEM_STACK));
 		List<IRecipeCategory<?>> categories = new ArrayList<>();
 		categories.add(new CraftingCategory(guiHelper));
-		categories.add(new RawMaterialsCategory(guiHelper));
 		categories.add(new ForgeCategory(guiHelper));
 		categories.add(new OreForgeCategory(guiHelper));
 		categories.add(new MiningResearchCategory(guiHelper));
@@ -105,6 +105,8 @@ public final class LegendsRpgJeiPlugin implements IModPlugin {
 		categories.add(new MiningTreasureCategory(guiHelper));
 		categories.add(new MobDropCategory(guiHelper));
 		categories.add(new SourceCategory(guiHelper));
+		categories.add(new ExpertItemCategory(guiHelper));
+		categories.add(new RawMaterialsCategory(guiHelper));
 		categories.add(new ItemInfoCategory(guiHelper));
 		registration.addRecipeCategories(categories.toArray(IRecipeCategory[]::new));
 		LegendsRpgJeiClient.LOGGER.info("Registered {} individual shop tabs", AddonData.get().shopGroups().size());
@@ -115,7 +117,6 @@ public final class LegendsRpgJeiPlugin implements IModPlugin {
 		LegendsRpgJeiClient.LOGGER.info("JEI plugin registered: adding LegendsRPG recipes");
 		AddonData data = AddonData.get();
 		registration.addRecipes(LegendsRecipeTypes.CRAFTING, data.craftingRecipes());
-		registration.addRecipes(LegendsRecipeTypes.RAW_MATERIALS, data.rawMaterialsRecipes());
 		registration.addRecipes(LegendsRecipeTypes.SMITHING, data.forgeRecipes());
 		registration.addRecipes(LegendsRecipeTypes.ORE_FORGE, data.oreForgeRecipes());
 		registration.addRecipes(LegendsRecipeTypes.MINING_RESEARCH, data.researchPages());
@@ -125,6 +126,17 @@ public final class LegendsRpgJeiPlugin implements IModPlugin {
 		registration.addRecipes(LegendsRecipeTypes.MINING_TREASURE, data.treasureRecipes());
 		registration.addRecipes(LegendsRecipeTypes.MOB_DROP, data.dropRecipes());
 		registration.addRecipes(LegendsRecipeTypes.SOURCE, data.sourceRecipes());
+		registration.addRecipes(LegendsRecipeTypes.RAW_MATERIALS, data.rawMaterialsRecipes());
+		registration.addRecipes(
+			LegendsRecipeTypes.EXPERT_ITEMS,
+			data.itemInfoRecipes().stream()
+				.filter(recipe -> {
+					ItemDefinition definition = data.item(recipe.id());
+					return definition != null && "expert".equalsIgnoreCase(definition.gameModeRequirement());
+				})
+				.filter(recipe -> !recipe.methods().isEmpty())
+				.toList()
+		);
 		registration.addRecipes(
 			LegendsRecipeTypes.ITEM_INFO,
 			data.itemInfoRecipes().stream().filter(recipe -> !recipe.methods().isEmpty()).toList()

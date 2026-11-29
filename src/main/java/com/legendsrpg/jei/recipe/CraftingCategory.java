@@ -4,6 +4,7 @@ import com.legendsrpg.jei.data.CraftingRecipeData;
 import com.legendsrpg.jei.data.IngredientDefinition;
 import com.legendsrpg.jei.data.ItemStackFactory;
 import com.legendsrpg.jei.data.RecipeSnapshot;
+import com.legendsrpg.jei.data.RecipeSnapshotCatalog;
 import mezz.jei.api.gui.builder.IRecipeLayoutBuilder;
 import mezz.jei.api.gui.builder.ITooltipBuilder;
 import mezz.jei.api.gui.drawable.IDrawable;
@@ -14,7 +15,7 @@ import mezz.jei.api.recipe.IFocusGroup;
 import mezz.jei.api.recipe.category.IRecipeCategory;
 import mezz.jei.api.recipe.types.IRecipeType;
 import net.minecraft.ChatFormatting;
-import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.item.Items;
@@ -59,7 +60,7 @@ public final class CraftingCategory implements IRecipeCategory<CraftingRecipeDat
 	}
 
 	@Override
-	public void draw(CraftingRecipeData recipe, IRecipeSlotsView slots, GuiGraphics graphics, double mouseX, double mouseY) {
+	public void draw(CraftingRecipeData recipe, IRecipeSlotsView slots, GuiGraphicsExtractor graphics, double mouseX, double mouseY) {
 		CategoryUi.drawPanel(graphics, HEIGHT, ACCENT, "crafting");
 		CategoryUi.drawArrow(graphics, 98, 60, 0xff91a9ba);
 		CategoryUi.drawActionButtons(graphics, snapshot(recipe), mouseX, mouseY, ACCENT);
@@ -78,13 +79,7 @@ public final class CraftingCategory implements IRecipeCategory<CraftingRecipeDat
 	}
 
 	private static RecipeSnapshot snapshot(CraftingRecipeData recipe) {
-		return new RecipeSnapshot(
-			"crafting/" + recipe.id(),
-			CategoryUi.itemName(recipe.output().id()),
-			recipe.inputs(),
-			recipe.output(),
-			List.of(recipe.shapeless() ? "Shapeless crafting recipe" : "Shaped crafting recipe")
-		);
+		return RecipeSnapshotCatalog.get().byKey("crafting/" + recipe.id());
 	}
 
 	@Override public boolean needsRecipeBorder() { return false; }

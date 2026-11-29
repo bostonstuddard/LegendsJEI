@@ -17,7 +17,8 @@ public abstract class JeiCenteredSearchMixin {
 		remap = false,
 		require = 0
 	)
-	private int legendsrpg$restoreHiddenConfigSpace(int amount) {
+	private static int legendsrpg$restoreHiddenConfigSpace(int amount) {
+		if (!LegendsConfig.get().enabled()) return amount;
 		return LegendsConfig.get().showJeiButtons() ? amount : 0;
 	}
 }

@@ -1,10 +1,10 @@
 package com.legendsrpg.jei.client;
 
+import com.legendsrpg.jei.config.LegendsConfig;
+import com.legendsrpg.jei.data.RecipeSnapshot;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;
-import com.legendsrpg.jei.config.LegendsConfig;
-import com.legendsrpg.jei.data.RecipeSnapshot;
 
 public final class RecipeActionManager {
 	private RecipeActionManager() {}
@@ -19,12 +19,12 @@ public final class RecipeActionManager {
 	}
 
 	public static void toggleFavorite(RecipeSnapshot snapshot) {
-		if (snapshot == null || snapshot.key().isBlank()) return;
+		if (!LegendsConfig.get().enabled() || snapshot == null || snapshot.key().isBlank()) return;
 		LegendsConfig.get().toggleFavorite(snapshot.key());
 	}
 
 	public static void togglePinned(RecipeSnapshot snapshot) {
-		if (snapshot == null || snapshot.key().isBlank()) return;
+		if (!LegendsConfig.get().enabled() || snapshot == null || snapshot.key().isBlank()) return;
 		LegendsConfig config = LegendsConfig.get();
 		if (isPinned(snapshot.key())) {
 			config.setPinnedRecipe(null);
@@ -37,13 +37,24 @@ public final class RecipeActionManager {
 		LegendsConfig.get().setPinnedRecipe(null);
 	}
 
-	public static void openFavoriteTree(RecipeSnapshot preferredRoot) {
+	public static boolean canOpenFavoriteTree() {
 		Minecraft client = Minecraft.getInstance();
-		Screen parent = client.screen;
+		return LegendsConfig.get().enabled()
+			&& client.player != null
+			&& client.level != null
+			&& LegendsConfig.get().favoriteCount() > 0;
+	}
+
+	public static boolean openFavoriteTree(RecipeSnapshot preferredRoot) {
+		Minecraft client = Minecraft.getInstance();
+		if (!LegendsConfig.get().enabled() || client.player == null || client.level == null) return false;
+		if (preferredRoot == null && LegendsConfig.get().favoriteCount() == 0) return false;
+		Screen parent = client.gui.screen();
 		if (parent instanceof AbstractContainerScreen<?> && client.player != null) {
 			client.player.closeContainer();
 			parent = null;
 		}
-		client.setScreen(new FavoriteRecipeTreeScreen(parent, preferredRoot));
+		client.gui.setScreen(new FavoriteRecipeTreeScreen(parent, preferredRoot));
+		return true;
 	}
 }

@@ -1,7 +1,8 @@
 package com.legendsrpg.jei.mixin;
 
 import com.legendsrpg.jei.client.JeiButtonStyle;
-import net.minecraft.client.gui.GuiGraphics;
+import com.legendsrpg.jei.config.LegendsConfig;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
@@ -11,7 +12,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 public abstract class JeiButtonSpritesMixin {
 	@Inject(method = "render", at = @At("HEAD"), cancellable = true, remap = false)
 	private void legendsrpg$drawThemedButton(
-		GuiGraphics graphics,
+		GuiGraphicsExtractor graphics,
 		boolean active,
 		boolean highlighted,
 		boolean pressed,
@@ -19,9 +20,9 @@ public abstract class JeiButtonSpritesMixin {
 		int y,
 		int width,
 		int height,
-		int alpha,
 		CallbackInfo callback
 	) {
+		if (!LegendsConfig.get().enabled()) return;
 		JeiButtonStyle.draw(graphics, active, highlighted, pressed, x, y, width, height);
 		callback.cancel();
 	}

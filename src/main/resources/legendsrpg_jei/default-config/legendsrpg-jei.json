@@ -3,6 +3,7 @@
   "rawRecipesEnabled": true,
   "abbreviatePinnedAmounts": true,
   "showJeiButtons": false,
+  "pinLegendsServer": true,
   "pinnedHudSide": "LEFT",
   "pinnedHudScale": 0.9,
   "theme": "CRIMSON",

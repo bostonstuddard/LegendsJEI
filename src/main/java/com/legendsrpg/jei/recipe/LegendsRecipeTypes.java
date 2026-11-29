@@ -34,6 +34,8 @@ public final class LegendsRecipeTypes {
 		IRecipeType.create("legendsrpg_jei", "source", SourceRecipeData.class);
 	public static final IRecipeType<ItemInfoRecipeData> ITEM_INFO =
 		IRecipeType.create("legendsrpg_jei", "item_info", ItemInfoRecipeData.class);
+	public static final IRecipeType<ItemInfoRecipeData> EXPERT_ITEMS =
+		IRecipeType.create("legendsrpg_jei", "expert_items", ItemInfoRecipeData.class);
 
 	private static final Map<String, IRecipeType<ShopRecipeData>> SHOP_TYPES = new LinkedHashMap<>();
 

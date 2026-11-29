@@ -3,6 +3,7 @@ package com.legendsrpg.jei.recipe;
 import com.legendsrpg.jei.data.IngredientDefinition;
 import com.legendsrpg.jei.data.ItemStackFactory;
 import com.legendsrpg.jei.data.RecipeSnapshot;
+import com.legendsrpg.jei.data.RecipeSnapshotCatalog;
 import com.legendsrpg.jei.data.SourceRecipeData;
 import mezz.jei.api.gui.builder.IRecipeLayoutBuilder;
 import mezz.jei.api.gui.builder.ITooltipBuilder;
@@ -15,7 +16,7 @@ import mezz.jei.api.recipe.category.IRecipeCategory;
 import mezz.jei.api.recipe.types.IRecipeType;
 import net.minecraft.ChatFormatting;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.item.Items;
@@ -83,15 +84,15 @@ public final class SourceCategory implements IRecipeCategory<SourceRecipeData> {
 	}
 
 	@Override
-	public void draw(SourceRecipeData recipe, IRecipeSlotsView recipeSlotsView, GuiGraphics graphics, double mouseX, double mouseY) {
+	public void draw(SourceRecipeData recipe, IRecipeSlotsView recipeSlotsView, GuiGraphicsExtractor graphics, double mouseX, double mouseY) {
 		int accent = accent(recipe.type());
 		CategoryUi.drawPanel(graphics, HEIGHT, accent, theme(recipe.type()));
 		CategoryUi.drawArrow(graphics, 78, 51, 0xff8fa9bb);
 
 		var font = Minecraft.getInstance().font;
-		graphics.drawCenteredString(font, "Source", 37, 38, 0xff91a8b8);
-		graphics.drawCenteredString(font, "Result", 146, 38, 0xff91a8b8);
-		graphics.drawString(font, CategoryUi.fit(recipe.detail(), 154), 10, 79, 0xffa9bac6, false);
+		graphics.centeredText(font, "Source", 37, 38, 0xff91a8b8);
+		graphics.centeredText(font, "Result", 146, 38, 0xff91a8b8);
+		graphics.text(font, CategoryUi.fit(recipe.detail(), 154), 10, 79, 0xffa9bac6, false);
 		CategoryUi.drawActionButtons(graphics, snapshot(recipe), mouseX, mouseY, accent);
 	}
 
@@ -116,18 +117,7 @@ public final class SourceCategory implements IRecipeCategory<SourceRecipeData> {
 	}
 
 	private static RecipeSnapshot snapshot(SourceRecipeData recipe) {
-		List<String> notes = new ArrayList<>();
-		notes.add(recipe.type() + ": " + recipe.source());
-		if (recipe.detail() != null && !recipe.detail().isBlank()) notes.add(recipe.detail());
-		if (recipe.chanceText() != null && !recipe.chanceText().isBlank()) notes.add("Chance: " + recipe.chanceText());
-		notes.addAll(recipe.notes());
-		return new RecipeSnapshot(
-			"source/" + CategoryUi.sanitize(recipe.id()),
-			recipe.source(),
-			List.of(),
-			new IngredientDefinition(recipe.output().id(), recipe.output().count(), recipe.output().label()),
-			notes
-		);
+		return RecipeSnapshotCatalog.get().byKey("source/" + CategoryUi.sanitize(recipe.id()));
 	}
 
 	@Override
@@ -149,6 +139,8 @@ public final class SourceCategory implements IRecipeCategory<SourceRecipeData> {
 			case "Apiary" -> 0xffffc84a;
 			case "Smithing" -> 0xffff9f43;
 			case "Quest Reward" -> 0xffffd166;
+			case "The Hunt I" -> 0xffd778ff;
+			case "The Hunt II" -> 0xff8c5cff;
 			case "Boss Drop" -> 0xffff5d73;
 			case "Container Reward" -> 0xffb388ff;
 			case "Dungeon Reward" -> 0xffc77dff;
@@ -178,6 +170,7 @@ public final class SourceCategory implements IRecipeCategory<SourceRecipeData> {
 		return switch (type) {
 			case "Foraging", "Gathering" -> ChatFormatting.GREEN;
 			case "Apiary", "Quest Reward", "Daily Reward" -> ChatFormatting.GOLD;
+			case "The Hunt I", "The Hunt II" -> ChatFormatting.DARK_PURPLE;
 			case "Boss Drop", "Disabled Recipe" -> ChatFormatting.RED;
 			case "Container Reward", "Dungeon Reward", "Secret Discovery" -> ChatFormatting.LIGHT_PURPLE;
 			case "Event Reward", "Gift Reward" -> ChatFormatting.LIGHT_PURPLE;
