@@ -1,9 +1,9 @@
 {
-  "version": "0.15.0",
-  "minecraft": "1.21.11",
-  "jarName": "legendsrpg-jei-0.15.0.jar",
-  "downloadUrl": "https://github.com/bostonstuddard/LegendsRPG-JEI-Releases/releases/download/v0.15.0/legendsrpg-jei-0.15.0.jar",
-  "sha256": "a2722d519d59df7a73ede71ea9be34e6e1612c0d131b441fe562a9743f98e28a",
-  "releasePage": "https://github.com/bostonstuddard/LegendsRPG-JEI-Releases/releases/tag/v0.15.0"
+  "version": "0.15.4+26.2",
+  "minecraftVersion": "26.2",
+  "minecraft": "26.2",
+  "jarName": "LegendsRPG-JEI-0.15.4-MC26.2.jar",
+  "downloadUrl": "https://github.com/bostonstuddard/LegendsJEI/releases/download/v0.15.4-26.2/LegendsRPG-JEI-0.15.4-MC26.2.jar",
+  "sha256": "abc9de4eae9a73505256eee7f1208cc922ae04c9e6637db8986ad0cd7761629f",
+  "releasePage": "https://github.com/bostonstuddard/LegendsJEI/releases/tag/v0.15.4-26.2"
 }
-

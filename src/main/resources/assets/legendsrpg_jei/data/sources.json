@@ -1,293 +1,5 @@
 [
   {
-    "id": "mining_stone_chunk_263",
-    "type": "Mining",
-    "source": "Mining",
-    "detail": "Break: Stone",
-    "chanceText": "",
-    "amount": 1,
-    "icon": "minecraft:iron_pickaxe",
-    "notes": [
-      "Affected by Mining Fortune"
-    ],
-    "output": {
-      "id": "stone_chunk",
-      "count": 1
-    }
-  },
-  {
-    "id": "mining_hardened_stone_287",
-    "type": "Mining",
-    "source": "Mining",
-    "detail": "Break: Nether Gold Ore, Tuff, Light Gray Concrete",
-    "chanceText": "",
-    "amount": 1,
-    "icon": "minecraft:iron_pickaxe",
-    "notes": [
-      "Affected by Mining Fortune"
-    ],
-    "output": {
-      "id": "hardened_stone",
-      "count": 1
-    }
-  },
-  {
-    "id": "mining_compact_deepslate_310",
-    "type": "Mining",
-    "source": "Mining",
-    "detail": "Break: Cobbled Deepslate, Smooth Basalt, Gray Concrete",
-    "chanceText": "",
-    "amount": 1,
-    "icon": "minecraft:iron_pickaxe",
-    "notes": [
-      "Affected by Mining Fortune"
-    ],
-    "output": {
-      "id": "compact_deepslate",
-      "count": 1
-    }
-  },
-  {
-    "id": "mining_coal_319",
-    "type": "Mining",
-    "source": "Mining",
-    "detail": "Break: Coal Ore",
-    "chanceText": "",
-    "amount": 1,
-    "icon": "minecraft:iron_pickaxe",
-    "notes": [
-      "Affected by Mining Fortune"
-    ],
-    "output": {
-      "id": "coal",
-      "count": 1
-    }
-  },
-  {
-    "id": "mining_iron_ore_328",
-    "type": "Mining",
-    "source": "Mining",
-    "detail": "Break: Iron Ore",
-    "chanceText": "",
-    "amount": 1,
-    "icon": "minecraft:iron_pickaxe",
-    "notes": [
-      "Affected by Mining Fortune"
-    ],
-    "output": {
-      "id": "iron_ore",
-      "count": 1
-    }
-  },
-  {
-    "id": "mining_copper_ore_337",
-    "type": "Mining",
-    "source": "Mining",
-    "detail": "Break: Copper Ore",
-    "chanceText": "",
-    "amount": 1,
-    "icon": "minecraft:iron_pickaxe",
-    "notes": [
-      "Affected by Mining Fortune"
-    ],
-    "output": {
-      "id": "copper_ore",
-      "count": 1
-    }
-  },
-  {
-    "id": "mining_tungsten_ore_346",
-    "type": "Mining",
-    "source": "Mining",
-    "detail": "Break: Deepslate Copper Ore",
-    "chanceText": "",
-    "amount": 1,
-    "icon": "minecraft:iron_pickaxe",
-    "notes": [
-      "Affected by Mining Fortune"
-    ],
-    "output": {
-      "id": "tungsten_ore",
-      "count": 1
-    }
-  },
-  {
-    "id": "mining_cobalt_ore_355",
-    "type": "Mining",
-    "source": "Mining",
-    "detail": "Break: Deepslate Coal Ore",
-    "chanceText": "",
-    "amount": 1,
-    "icon": "minecraft:iron_pickaxe",
-    "notes": [
-      "Affected by Mining Fortune"
-    ],
-    "output": {
-      "id": "cobalt_ore",
-      "count": 1
-    }
-  },
-  {
-    "id": "mining_gold_ore_364",
-    "type": "Mining",
-    "source": "Mining",
-    "detail": "Break: Gold Ore",
-    "chanceText": "",
-    "amount": 1,
-    "icon": "minecraft:iron_pickaxe",
-    "notes": [
-      "Affected by Mining Fortune"
-    ],
-    "output": {
-      "id": "gold_ore",
-      "count": 1
-    }
-  },
-  {
-    "id": "mining_raw_redstone_373",
-    "type": "Mining",
-    "source": "Mining",
-    "detail": "Break: Redstone Ore",
-    "chanceText": "",
-    "amount": 1,
-    "icon": "minecraft:iron_pickaxe",
-    "notes": [
-      "Affected by Mining Fortune"
-    ],
-    "output": {
-      "id": "raw_redstone",
-      "count": 1
-    }
-  },
-  {
-    "id": "mining_gemstone_ore_385",
-    "type": "Mining",
-    "source": "Mining",
-    "detail": "Break: Block Of Amethyst",
-    "chanceText": "",
-    "amount": 1,
-    "icon": "minecraft:iron_pickaxe",
-    "notes": [
-      "Affected by Mining Fortune"
-    ],
-    "output": {
-      "id": "gemstone_ore",
-      "count": 1
-    }
-  },
-  {
-    "id": "mining_nickel_ore_397",
-    "type": "Mining",
-    "source": "Mining",
-    "detail": "Break: Deepslate Iron Ore",
-    "chanceText": "",
-    "amount": 1,
-    "icon": "minecraft:iron_pickaxe",
-    "notes": [
-      "Affected by Mining Fortune"
-    ],
-    "output": {
-      "id": "nickel_ore",
-      "count": 1
-    }
-  },
-  {
-    "id": "mining_lapis_ore_409",
-    "type": "Mining",
-    "source": "Mining",
-    "detail": "Break: Lapis Ore",
-    "chanceText": "",
-    "amount": 1,
-    "icon": "minecraft:iron_pickaxe",
-    "notes": [
-      "Affected by Mining Fortune"
-    ],
-    "output": {
-      "id": "lapis_ore",
-      "count": 1
-    }
-  },
-  {
-    "id": "mining_mithril_ore_421",
-    "type": "Mining",
-    "source": "Mining",
-    "detail": "Break: Deepslate Diamond Ore",
-    "chanceText": "",
-    "amount": 1,
-    "icon": "minecraft:iron_pickaxe",
-    "notes": [
-      "Affected by Mining Fortune"
-    ],
-    "output": {
-      "id": "mithril_ore",
-      "count": 1
-    }
-  },
-  {
-    "id": "mining_raw_diamond_433",
-    "type": "Mining",
-    "source": "Mining",
-    "detail": "Break: Diamond Ore",
-    "chanceText": "",
-    "amount": 1,
-    "icon": "minecraft:iron_pickaxe",
-    "notes": [
-      "Affected by Mining Fortune"
-    ],
-    "output": {
-      "id": "raw_diamond",
-      "count": 1
-    }
-  },
-  {
-    "id": "mining_infernal_ore_445",
-    "type": "Mining",
-    "source": "Mining",
-    "detail": "Break: Deepslate Lapis Ore",
-    "chanceText": "",
-    "amount": 1,
-    "icon": "minecraft:iron_pickaxe",
-    "notes": [
-      "Affected by Mining Fortune"
-    ],
-    "output": {
-      "id": "infernal_ore",
-      "count": 1
-    }
-  },
-  {
-    "id": "mining_fiery_shard_457",
-    "type": "Mining",
-    "source": "Mining",
-    "detail": "Break: Orange Stained Glass",
-    "chanceText": "",
-    "amount": 1,
-    "icon": "minecraft:iron_pickaxe",
-    "notes": [
-      "Affected by Mining Fortune"
-    ],
-    "output": {
-      "id": "fiery_shard",
-      "count": 1
-    }
-  },
-  {
-    "id": "mining_molten_shard_469",
-    "type": "Mining",
-    "source": "Mining",
-    "detail": "Break: Red Stained Glass",
-    "chanceText": "",
-    "amount": 1,
-    "icon": "minecraft:iron_pickaxe",
-    "notes": [
-      "Affected by Mining Fortune"
-    ],
-    "output": {
-      "id": "molten_shard",
-      "count": 1
-    }
-  },
-  {
     "id": "fishing_stack_of_coins_414",
     "type": "Fishing",
     "source": "Fishing",
@@ -1121,7 +833,7 @@
     }
   },
   {
-    "id": "foraging_wood_sheet_229",
+    "id": "foraging_wood_sheet_231",
     "type": "Foraging",
     "source": "Foraging",
     "detail": "Obtained while chopping trees",
@@ -1138,14 +850,15 @@
   },
   {
     "id": "quest_costengatekeeper_the_supreme_final_item_18",
-    "type": "Quest Reward",
+    "type": "The Hunt II",
     "source": "Costengatekeeper",
-    "detail": "Rewarded during Costengatekeeper's quest",
+    "detail": "Rewarded during The Hunt II with Costengatekeeper",
     "chanceText": "",
     "amount": 1,
     "icon": "minecraft:filled_map",
     "notes": [
-      "Complete the NPC's quest requirements"
+      "Complete The Hunt II requirements",
+      "Part of The Hunt II"
     ],
     "output": {
       "id": "the_supreme_final_item",
@@ -1154,14 +867,15 @@
   },
   {
     "id": "quest_costenguard_used_and_worn_down_bow_15",
-    "type": "Quest Reward",
+    "type": "The Hunt II",
     "source": "Costenguard",
-    "detail": "Rewarded during Costenguard's quest",
+    "detail": "Rewarded during The Hunt II with Costenguard",
     "chanceText": "",
     "amount": 1,
     "icon": "minecraft:filled_map",
     "notes": [
-      "Complete the NPC's quest requirements"
+      "Complete The Hunt II requirements",
+      "Part of The Hunt II"
     ],
     "output": {
       "id": "used_and_worn_down_bow",
@@ -1170,14 +884,15 @@
   },
   {
     "id": "quest_founder_table_of_supreme_knowledge_19",
-    "type": "Quest Reward",
+    "type": "The Hunt II",
     "source": "Founder",
-    "detail": "Rewarded during Founder's quest",
+    "detail": "Rewarded during The Hunt II with Founder",
     "chanceText": "",
     "amount": 1,
     "icon": "minecraft:filled_map",
     "notes": [
-      "Complete the NPC's quest requirements"
+      "Complete The Hunt II requirements",
+      "Part of The Hunt II"
     ],
     "output": {
       "id": "table_of_supreme_knowledge",
@@ -1203,14 +918,15 @@
   },
   {
     "id": "quest_imkas_error_cube_19",
-    "type": "Quest Reward",
+    "type": "The Hunt I",
     "source": "Imkas",
-    "detail": "Rewarded during Imkas's quest",
+    "detail": "Rewarded during The Hunt I with Imkas",
     "chanceText": "",
     "amount": 64,
     "icon": "minecraft:filled_map",
     "notes": [
-      "Complete the NPC's quest requirements"
+      "Complete The Hunt I requirements",
+      "Part of The Hunt I"
     ],
     "output": {
       "id": "error_cube",
@@ -1267,14 +983,15 @@
   },
   {
     "id": "quest_jeremy_developers_scroll_22",
-    "type": "Quest Reward",
+    "type": "The Hunt I",
     "source": "Jeremy",
-    "detail": "Rewarded during Jeremy's quest",
+    "detail": "Rewarded during The Hunt I with Jeremy",
     "chanceText": "",
     "amount": 1,
     "icon": "minecraft:filled_map",
     "notes": [
-      "Complete the NPC's quest requirements"
+      "Complete The Hunt I requirements",
+      "Part of The Hunt I"
     ],
     "output": {
       "id": "developers_scroll",
@@ -1300,14 +1017,15 @@
   },
   {
     "id": "quest_mythron_mythrons_deciphered_clue_28",
-    "type": "Quest Reward",
+    "type": "The Hunt II",
     "source": "Mythron",
-    "detail": "Rewarded during Mythron's quest",
+    "detail": "Rewarded during The Hunt II with Mythron",
     "chanceText": "",
     "amount": 1,
     "icon": "minecraft:filled_map",
     "notes": [
-      "Complete the NPC's quest requirements"
+      "Complete The Hunt II requirements",
+      "Part of The Hunt II"
     ],
     "output": {
       "id": "mythrons_deciphered_clue",
@@ -1316,14 +1034,15 @@
   },
   {
     "id": "quest_mythron_???_brain_30",
-    "type": "Quest Reward",
+    "type": "The Hunt I",
     "source": "Mythron",
-    "detail": "Rewarded during Mythron's quest",
+    "detail": "Rewarded during The Hunt I with Mythron",
     "chanceText": "",
     "amount": 1,
     "icon": "minecraft:filled_map",
     "notes": [
-      "Complete the NPC's quest requirements"
+      "Complete The Hunt I requirements",
+      "Part of The Hunt I"
     ],
     "output": {
       "id": "???_brain",
@@ -1332,14 +1051,15 @@
   },
   {
     "id": "quest_mythron_cheat_sheet_47",
-    "type": "Quest Reward",
+    "type": "The Hunt I",
     "source": "Mythron",
-    "detail": "Rewarded during Mythron's quest",
+    "detail": "Rewarded during The Hunt I with Mythron",
     "chanceText": "",
     "amount": 1,
     "icon": "minecraft:filled_map",
     "notes": [
-      "Complete the NPC's quest requirements"
+      "Complete The Hunt I requirements",
+      "Part of The Hunt I"
     ],
     "output": {
       "id": "cheat_sheet",
@@ -1348,14 +1068,15 @@
   },
   {
     "id": "quest_mythron_???_plans_63",
-    "type": "Quest Reward",
+    "type": "The Hunt I",
     "source": "Mythron",
-    "detail": "Rewarded during Mythron's quest",
+    "detail": "Rewarded during The Hunt I with Mythron",
     "chanceText": "",
     "amount": 1,
     "icon": "minecraft:filled_map",
     "notes": [
-      "Complete the NPC's quest requirements"
+      "Complete The Hunt I requirements",
+      "Part of The Hunt I"
     ],
     "output": {
       "id": "???_plans",
@@ -1395,7 +1116,7 @@
     }
   },
   {
-    "id": "quest_nicole_broken_dagger_53",
+    "id": "quest_nicole_broken_dagger_54",
     "type": "Quest Reward",
     "source": "Nicole",
     "detail": "Rewarded during Nicole's quest",
@@ -1411,7 +1132,7 @@
     }
   },
   {
-    "id": "quest_nicole_old_pants_83",
+    "id": "quest_nicole_old_pants_84",
     "type": "Quest Reward",
     "source": "Nicole",
     "detail": "Rewarded during Nicole's quest",
@@ -1444,15 +1165,15 @@
     }
   },
   {
-    "id": "shop_noblequeen_royal_gold_72",
-    "type": "Shop",
-    "source": "Noblequeen Shop",
-    "detail": "Purchased from Noblequeen",
-    "chanceText": "Guaranteed shop purchase",
+    "id": "quest_noblequeen_royal_gold_72",
+    "type": "Quest Reward",
+    "source": "Noblequeen",
+    "detail": "Rewarded during Noblequeen's quest",
+    "chanceText": "",
     "amount": 1,
-    "icon": "minecraft:emerald",
+    "icon": "minecraft:filled_map",
     "notes": [
-      "Available from Noblequeen's shop"
+      "Complete the NPC's quest requirements"
     ],
     "output": {
       "id": "royal_gold",
@@ -1541,14 +1262,15 @@
   },
   {
     "id": "quest_titanbo_the_hunt_ii_shard_18",
-    "type": "Quest Reward",
+    "type": "The Hunt II",
     "source": "Titanbo",
-    "detail": "Rewarded during Titanbo's quest",
+    "detail": "Rewarded during The Hunt II with Titanbo",
     "chanceText": "",
     "amount": 1,
     "icon": "minecraft:filled_map",
     "notes": [
-      "Complete the NPC's quest requirements"
+      "Complete The Hunt II requirements",
+      "Part of The Hunt II"
     ],
     "output": {
       "id": "the_hunt_ii_shard",
@@ -1612,20 +1334,6 @@
     "notes": [],
     "output": {
       "id": "bloody_talisman",
-      "count": 1
-    }
-  },
-  {
-    "id": "boss_arachnidhybrid_old_silk_7",
-    "type": "Boss Drop",
-    "source": "Arachnid Hybrid",
-    "detail": "Defeat Arachnid Hybrid",
-    "chanceText": "Guaranteed clear reward",
-    "amount": 1,
-    "icon": "minecraft:nether_star",
-    "notes": [],
-    "output": {
-      "id": "old_silk",
       "count": 1
     }
   },
@@ -1982,54 +1690,6 @@
     ],
     "output": {
       "id": "skeleton_king_key",
-      "count": 1
-    }
-  },
-  {
-    "id": "production_honey_jar_793",
-    "type": "Apiary",
-    "source": "Kimi's Apiary",
-    "detail": "Collect a completed apiary production cycle",
-    "chanceText": "Guaranteed after the production timer",
-    "amount": 1,
-    "icon": "minecraft:beehive",
-    "notes": [
-      "Production speed depends on the relevant greenhouse upgrades"
-    ],
-    "output": {
-      "id": "honey_jar",
-      "count": 1
-    }
-  },
-  {
-    "id": "clipping_azalea_petals_5",
-    "type": "Gathering",
-    "source": "Flower Clippers",
-    "detail": "Use the matching clippers on Flowering Azalea",
-    "chanceText": "Guaranteed",
-    "amount": 1,
-    "icon": "minecraft:shears",
-    "notes": [
-      "The clipped block regrows shortly after"
-    ],
-    "output": {
-      "id": "azalea_petals",
-      "count": 1
-    }
-  },
-  {
-    "id": "clipping_dandelion_petals_11",
-    "type": "Gathering",
-    "source": "Flower Clippers",
-    "detail": "Use the matching clippers on Dandelion",
-    "chanceText": "Guaranteed",
-    "amount": 1,
-    "icon": "minecraft:shears",
-    "notes": [
-      "The clipped block regrows shortly after"
-    ],
-    "output": {
-      "id": "dandelion_petals",
       "count": 1
     }
   },
@@ -3595,17 +3255,104 @@
   },
   {
     "id": "secret_long_lost_fragment",
-    "type": "Secret Discovery",
+    "type": "The Hunt II",
     "source": "Orchestrated Dance",
     "detail": "Discover and enter the hidden chat phrase",
     "chanceText": "One-time discovery reward",
     "amount": 1,
     "icon": "minecraft:echo_shard",
     "notes": [
-      "Used to begin Mythron's quest"
+      "Begins The Hunt II at Mythron",
+      "Part of The Hunt II"
     ],
     "output": {
       "id": "long_lost_fragment",
+      "count": 1
+    }
+  },
+  {
+    "id": "hunt_ii_supreme_eye",
+    "type": "The Hunt II",
+    "source": "Mysterious Altar",
+    "detail": "Place the Table of Supreme Knowledge at the hidden altar",
+    "chanceText": "Guaranteed story reward",
+    "amount": 2,
+    "icon": "minecraft:filled_map",
+    "notes": [
+      "The Hunt II — Step 4",
+      "Two Supreme Eyes are awarded",
+      "Part of The Hunt II"
+    ],
+    "output": {
+      "id": "supreme_eye",
+      "count": 2
+    }
+  },
+  {
+    "id": "hunt_ii_red_herring",
+    "type": "The Hunt II",
+    "source": "Cave Dweller",
+    "detail": "Give two Supreme Eyes to the Cave Dweller",
+    "chanceText": "Guaranteed story reward",
+    "amount": 1,
+    "icon": "minecraft:filled_map",
+    "notes": [
+      "The Hunt II — Step 5",
+      "Part of The Hunt II"
+    ],
+    "output": {
+      "id": "red_herring",
+      "count": 1
+    }
+  },
+  {
+    "id": "hunt_ii_surpremely_mystical_ore",
+    "type": "The Hunt II",
+    "source": "Red Herring",
+    "detail": "Release the Red Herring into water",
+    "chanceText": "Guaranteed story reward",
+    "amount": 1,
+    "icon": "minecraft:filled_map",
+    "notes": [
+      "The Hunt II — Step 6",
+      "Part of The Hunt II"
+    ],
+    "output": {
+      "id": "surpremely_mystical_ore",
+      "count": 1
+    }
+  },
+  {
+    "id": "hunt_ii_supreme_star",
+    "type": "The Hunt II",
+    "source": "Mysterious Altar",
+    "detail": "Place the Supremely Mystical Ore at the hidden altar",
+    "chanceText": "Guaranteed story reward",
+    "amount": 1,
+    "icon": "minecraft:filled_map",
+    "notes": [
+      "The Hunt II — Step 7",
+      "Part of The Hunt II"
+    ],
+    "output": {
+      "id": "supreme_star",
+      "count": 1
+    }
+  },
+  {
+    "id": "hunt_ii_old_silk",
+    "type": "The Hunt II",
+    "source": "Arachnid Hybrid Altar",
+    "detail": "Use a Supreme Eye on the Arachnid Hybrid altar",
+    "chanceText": "Guaranteed story reward",
+    "amount": 1,
+    "icon": "minecraft:filled_map",
+    "notes": [
+      "The Hunt II — required for Step 9",
+      "Part of The Hunt II"
+    ],
+    "output": {
+      "id": "old_silk",
       "count": 1
     }
   },
@@ -3673,86 +3420,6 @@
     ],
     "output": {
       "id": "iqtzs_house_papers",
-      "count": 1
-    }
-  },
-  {
-    "id": "coming_soon_reinforced_apiary_1138",
-    "type": "Coming Soon",
-    "source": "Kimi's Greenhouse",
-    "detail": "This configured item is displayed as a future greenhouse/apiary upgrade",
-    "chanceText": "Not currently obtainable",
-    "amount": 1,
-    "icon": "minecraft:clock",
-    "notes": [
-      "The live GUI marks this item as Coming Soon"
-    ],
-    "output": {
-      "id": "reinforced_apiary",
-      "count": 1
-    }
-  },
-  {
-    "id": "coming_soon_oozing_apiary_1139",
-    "type": "Coming Soon",
-    "source": "Kimi's Greenhouse",
-    "detail": "This configured item is displayed as a future greenhouse/apiary upgrade",
-    "chanceText": "Not currently obtainable",
-    "amount": 1,
-    "icon": "minecraft:clock",
-    "notes": [
-      "The live GUI marks this item as Coming Soon"
-    ],
-    "output": {
-      "id": "oozing_apiary",
-      "count": 1
-    }
-  },
-  {
-    "id": "coming_soon_mystical_apiary_1140",
-    "type": "Coming Soon",
-    "source": "Kimi's Greenhouse",
-    "detail": "This configured item is displayed as a future greenhouse/apiary upgrade",
-    "chanceText": "Not currently obtainable",
-    "amount": 1,
-    "icon": "minecraft:clock",
-    "notes": [
-      "The live GUI marks this item as Coming Soon"
-    ],
-    "output": {
-      "id": "mystical_apiary",
-      "count": 1
-    }
-  },
-  {
-    "id": "coming_soon_beautiful_apiary_1141",
-    "type": "Coming Soon",
-    "source": "Kimi's Greenhouse",
-    "detail": "This configured item is displayed as a future greenhouse/apiary upgrade",
-    "chanceText": "Not currently obtainable",
-    "amount": 1,
-    "icon": "minecraft:clock",
-    "notes": [
-      "The live GUI marks this item as Coming Soon"
-    ],
-    "output": {
-      "id": "beautiful_apiary",
-      "count": 1
-    }
-  },
-  {
-    "id": "coming_soon_crimson_apiary_1142",
-    "type": "Coming Soon",
-    "source": "Kimi's Greenhouse",
-    "detail": "This configured item is displayed as a future greenhouse/apiary upgrade",
-    "chanceText": "Not currently obtainable",
-    "amount": 1,
-    "icon": "minecraft:clock",
-    "notes": [
-      "The live GUI marks this item as Coming Soon"
-    ],
-    "output": {
-      "id": "crimson_apiary",
       "count": 1
     }
   }

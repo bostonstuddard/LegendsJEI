@@ -3,6 +3,7 @@ package com.legendsrpg.jei.recipe;
 import com.legendsrpg.jei.data.IngredientDefinition;
 import com.legendsrpg.jei.data.ItemStackFactory;
 import com.legendsrpg.jei.data.RecipeSnapshot;
+import com.legendsrpg.jei.data.RecipeSnapshotCatalog;
 import com.legendsrpg.jei.data.TreasureRecipeData;
 import mezz.jei.api.gui.builder.IRecipeLayoutBuilder;
 import mezz.jei.api.gui.builder.ITooltipBuilder;
@@ -14,7 +15,7 @@ import mezz.jei.api.recipe.IFocusGroup;
 import mezz.jei.api.recipe.category.IRecipeCategory;
 import mezz.jei.api.recipe.types.IRecipeType;
 import net.minecraft.ChatFormatting;
-import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.item.Items;
@@ -48,7 +49,7 @@ public final class MiningTreasureCategory implements IRecipeCategory<TreasureRec
 	}
 
 	@Override
-	public void draw(TreasureRecipeData recipe, IRecipeSlotsView slots, GuiGraphics graphics, double mouseX, double mouseY) {
+	public void draw(TreasureRecipeData recipe, IRecipeSlotsView slots, GuiGraphicsExtractor graphics, double mouseX, double mouseY) {
 		CategoryUi.drawPanel(graphics, HEIGHT, ACCENT, "treasure");
 		CategoryUi.drawArrow(graphics, 91, 55, 0xffb8a875);
 		CategoryUi.drawActionButtons(graphics, snapshot(recipe), mouseX, mouseY, ACCENT);
@@ -67,13 +68,7 @@ public final class MiningTreasureCategory implements IRecipeCategory<TreasureRec
 	}
 
 	private static RecipeSnapshot snapshot(TreasureRecipeData recipe) {
-		return new RecipeSnapshot(
-			"mining_treasure/" + recipe.id(),
-			"Mining Treasure: " + CategoryUi.itemName(recipe.output().id()),
-			List.of(new IngredientDefinition("minecraft:trapped_chest", 1, "Mining Treasure Chest")),
-			recipe.output(),
-			List.of(recipe.dropChance(), recipe.area())
-		);
+		return RecipeSnapshotCatalog.get().byKey("mining_treasure/" + recipe.id());
 	}
 
 	@Override public boolean needsRecipeBorder() { return false; }

@@ -16,23 +16,23 @@
     "rawCosts": [
       {
         "id": "coal",
-        "count": 128
+        "count": 1024
       },
       {
         "id": "gemstone_ore",
-        "count": 32
+        "count": 256
       },
       {
         "id": "hardened_stone",
-        "count": 512
+        "count": 1024
       },
       {
         "id": "magical_log",
-        "count": 72
+        "count": 576
       },
       {
         "id": "raw_redstone",
-        "count": 32
+        "count": 256
       }
     ],
     "cumulativeCosts": [
@@ -44,40 +44,40 @@
     "cumulativeRawCosts": [
       {
         "id": "coal",
-        "count": 128
+        "count": 1024
       },
       {
         "id": "gemstone_ore",
-        "count": 32
+        "count": 256
       },
       {
         "id": "hardened_stone",
-        "count": 512
+        "count": 1024
       },
       {
         "id": "magical_log",
-        "count": 72
+        "count": 576
       },
       {
         "id": "raw_redstone",
-        "count": 32
+        "count": 256
       }
     ],
     "steps": [
       "8x Red Research Pack: 8 Shady Guy Shop batches",
-      "8x Enchanted Hardened Stone: 8 Shady Guy Shop batches",
-      "8x Gemstone Ingot: 2 Forge (Level 25) batches",
-      "8x Pure Redstone: 2 Forge (Level 20) batches",
-      "16x Pure Carbon Mixture: 2 Forge (Level 20) batches",
-      "8x Magical Wood: 8 Crafting batches"
+      "16x Enchanted Hardened Stone: 16 Shady Guy Shop batches",
+      "64x Gemstone Ingot: 16 Forge (Level 25) batches",
+      "64x Pure Redstone: 16 Forge (Level 20) batches",
+      "128x Pure Carbon Mixture: 16 Forge (Level 20) batches",
+      "64x Magical Wood: 64 Crafting batches"
     ],
     "cumulativeSteps": [
       "8x Red Research Pack: 8 Shady Guy Shop batches",
-      "8x Enchanted Hardened Stone: 8 Shady Guy Shop batches",
-      "8x Gemstone Ingot: 2 Forge (Level 25) batches",
-      "8x Pure Redstone: 2 Forge (Level 20) batches",
-      "16x Pure Carbon Mixture: 2 Forge (Level 20) batches",
-      "8x Magical Wood: 8 Crafting batches"
+      "16x Enchanted Hardened Stone: 16 Shady Guy Shop batches",
+      "64x Gemstone Ingot: 16 Forge (Level 25) batches",
+      "64x Pure Redstone: 16 Forge (Level 20) batches",
+      "128x Pure Carbon Mixture: 16 Forge (Level 20) batches",
+      "64x Magical Wood: 64 Crafting batches"
     ]
   },
   {
@@ -95,23 +95,23 @@
     "rawCosts": [
       {
         "id": "coal",
-        "count": 256
+        "count": 2048
       },
       {
         "id": "gemstone_ore",
-        "count": 64
+        "count": 512
       },
       {
         "id": "hardened_stone",
-        "count": 1024
+        "count": 2048
       },
       {
         "id": "magical_log",
-        "count": 144
+        "count": 1152
       },
       {
         "id": "raw_redstone",
-        "count": 64
+        "count": 512
       }
     ],
     "cumulativeCosts": [
@@ -123,40 +123,40 @@
     "cumulativeRawCosts": [
       {
         "id": "coal",
-        "count": 384
+        "count": 3072
       },
       {
         "id": "gemstone_ore",
-        "count": 96
+        "count": 768
       },
       {
         "id": "hardened_stone",
-        "count": 1536
+        "count": 3072
       },
       {
         "id": "magical_log",
-        "count": 216
+        "count": 1728
       },
       {
         "id": "raw_redstone",
-        "count": 96
+        "count": 768
       }
     ],
     "steps": [
       "16x Red Research Pack: 16 Shady Guy Shop batches",
-      "16x Enchanted Hardened Stone: 16 Shady Guy Shop batches",
-      "16x Gemstone Ingot: 4 Forge (Level 25) batches",
-      "16x Pure Redstone: 4 Forge (Level 20) batches",
-      "32x Pure Carbon Mixture: 4 Forge (Level 20) batches",
-      "16x Magical Wood: 16 Crafting batches"
+      "32x Enchanted Hardened Stone: 32 Shady Guy Shop batches",
+      "128x Gemstone Ingot: 32 Forge (Level 25) batches",
+      "128x Pure Redstone: 32 Forge (Level 20) batches",
+      "256x Pure Carbon Mixture: 32 Forge (Level 20) batches",
+      "128x Magical Wood: 128 Crafting batches"
     ],
     "cumulativeSteps": [
       "24x Red Research Pack: 24 Shady Guy Shop batches",
-      "24x Enchanted Hardened Stone: 24 Shady Guy Shop batches",
-      "24x Gemstone Ingot: 6 Forge (Level 25) batches",
-      "24x Pure Redstone: 6 Forge (Level 20) batches",
-      "48x Pure Carbon Mixture: 6 Forge (Level 20) batches",
-      "24x Magical Wood: 24 Crafting batches"
+      "48x Enchanted Hardened Stone: 48 Shady Guy Shop batches",
+      "192x Gemstone Ingot: 48 Forge (Level 25) batches",
+      "192x Pure Redstone: 48 Forge (Level 20) batches",
+      "384x Pure Carbon Mixture: 48 Forge (Level 20) batches",
+      "192x Magical Wood: 192 Crafting batches"
     ]
   },
   {
@@ -175,23 +175,23 @@
     "rawCosts": [
       {
         "id": "coal",
-        "count": 384
+        "count": 3072
       },
       {
         "id": "gemstone_ore",
-        "count": 96
+        "count": 768
       },
       {
         "id": "hardened_stone",
-        "count": 1536
+        "count": 3072
       },
       {
         "id": "magical_log",
-        "count": 216
+        "count": 1728
       },
       {
         "id": "raw_redstone",
-        "count": 96
+        "count": 768
       }
     ],
     "cumulativeCosts": [
@@ -203,40 +203,40 @@
     "cumulativeRawCosts": [
       {
         "id": "coal",
-        "count": 768
+        "count": 6144
       },
       {
         "id": "gemstone_ore",
-        "count": 192
+        "count": 1536
       },
       {
         "id": "hardened_stone",
-        "count": 3072
+        "count": 6144
       },
       {
         "id": "magical_log",
-        "count": 432
+        "count": 3456
       },
       {
         "id": "raw_redstone",
-        "count": 192
+        "count": 1536
       }
     ],
     "steps": [
       "24x Red Research Pack: 24 Shady Guy Shop batches",
-      "24x Enchanted Hardened Stone: 24 Shady Guy Shop batches",
-      "24x Gemstone Ingot: 6 Forge (Level 25) batches",
-      "24x Pure Redstone: 6 Forge (Level 20) batches",
-      "48x Pure Carbon Mixture: 6 Forge (Level 20) batches",
-      "24x Magical Wood: 24 Crafting batches"
+      "48x Enchanted Hardened Stone: 48 Shady Guy Shop batches",
+      "192x Gemstone Ingot: 48 Forge (Level 25) batches",
+      "192x Pure Redstone: 48 Forge (Level 20) batches",
+      "384x Pure Carbon Mixture: 48 Forge (Level 20) batches",
+      "192x Magical Wood: 192 Crafting batches"
     ],
     "cumulativeSteps": [
       "48x Red Research Pack: 48 Shady Guy Shop batches",
-      "48x Enchanted Hardened Stone: 48 Shady Guy Shop batches",
-      "48x Gemstone Ingot: 12 Forge (Level 25) batches",
-      "48x Pure Redstone: 12 Forge (Level 20) batches",
-      "96x Pure Carbon Mixture: 12 Forge (Level 20) batches",
-      "48x Magical Wood: 48 Crafting batches"
+      "96x Enchanted Hardened Stone: 96 Shady Guy Shop batches",
+      "384x Gemstone Ingot: 96 Forge (Level 25) batches",
+      "384x Pure Redstone: 96 Forge (Level 20) batches",
+      "768x Pure Carbon Mixture: 96 Forge (Level 20) batches",
+      "384x Magical Wood: 384 Crafting batches"
     ]
   },
   {
@@ -256,23 +256,23 @@
     "rawCosts": [
       {
         "id": "coal",
-        "count": 512
+        "count": 4096
       },
       {
         "id": "gemstone_ore",
-        "count": 128
+        "count": 1024
       },
       {
         "id": "hardened_stone",
-        "count": 2048
+        "count": 4096
       },
       {
         "id": "magical_log",
-        "count": 288
+        "count": 2304
       },
       {
         "id": "raw_redstone",
-        "count": 128
+        "count": 1024
       }
     ],
     "cumulativeCosts": [
@@ -284,40 +284,40 @@
     "cumulativeRawCosts": [
       {
         "id": "coal",
-        "count": 1280
+        "count": 10240
       },
       {
         "id": "gemstone_ore",
-        "count": 320
+        "count": 2560
       },
       {
         "id": "hardened_stone",
-        "count": 5120
+        "count": 10240
       },
       {
         "id": "magical_log",
-        "count": 720
+        "count": 5760
       },
       {
         "id": "raw_redstone",
-        "count": 320
+        "count": 2560
       }
     ],
     "steps": [
       "32x Red Research Pack: 32 Shady Guy Shop batches",
-      "32x Enchanted Hardened Stone: 32 Shady Guy Shop batches",
-      "32x Gemstone Ingot: 8 Forge (Level 25) batches",
-      "32x Pure Redstone: 8 Forge (Level 20) batches",
-      "64x Pure Carbon Mixture: 8 Forge (Level 20) batches",
-      "32x Magical Wood: 32 Crafting batches"
+      "64x Enchanted Hardened Stone: 64 Shady Guy Shop batches",
+      "256x Gemstone Ingot: 64 Forge (Level 25) batches",
+      "256x Pure Redstone: 64 Forge (Level 20) batches",
+      "512x Pure Carbon Mixture: 64 Forge (Level 20) batches",
+      "256x Magical Wood: 256 Crafting batches"
     ],
     "cumulativeSteps": [
       "80x Red Research Pack: 80 Shady Guy Shop batches",
-      "80x Enchanted Hardened Stone: 80 Shady Guy Shop batches",
-      "80x Gemstone Ingot: 20 Forge (Level 25) batches",
-      "80x Pure Redstone: 20 Forge (Level 20) batches",
-      "160x Pure Carbon Mixture: 20 Forge (Level 20) batches",
-      "80x Magical Wood: 80 Crafting batches"
+      "160x Enchanted Hardened Stone: 160 Shady Guy Shop batches",
+      "640x Gemstone Ingot: 160 Forge (Level 25) batches",
+      "640x Pure Redstone: 160 Forge (Level 20) batches",
+      "1280x Pure Carbon Mixture: 160 Forge (Level 20) batches",
+      "640x Magical Wood: 640 Crafting batches"
     ]
   },
   {
@@ -340,11 +340,11 @@
     "rawCosts": [
       {
         "id": "coal",
-        "count": 640
+        "count": 5120
       },
       {
         "id": "gemstone_ore",
-        "count": 160
+        "count": 1280
       },
       {
         "id": "green_research_pack",
@@ -352,15 +352,15 @@
       },
       {
         "id": "hardened_stone",
-        "count": 2560
+        "count": 5120
       },
       {
         "id": "magical_log",
-        "count": 360
+        "count": 2880
       },
       {
         "id": "raw_redstone",
-        "count": 160
+        "count": 1280
       }
     ],
     "cumulativeCosts": [
@@ -376,11 +376,11 @@
     "cumulativeRawCosts": [
       {
         "id": "coal",
-        "count": 1920
+        "count": 15360
       },
       {
         "id": "gemstone_ore",
-        "count": 480
+        "count": 3840
       },
       {
         "id": "green_research_pack",
@@ -388,32 +388,32 @@
       },
       {
         "id": "hardened_stone",
-        "count": 7680
+        "count": 15360
       },
       {
         "id": "magical_log",
-        "count": 1080
+        "count": 8640
       },
       {
         "id": "raw_redstone",
-        "count": 480
+        "count": 3840
       }
     ],
     "steps": [
       "40x Red Research Pack: 40 Shady Guy Shop batches",
-      "40x Enchanted Hardened Stone: 40 Shady Guy Shop batches",
-      "40x Gemstone Ingot: 10 Forge (Level 25) batches",
-      "40x Pure Redstone: 10 Forge (Level 20) batches",
-      "80x Pure Carbon Mixture: 10 Forge (Level 20) batches",
-      "40x Magical Wood: 40 Crafting batches"
+      "80x Enchanted Hardened Stone: 80 Shady Guy Shop batches",
+      "320x Gemstone Ingot: 80 Forge (Level 25) batches",
+      "320x Pure Redstone: 80 Forge (Level 20) batches",
+      "640x Pure Carbon Mixture: 80 Forge (Level 20) batches",
+      "320x Magical Wood: 320 Crafting batches"
     ],
     "cumulativeSteps": [
       "120x Red Research Pack: 120 Shady Guy Shop batches",
-      "120x Enchanted Hardened Stone: 120 Shady Guy Shop batches",
-      "120x Gemstone Ingot: 30 Forge (Level 25) batches",
-      "120x Pure Redstone: 30 Forge (Level 20) batches",
-      "240x Pure Carbon Mixture: 30 Forge (Level 20) batches",
-      "120x Magical Wood: 120 Crafting batches"
+      "240x Enchanted Hardened Stone: 240 Shady Guy Shop batches",
+      "960x Gemstone Ingot: 240 Forge (Level 25) batches",
+      "960x Pure Redstone: 240 Forge (Level 20) batches",
+      "1920x Pure Carbon Mixture: 240 Forge (Level 20) batches",
+      "960x Magical Wood: 960 Crafting batches"
     ]
   },
   {
@@ -436,11 +436,11 @@
     "rawCosts": [
       {
         "id": "coal",
-        "count": 768
+        "count": 6144
       },
       {
         "id": "gemstone_ore",
-        "count": 192
+        "count": 1536
       },
       {
         "id": "green_research_pack",
@@ -448,15 +448,15 @@
       },
       {
         "id": "hardened_stone",
-        "count": 3072
+        "count": 6144
       },
       {
         "id": "magical_log",
-        "count": 432
+        "count": 3456
       },
       {
         "id": "raw_redstone",
-        "count": 192
+        "count": 1536
       }
     ],
     "cumulativeCosts": [
@@ -472,11 +472,11 @@
     "cumulativeRawCosts": [
       {
         "id": "coal",
-        "count": 2688
+        "count": 21504
       },
       {
         "id": "gemstone_ore",
-        "count": 672
+        "count": 5376
       },
       {
         "id": "green_research_pack",
@@ -484,32 +484,32 @@
       },
       {
         "id": "hardened_stone",
-        "count": 10752
+        "count": 21504
       },
       {
         "id": "magical_log",
-        "count": 1512
+        "count": 12096
       },
       {
         "id": "raw_redstone",
-        "count": 672
+        "count": 5376
       }
     ],
     "steps": [
       "48x Red Research Pack: 48 Shady Guy Shop batches",
-      "48x Enchanted Hardened Stone: 48 Shady Guy Shop batches",
-      "48x Gemstone Ingot: 12 Forge (Level 25) batches",
-      "48x Pure Redstone: 12 Forge (Level 20) batches",
-      "96x Pure Carbon Mixture: 12 Forge (Level 20) batches",
-      "48x Magical Wood: 48 Crafting batches"
+      "96x Enchanted Hardened Stone: 96 Shady Guy Shop batches",
+      "384x Gemstone Ingot: 96 Forge (Level 25) batches",
+      "384x Pure Redstone: 96 Forge (Level 20) batches",
+      "768x Pure Carbon Mixture: 96 Forge (Level 20) batches",
+      "384x Magical Wood: 384 Crafting batches"
     ],
     "cumulativeSteps": [
       "168x Red Research Pack: 168 Shady Guy Shop batches",
-      "168x Enchanted Hardened Stone: 168 Shady Guy Shop batches",
-      "168x Gemstone Ingot: 42 Forge (Level 25) batches",
-      "168x Pure Redstone: 42 Forge (Level 20) batches",
-      "336x Pure Carbon Mixture: 42 Forge (Level 20) batches",
-      "168x Magical Wood: 168 Crafting batches"
+      "336x Enchanted Hardened Stone: 336 Shady Guy Shop batches",
+      "1344x Gemstone Ingot: 336 Forge (Level 25) batches",
+      "1344x Pure Redstone: 336 Forge (Level 20) batches",
+      "2688x Pure Carbon Mixture: 336 Forge (Level 20) batches",
+      "1344x Magical Wood: 1344 Crafting batches"
     ]
   },
   {
@@ -531,11 +531,11 @@
     "rawCosts": [
       {
         "id": "coal",
-        "count": 896
+        "count": 7168
       },
       {
         "id": "gemstone_ore",
-        "count": 224
+        "count": 1792
       },
       {
         "id": "green_research_pack",
@@ -543,15 +543,15 @@
       },
       {
         "id": "hardened_stone",
-        "count": 3584
+        "count": 7168
       },
       {
         "id": "magical_log",
-        "count": 504
+        "count": 4032
       },
       {
         "id": "raw_redstone",
-        "count": 224
+        "count": 1792
       }
     ],
     "cumulativeCosts": [
@@ -567,11 +567,11 @@
     "cumulativeRawCosts": [
       {
         "id": "coal",
-        "count": 3584
+        "count": 28672
       },
       {
         "id": "gemstone_ore",
-        "count": 896
+        "count": 7168
       },
       {
         "id": "green_research_pack",
@@ -579,32 +579,32 @@
       },
       {
         "id": "hardened_stone",
-        "count": 14336
+        "count": 28672
       },
       {
         "id": "magical_log",
-        "count": 2016
+        "count": 16128
       },
       {
         "id": "raw_redstone",
-        "count": 896
+        "count": 7168
       }
     ],
     "steps": [
       "56x Red Research Pack: 56 Shady Guy Shop batches",
-      "56x Enchanted Hardened Stone: 56 Shady Guy Shop batches",
-      "56x Gemstone Ingot: 14 Forge (Level 25) batches",
-      "56x Pure Redstone: 14 Forge (Level 20) batches",
-      "112x Pure Carbon Mixture: 14 Forge (Level 20) batches",
-      "56x Magical Wood: 56 Crafting batches"
+      "112x Enchanted Hardened Stone: 112 Shady Guy Shop batches",
+      "448x Gemstone Ingot: 112 Forge (Level 25) batches",
+      "448x Pure Redstone: 112 Forge (Level 20) batches",
+      "896x Pure Carbon Mixture: 112 Forge (Level 20) batches",
+      "448x Magical Wood: 448 Crafting batches"
     ],
     "cumulativeSteps": [
       "224x Red Research Pack: 224 Shady Guy Shop batches",
-      "224x Enchanted Hardened Stone: 224 Shady Guy Shop batches",
-      "224x Gemstone Ingot: 56 Forge (Level 25) batches",
-      "224x Pure Redstone: 56 Forge (Level 20) batches",
-      "448x Pure Carbon Mixture: 56 Forge (Level 20) batches",
-      "224x Magical Wood: 224 Crafting batches"
+      "448x Enchanted Hardened Stone: 448 Shady Guy Shop batches",
+      "1792x Gemstone Ingot: 448 Forge (Level 25) batches",
+      "1792x Pure Redstone: 448 Forge (Level 20) batches",
+      "3584x Pure Carbon Mixture: 448 Forge (Level 20) batches",
+      "1792x Magical Wood: 1792 Crafting batches"
     ]
   },
   {
@@ -626,11 +626,11 @@
     "rawCosts": [
       {
         "id": "coal",
-        "count": 1024
+        "count": 8192
       },
       {
         "id": "gemstone_ore",
-        "count": 256
+        "count": 2048
       },
       {
         "id": "green_research_pack",
@@ -638,15 +638,15 @@
       },
       {
         "id": "hardened_stone",
-        "count": 4096
+        "count": 8192
       },
       {
         "id": "magical_log",
-        "count": 576
+        "count": 4608
       },
       {
         "id": "raw_redstone",
-        "count": 256
+        "count": 2048
       }
     ],
     "cumulativeCosts": [
@@ -662,11 +662,11 @@
     "cumulativeRawCosts": [
       {
         "id": "coal",
-        "count": 4608
+        "count": 36864
       },
       {
         "id": "gemstone_ore",
-        "count": 1152
+        "count": 9216
       },
       {
         "id": "green_research_pack",
@@ -674,32 +674,32 @@
       },
       {
         "id": "hardened_stone",
-        "count": 18432
+        "count": 36864
       },
       {
         "id": "magical_log",
-        "count": 2592
+        "count": 20736
       },
       {
         "id": "raw_redstone",
-        "count": 1152
+        "count": 9216
       }
     ],
     "steps": [
       "64x Red Research Pack: 64 Shady Guy Shop batches",
-      "64x Enchanted Hardened Stone: 64 Shady Guy Shop batches",
-      "64x Gemstone Ingot: 16 Forge (Level 25) batches",
-      "64x Pure Redstone: 16 Forge (Level 20) batches",
-      "128x Pure Carbon Mixture: 16 Forge (Level 20) batches",
-      "64x Magical Wood: 64 Crafting batches"
+      "128x Enchanted Hardened Stone: 128 Shady Guy Shop batches",
+      "512x Gemstone Ingot: 128 Forge (Level 25) batches",
+      "512x Pure Redstone: 128 Forge (Level 20) batches",
+      "1024x Pure Carbon Mixture: 128 Forge (Level 20) batches",
+      "512x Magical Wood: 512 Crafting batches"
     ],
     "cumulativeSteps": [
       "288x Red Research Pack: 288 Shady Guy Shop batches",
-      "288x Enchanted Hardened Stone: 288 Shady Guy Shop batches",
-      "288x Gemstone Ingot: 72 Forge (Level 25) batches",
-      "288x Pure Redstone: 72 Forge (Level 20) batches",
-      "576x Pure Carbon Mixture: 72 Forge (Level 20) batches",
-      "288x Magical Wood: 288 Crafting batches"
+      "576x Enchanted Hardened Stone: 576 Shady Guy Shop batches",
+      "2304x Gemstone Ingot: 576 Forge (Level 25) batches",
+      "2304x Pure Redstone: 576 Forge (Level 20) batches",
+      "4608x Pure Carbon Mixture: 576 Forge (Level 20) batches",
+      "2304x Magical Wood: 2304 Crafting batches"
     ]
   },
   {
@@ -721,11 +721,11 @@
     "rawCosts": [
       {
         "id": "coal",
-        "count": 1152
+        "count": 9216
       },
       {
         "id": "gemstone_ore",
-        "count": 288
+        "count": 2304
       },
       {
         "id": "green_research_pack",
@@ -733,15 +733,15 @@
       },
       {
         "id": "hardened_stone",
-        "count": 4608
+        "count": 9216
       },
       {
         "id": "magical_log",
-        "count": 648
+        "count": 5184
       },
       {
         "id": "raw_redstone",
-        "count": 288
+        "count": 2304
       }
     ],
     "cumulativeCosts": [
@@ -757,11 +757,11 @@
     "cumulativeRawCosts": [
       {
         "id": "coal",
-        "count": 5760
+        "count": 46080
       },
       {
         "id": "gemstone_ore",
-        "count": 1440
+        "count": 11520
       },
       {
         "id": "green_research_pack",
@@ -769,32 +769,32 @@
       },
       {
         "id": "hardened_stone",
-        "count": 23040
+        "count": 46080
       },
       {
         "id": "magical_log",
-        "count": 3240
+        "count": 25920
       },
       {
         "id": "raw_redstone",
-        "count": 1440
+        "count": 11520
       }
     ],
     "steps": [
       "72x Red Research Pack: 72 Shady Guy Shop batches",
-      "72x Enchanted Hardened Stone: 72 Shady Guy Shop batches",
-      "72x Gemstone Ingot: 18 Forge (Level 25) batches",
-      "72x Pure Redstone: 18 Forge (Level 20) batches",
-      "144x Pure Carbon Mixture: 18 Forge (Level 20) batches",
-      "72x Magical Wood: 72 Crafting batches"
+      "144x Enchanted Hardened Stone: 144 Shady Guy Shop batches",
+      "576x Gemstone Ingot: 144 Forge (Level 25) batches",
+      "576x Pure Redstone: 144 Forge (Level 20) batches",
+      "1152x Pure Carbon Mixture: 144 Forge (Level 20) batches",
+      "576x Magical Wood: 576 Crafting batches"
     ],
     "cumulativeSteps": [
       "360x Red Research Pack: 360 Shady Guy Shop batches",
-      "360x Enchanted Hardened Stone: 360 Shady Guy Shop batches",
-      "360x Gemstone Ingot: 90 Forge (Level 25) batches",
-      "360x Pure Redstone: 90 Forge (Level 20) batches",
-      "720x Pure Carbon Mixture: 90 Forge (Level 20) batches",
-      "360x Magical Wood: 360 Crafting batches"
+      "720x Enchanted Hardened Stone: 720 Shady Guy Shop batches",
+      "2880x Gemstone Ingot: 720 Forge (Level 25) batches",
+      "2880x Pure Redstone: 720 Forge (Level 20) batches",
+      "5760x Pure Carbon Mixture: 720 Forge (Level 20) batches",
+      "2880x Magical Wood: 2880 Crafting batches"
     ]
   },
   {
@@ -816,11 +816,11 @@
     "rawCosts": [
       {
         "id": "coal",
-        "count": 1280
+        "count": 10240
       },
       {
         "id": "gemstone_ore",
-        "count": 320
+        "count": 2560
       },
       {
         "id": "green_research_pack",
@@ -828,15 +828,15 @@
       },
       {
         "id": "hardened_stone",
-        "count": 5120
+        "count": 10240
       },
       {
         "id": "magical_log",
-        "count": 720
+        "count": 5760
       },
       {
         "id": "raw_redstone",
-        "count": 320
+        "count": 2560
       }
     ],
     "cumulativeCosts": [
@@ -852,11 +852,11 @@
     "cumulativeRawCosts": [
       {
         "id": "coal",
-        "count": 7040
+        "count": 56320
       },
       {
         "id": "gemstone_ore",
-        "count": 1760
+        "count": 14080
       },
       {
         "id": "green_research_pack",
@@ -864,32 +864,32 @@
       },
       {
         "id": "hardened_stone",
-        "count": 28160
+        "count": 56320
       },
       {
         "id": "magical_log",
-        "count": 3960
+        "count": 31680
       },
       {
         "id": "raw_redstone",
-        "count": 1760
+        "count": 14080
       }
     ],
     "steps": [
       "80x Red Research Pack: 80 Shady Guy Shop batches",
-      "80x Enchanted Hardened Stone: 80 Shady Guy Shop batches",
-      "80x Gemstone Ingot: 20 Forge (Level 25) batches",
-      "80x Pure Redstone: 20 Forge (Level 20) batches",
-      "160x Pure Carbon Mixture: 20 Forge (Level 20) batches",
-      "80x Magical Wood: 80 Crafting batches"
+      "160x Enchanted Hardened Stone: 160 Shady Guy Shop batches",
+      "640x Gemstone Ingot: 160 Forge (Level 25) batches",
+      "640x Pure Redstone: 160 Forge (Level 20) batches",
+      "1280x Pure Carbon Mixture: 160 Forge (Level 20) batches",
+      "640x Magical Wood: 640 Crafting batches"
     ],
     "cumulativeSteps": [
       "440x Red Research Pack: 440 Shady Guy Shop batches",
-      "440x Enchanted Hardened Stone: 440 Shady Guy Shop batches",
-      "440x Gemstone Ingot: 110 Forge (Level 25) batches",
-      "440x Pure Redstone: 110 Forge (Level 20) batches",
-      "880x Pure Carbon Mixture: 110 Forge (Level 20) batches",
-      "440x Magical Wood: 440 Crafting batches"
+      "880x Enchanted Hardened Stone: 880 Shady Guy Shop batches",
+      "3520x Gemstone Ingot: 880 Forge (Level 25) batches",
+      "3520x Pure Redstone: 880 Forge (Level 20) batches",
+      "7040x Pure Carbon Mixture: 880 Forge (Level 20) batches",
+      "3520x Magical Wood: 3520 Crafting batches"
     ]
   },
   {
@@ -911,11 +911,11 @@
     "rawCosts": [
       {
         "id": "coal",
-        "count": 1408
+        "count": 11264
       },
       {
         "id": "gemstone_ore",
-        "count": 352
+        "count": 2816
       },
       {
         "id": "green_research_pack",
@@ -923,15 +923,15 @@
       },
       {
         "id": "hardened_stone",
-        "count": 5632
+        "count": 11264
       },
       {
         "id": "magical_log",
-        "count": 792
+        "count": 6336
       },
       {
         "id": "raw_redstone",
-        "count": 352
+        "count": 2816
       }
     ],
     "cumulativeCosts": [
@@ -947,11 +947,11 @@
     "cumulativeRawCosts": [
       {
         "id": "coal",
-        "count": 8448
+        "count": 67584
       },
       {
         "id": "gemstone_ore",
-        "count": 2112
+        "count": 16896
       },
       {
         "id": "green_research_pack",
@@ -959,32 +959,32 @@
       },
       {
         "id": "hardened_stone",
-        "count": 33792
+        "count": 67584
       },
       {
         "id": "magical_log",
-        "count": 4752
+        "count": 38016
       },
       {
         "id": "raw_redstone",
-        "count": 2112
+        "count": 16896
       }
     ],
     "steps": [
       "88x Red Research Pack: 88 Shady Guy Shop batches",
-      "88x Enchanted Hardened Stone: 88 Shady Guy Shop batches",
-      "88x Gemstone Ingot: 22 Forge (Level 25) batches",
-      "88x Pure Redstone: 22 Forge (Level 20) batches",
-      "176x Pure Carbon Mixture: 22 Forge (Level 20) batches",
-      "88x Magical Wood: 88 Crafting batches"
+      "176x Enchanted Hardened Stone: 176 Shady Guy Shop batches",
+      "704x Gemstone Ingot: 176 Forge (Level 25) batches",
+      "704x Pure Redstone: 176 Forge (Level 20) batches",
+      "1408x Pure Carbon Mixture: 176 Forge (Level 20) batches",
+      "704x Magical Wood: 704 Crafting batches"
     ],
     "cumulativeSteps": [
       "528x Red Research Pack: 528 Shady Guy Shop batches",
-      "528x Enchanted Hardened Stone: 528 Shady Guy Shop batches",
-      "528x Gemstone Ingot: 132 Forge (Level 25) batches",
-      "528x Pure Redstone: 132 Forge (Level 20) batches",
-      "1056x Pure Carbon Mixture: 132 Forge (Level 20) batches",
-      "528x Magical Wood: 528 Crafting batches"
+      "1056x Enchanted Hardened Stone: 1056 Shady Guy Shop batches",
+      "4224x Gemstone Ingot: 1056 Forge (Level 25) batches",
+      "4224x Pure Redstone: 1056 Forge (Level 20) batches",
+      "8448x Pure Carbon Mixture: 1056 Forge (Level 20) batches",
+      "4224x Magical Wood: 4224 Crafting batches"
     ]
   },
   {
@@ -1006,11 +1006,11 @@
     "rawCosts": [
       {
         "id": "coal",
-        "count": 1536
+        "count": 12288
       },
       {
         "id": "gemstone_ore",
-        "count": 384
+        "count": 3072
       },
       {
         "id": "green_research_pack",
@@ -1018,15 +1018,15 @@
       },
       {
         "id": "hardened_stone",
-        "count": 6144
+        "count": 12288
       },
       {
         "id": "magical_log",
-        "count": 864
+        "count": 6912
       },
       {
         "id": "raw_redstone",
-        "count": 384
+        "count": 3072
       }
     ],
     "cumulativeCosts": [
@@ -1042,11 +1042,11 @@
     "cumulativeRawCosts": [
       {
         "id": "coal",
-        "count": 9984
+        "count": 79872
       },
       {
         "id": "gemstone_ore",
-        "count": 2496
+        "count": 19968
       },
       {
         "id": "green_research_pack",
@@ -1054,32 +1054,32 @@
       },
       {
         "id": "hardened_stone",
-        "count": 39936
+        "count": 79872
       },
       {
         "id": "magical_log",
-        "count": 5616
+        "count": 44928
       },
       {
         "id": "raw_redstone",
-        "count": 2496
+        "count": 19968
       }
     ],
     "steps": [
       "96x Red Research Pack: 96 Shady Guy Shop batches",
-      "96x Enchanted Hardened Stone: 96 Shady Guy Shop batches",
-      "96x Gemstone Ingot: 24 Forge (Level 25) batches",
-      "96x Pure Redstone: 24 Forge (Level 20) batches",
-      "192x Pure Carbon Mixture: 24 Forge (Level 20) batches",
-      "96x Magical Wood: 96 Crafting batches"
+      "192x Enchanted Hardened Stone: 192 Shady Guy Shop batches",
+      "768x Gemstone Ingot: 192 Forge (Level 25) batches",
+      "768x Pure Redstone: 192 Forge (Level 20) batches",
+      "1536x Pure Carbon Mixture: 192 Forge (Level 20) batches",
+      "768x Magical Wood: 768 Crafting batches"
     ],
     "cumulativeSteps": [
       "624x Red Research Pack: 624 Shady Guy Shop batches",
-      "624x Enchanted Hardened Stone: 624 Shady Guy Shop batches",
-      "624x Gemstone Ingot: 156 Forge (Level 25) batches",
-      "624x Pure Redstone: 156 Forge (Level 20) batches",
-      "1248x Pure Carbon Mixture: 156 Forge (Level 20) batches",
-      "624x Magical Wood: 624 Crafting batches"
+      "1248x Enchanted Hardened Stone: 1248 Shady Guy Shop batches",
+      "4992x Gemstone Ingot: 1248 Forge (Level 25) batches",
+      "4992x Pure Redstone: 1248 Forge (Level 20) batches",
+      "9984x Pure Carbon Mixture: 1248 Forge (Level 20) batches",
+      "4992x Magical Wood: 4992 Crafting batches"
     ]
   },
   {
@@ -1102,11 +1102,11 @@
     "rawCosts": [
       {
         "id": "coal",
-        "count": 1664
+        "count": 13312
       },
       {
         "id": "gemstone_ore",
-        "count": 416
+        "count": 3328
       },
       {
         "id": "green_research_pack",
@@ -1114,15 +1114,15 @@
       },
       {
         "id": "hardened_stone",
-        "count": 6656
+        "count": 13312
       },
       {
         "id": "magical_log",
-        "count": 936
+        "count": 7488
       },
       {
         "id": "raw_redstone",
-        "count": 416
+        "count": 3328
       }
     ],
     "cumulativeCosts": [
@@ -1138,11 +1138,11 @@
     "cumulativeRawCosts": [
       {
         "id": "coal",
-        "count": 11648
+        "count": 93184
       },
       {
         "id": "gemstone_ore",
-        "count": 2912
+        "count": 23296
       },
       {
         "id": "green_research_pack",
@@ -1150,32 +1150,32 @@
       },
       {
         "id": "hardened_stone",
-        "count": 46592
+        "count": 93184
       },
       {
         "id": "magical_log",
-        "count": 6552
+        "count": 52416
       },
       {
         "id": "raw_redstone",
-        "count": 2912
+        "count": 23296
       }
     ],
     "steps": [
       "104x Red Research Pack: 104 Shady Guy Shop batches",
-      "104x Enchanted Hardened Stone: 104 Shady Guy Shop batches",
-      "104x Gemstone Ingot: 26 Forge (Level 25) batches",
-      "104x Pure Redstone: 26 Forge (Level 20) batches",
-      "208x Pure Carbon Mixture: 26 Forge (Level 20) batches",
-      "104x Magical Wood: 104 Crafting batches"
+      "208x Enchanted Hardened Stone: 208 Shady Guy Shop batches",
+      "832x Gemstone Ingot: 208 Forge (Level 25) batches",
+      "832x Pure Redstone: 208 Forge (Level 20) batches",
+      "1664x Pure Carbon Mixture: 208 Forge (Level 20) batches",
+      "832x Magical Wood: 832 Crafting batches"
     ],
     "cumulativeSteps": [
       "728x Red Research Pack: 728 Shady Guy Shop batches",
-      "728x Enchanted Hardened Stone: 728 Shady Guy Shop batches",
-      "728x Gemstone Ingot: 182 Forge (Level 25) batches",
-      "728x Pure Redstone: 182 Forge (Level 20) batches",
-      "1456x Pure Carbon Mixture: 182 Forge (Level 20) batches",
-      "728x Magical Wood: 728 Crafting batches"
+      "1456x Enchanted Hardened Stone: 1456 Shady Guy Shop batches",
+      "5824x Gemstone Ingot: 1456 Forge (Level 25) batches",
+      "5824x Pure Redstone: 1456 Forge (Level 20) batches",
+      "11648x Pure Carbon Mixture: 1456 Forge (Level 20) batches",
+      "5824x Magical Wood: 5824 Crafting batches"
     ]
   },
   {
@@ -1202,15 +1202,15 @@
       },
       {
         "id": "coal",
-        "count": 10432
+        "count": 16000
       },
       {
         "id": "gemstone_ore",
-        "count": 208
+        "count": 1600
       },
       {
         "id": "hardened_stone",
-        "count": 41600
+        "count": 44800
       },
       {
         "id": "lapis_ore",
@@ -1218,11 +1218,11 @@
       },
       {
         "id": "magical_log",
-        "count": 5868
+        "count": 9000
       },
       {
         "id": "raw_redstone",
-        "count": 208
+        "count": 1600
       }
     ],
     "cumulativeCosts": [
@@ -1246,11 +1246,11 @@
       },
       {
         "id": "coal",
-        "count": 11648
+        "count": 93184
       },
       {
         "id": "gemstone_ore",
-        "count": 2912
+        "count": 23296
       },
       {
         "id": "green_research_pack",
@@ -1258,34 +1258,34 @@
       },
       {
         "id": "hardened_stone",
-        "count": 46592
+        "count": 93184
       },
       {
         "id": "magical_log",
-        "count": 6552
+        "count": 52416
       },
       {
         "id": "raw_redstone",
-        "count": 2912
+        "count": 23296
       }
     ],
     "steps": [
       "50x Green Research Pack: 50 Shady Guy Shop batches",
       "50x Red Research Pack: 50 Shady Guy Shop batches",
       "400x Lapis Ingot: 100 Forge (Level 31) batches",
-      "650x Enchanted Hardened Stone: 650 Shady Guy Shop batches",
-      "50x Gemstone Ingot: 13 Forge (Level 25) batches (2 extra produced)",
-      "50x Pure Redstone: 13 Forge (Level 20) batches (2 extra produced)",
-      "1304x Pure Carbon Mixture: 163 Forge (Level 20) batches",
-      "652x Magical Wood: 652 Crafting batches"
+      "700x Enchanted Hardened Stone: 700 Shady Guy Shop batches",
+      "400x Gemstone Ingot: 100 Forge (Level 25) batches",
+      "400x Pure Redstone: 100 Forge (Level 20) batches",
+      "2000x Pure Carbon Mixture: 250 Forge (Level 20) batches",
+      "1000x Magical Wood: 1000 Crafting batches"
     ],
     "cumulativeSteps": [
       "728x Red Research Pack: 728 Shady Guy Shop batches",
-      "728x Enchanted Hardened Stone: 728 Shady Guy Shop batches",
-      "728x Gemstone Ingot: 182 Forge (Level 25) batches",
-      "728x Pure Redstone: 182 Forge (Level 20) batches",
-      "1456x Pure Carbon Mixture: 182 Forge (Level 20) batches",
-      "728x Magical Wood: 728 Crafting batches"
+      "1456x Enchanted Hardened Stone: 1456 Shady Guy Shop batches",
+      "5824x Gemstone Ingot: 1456 Forge (Level 25) batches",
+      "5824x Pure Redstone: 1456 Forge (Level 20) batches",
+      "11648x Pure Carbon Mixture: 1456 Forge (Level 20) batches",
+      "5824x Magical Wood: 5824 Crafting batches"
     ]
   },
   {
@@ -1311,15 +1311,15 @@
       },
       {
         "id": "coal",
-        "count": 11456
+        "count": 17600
       },
       {
         "id": "gemstone_ore",
-        "count": 224
+        "count": 1760
       },
       {
         "id": "hardened_stone",
-        "count": 45760
+        "count": 49280
       },
       {
         "id": "lapis_ore",
@@ -1327,11 +1327,11 @@
       },
       {
         "id": "magical_log",
-        "count": 6444
+        "count": 9900
       },
       {
         "id": "raw_redstone",
-        "count": 224
+        "count": 1760
       }
     ],
     "cumulativeCosts": [
@@ -1355,11 +1355,11 @@
       },
       {
         "id": "coal",
-        "count": 11648
+        "count": 93184
       },
       {
         "id": "gemstone_ore",
-        "count": 2912
+        "count": 23296
       },
       {
         "id": "green_research_pack",
@@ -1367,34 +1367,34 @@
       },
       {
         "id": "hardened_stone",
-        "count": 46592
+        "count": 93184
       },
       {
         "id": "magical_log",
-        "count": 6552
+        "count": 52416
       },
       {
         "id": "raw_redstone",
-        "count": 2912
+        "count": 23296
       }
     ],
     "steps": [
       "55x Green Research Pack: 55 Shady Guy Shop batches",
       "55x Red Research Pack: 55 Shady Guy Shop batches",
       "440x Lapis Ingot: 110 Forge (Level 31) batches",
-      "715x Enchanted Hardened Stone: 715 Shady Guy Shop batches",
-      "55x Gemstone Ingot: 14 Forge (Level 25) batches (1 extra produced)",
-      "55x Pure Redstone: 14 Forge (Level 20) batches (1 extra produced)",
-      "1432x Pure Carbon Mixture: 179 Forge (Level 20) batches",
-      "716x Magical Wood: 716 Crafting batches"
+      "770x Enchanted Hardened Stone: 770 Shady Guy Shop batches",
+      "440x Gemstone Ingot: 110 Forge (Level 25) batches",
+      "440x Pure Redstone: 110 Forge (Level 20) batches",
+      "2200x Pure Carbon Mixture: 275 Forge (Level 20) batches",
+      "1100x Magical Wood: 1100 Crafting batches"
     ],
     "cumulativeSteps": [
       "728x Red Research Pack: 728 Shady Guy Shop batches",
-      "728x Enchanted Hardened Stone: 728 Shady Guy Shop batches",
-      "728x Gemstone Ingot: 182 Forge (Level 25) batches",
-      "728x Pure Redstone: 182 Forge (Level 20) batches",
-      "1456x Pure Carbon Mixture: 182 Forge (Level 20) batches",
-      "728x Magical Wood: 728 Crafting batches"
+      "1456x Enchanted Hardened Stone: 1456 Shady Guy Shop batches",
+      "5824x Gemstone Ingot: 1456 Forge (Level 25) batches",
+      "5824x Pure Redstone: 1456 Forge (Level 20) batches",
+      "11648x Pure Carbon Mixture: 1456 Forge (Level 20) batches",
+      "5824x Magical Wood: 5824 Crafting batches"
     ]
   },
   {
@@ -1422,15 +1422,15 @@
       },
       {
         "id": "coal",
-        "count": 12480
+        "count": 19200
       },
       {
         "id": "gemstone_ore",
-        "count": 240
+        "count": 1920
       },
       {
         "id": "hardened_stone",
-        "count": 49920
+        "count": 53760
       },
       {
         "id": "lapis_ore",
@@ -1438,11 +1438,11 @@
       },
       {
         "id": "magical_log",
-        "count": 7020
+        "count": 10800
       },
       {
         "id": "raw_redstone",
-        "count": 240
+        "count": 1920
       }
     ],
     "cumulativeCosts": [
@@ -1466,11 +1466,11 @@
       },
       {
         "id": "coal",
-        "count": 11648
+        "count": 93184
       },
       {
         "id": "gemstone_ore",
-        "count": 2912
+        "count": 23296
       },
       {
         "id": "green_research_pack",
@@ -1478,34 +1478,34 @@
       },
       {
         "id": "hardened_stone",
-        "count": 46592
+        "count": 93184
       },
       {
         "id": "magical_log",
-        "count": 6552
+        "count": 52416
       },
       {
         "id": "raw_redstone",
-        "count": 2912
+        "count": 23296
       }
     ],
     "steps": [
       "60x Green Research Pack: 60 Shady Guy Shop batches",
       "60x Red Research Pack: 60 Shady Guy Shop batches",
       "480x Lapis Ingot: 120 Forge (Level 31) batches",
-      "780x Enchanted Hardened Stone: 780 Shady Guy Shop batches",
-      "60x Gemstone Ingot: 15 Forge (Level 25) batches",
-      "60x Pure Redstone: 15 Forge (Level 20) batches",
-      "1560x Pure Carbon Mixture: 195 Forge (Level 20) batches",
-      "780x Magical Wood: 780 Crafting batches"
+      "840x Enchanted Hardened Stone: 840 Shady Guy Shop batches",
+      "480x Gemstone Ingot: 120 Forge (Level 25) batches",
+      "480x Pure Redstone: 120 Forge (Level 20) batches",
+      "2400x Pure Carbon Mixture: 300 Forge (Level 20) batches",
+      "1200x Magical Wood: 1200 Crafting batches"
     ],
     "cumulativeSteps": [
       "728x Red Research Pack: 728 Shady Guy Shop batches",
-      "728x Enchanted Hardened Stone: 728 Shady Guy Shop batches",
-      "728x Gemstone Ingot: 182 Forge (Level 25) batches",
-      "728x Pure Redstone: 182 Forge (Level 20) batches",
-      "1456x Pure Carbon Mixture: 182 Forge (Level 20) batches",
-      "728x Magical Wood: 728 Crafting batches"
+      "1456x Enchanted Hardened Stone: 1456 Shady Guy Shop batches",
+      "5824x Gemstone Ingot: 1456 Forge (Level 25) batches",
+      "5824x Pure Redstone: 1456 Forge (Level 20) batches",
+      "11648x Pure Carbon Mixture: 1456 Forge (Level 20) batches",
+      "5824x Magical Wood: 5824 Crafting batches"
     ]
   }
 ]

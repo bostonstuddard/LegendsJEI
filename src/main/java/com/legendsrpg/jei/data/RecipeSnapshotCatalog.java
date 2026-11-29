@@ -67,14 +67,7 @@ public final class RecipeSnapshotCatalog {
 			));
 		}
 		for (DropRecipeData recipe : data.dropRecipes()) {
-			List<String> notes = new ArrayList<>();
-			notes.add("Dropped by " + recipe.mobName());
-			notes.add(formatChance(recipe.chance()) + "% chance");
-			if (recipe.location() != null && !recipe.location().isBlank()) notes.add(recipe.location());
-			add(snapshots, new RecipeSnapshot(
-				"mob_drop/" + recipe.id(), recipe.mobName() + " Drop",
-				List.of(new IngredientDefinition(recipe.icon().id(), 1, recipe.mobName())), recipe.output(), notes
-			));
+			add(snapshots, MobDropSnapshots.create(recipe));
 		}
 		for (SourceRecipeData recipe : data.sourceRecipes()) {
 			List<String> notes = new ArrayList<>();
@@ -153,7 +146,4 @@ public final class RecipeSnapshotCatalog {
 		return value == Math.rint(value) ? Long.toString(Math.round(value)) : Double.toString(value);
 	}
 
-	private static String formatChance(double chance) {
-		return chance == Math.rint(chance) ? Long.toString(Math.round(chance)) : Double.toString(chance);
-	}
 }

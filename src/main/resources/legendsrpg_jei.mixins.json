@@ -1,7 +1,7 @@
 {
   "required": true,
   "package": "com.legendsrpg.jei.mixin",
-  "compatibilityLevel": "JAVA_21",
+  "compatibilityLevel": "JAVA_25",
   "client": [
     "JeiItemStackHelperMixin",
     "JeiStarterMixin",
@@ -10,13 +10,16 @@
     "JeiButtonSpritesMixin",
     "JeiFocusedRecipesMixin",
     "JeiIngredientLookupStateMixin",
+    "JeiBookmarkListMixin",
+    "JeiBookmarkManagerMixin",
     "JeiIconButtonMixin",
     "JeiOverlayButtonControllerMixin",
     "JeiIngredientSorterComparatorsMixin",
     "TitleScreenMixin",
     "jei.JeiConfigButtonControllerMixin",
-    "ContainerScreenButtonsMixin",
-    "JeiCenteredSearchMixin"
+    "JeiCenteredSearchMixin",
+    "ServerListMixin",
+    "jei.JeiCustomButtonClickMixin"
   ],
   "injectors": {
     "defaultRequire": 1

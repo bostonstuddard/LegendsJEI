@@ -6,7 +6,7 @@
       "count": 1
     },
     "methods": [
-      "Quest Reward: Mythron"
+      "The Hunt I: Mythron"
     ]
   },
   {
@@ -16,7 +16,7 @@
       "count": 1
     },
     "methods": [
-      "Quest Reward: Mythron"
+      "The Hunt I: Mythron"
     ]
   },
   {
@@ -36,7 +36,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Sab"
+      "Shop: Sab",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -46,7 +47,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Instability"
+      "Shop: Instability",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -78,7 +80,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Instability"
+      "Shop: Instability",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -122,7 +125,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Shady Guy"
+      "Shop: Shady Guy",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -143,7 +147,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Ryan"
+      "Shop: Ryan",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -153,7 +158,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Ryan"
+      "Shop: Ryan",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -163,7 +169,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Ryan"
+      "Shop: Ryan",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -173,7 +180,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Shady Guy"
+      "Shop: Shady Guy",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -204,7 +212,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Sab"
+      "Shop: Sab",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -214,7 +223,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Sab"
+      "Shop: Sab",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -247,7 +257,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Katelin"
+      "Shop: Katelin",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -257,7 +268,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Katelin"
+      "Shop: Katelin",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -267,7 +279,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Katelin"
+      "Shop: Katelin",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -285,7 +298,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Katelin"
+      "Shop: Katelin",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -305,7 +319,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Katelin"
+      "Shop: Katelin",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -315,7 +330,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Katelin"
+      "Shop: Katelin",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -403,7 +419,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: They Respawn"
+      "Shop: They Respawn",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -418,31 +435,14 @@
     ]
   },
   {
-    "id": "azalea_clippers",
-    "output": {
-      "id": "azalea_clippers",
-      "count": 1
-    },
-    "methods": []
-  },
-  {
-    "id": "azalea_petals",
-    "output": {
-      "id": "azalea_petals",
-      "count": 1
-    },
-    "methods": [
-      "Gathering: Flower Clippers"
-    ]
-  },
-  {
     "id": "bag_with_a_coin",
     "output": {
       "id": "bag_with_a_coin",
       "count": 1
     },
     "methods": [
-      "Shop: Costen Exchange"
+      "Shop: Costen Exchange",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -452,7 +452,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Manuel"
+      "Shop: Manuel",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -473,7 +474,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Manuel"
+      "Shop: Manuel",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -483,17 +485,7 @@
       "count": 1
     },
     "methods": [
-      "Shop: Manuel"
-    ]
-  },
-  {
-    "id": "basic_apiary",
-    "output": {
-      "id": "basic_apiary",
-      "count": 1
-    },
-    "methods": [
-      "Shop: Kimi",
+      "Shop: Manuel",
       "Raw resource breakdown available"
     ]
   },
@@ -509,23 +501,14 @@
     ]
   },
   {
-    "id": "beautiful_apiary",
-    "output": {
-      "id": "beautiful_apiary",
-      "count": 1
-    },
-    "methods": [
-      "Coming Soon: Kimi's Greenhouse"
-    ]
-  },
-  {
     "id": "big_stack_of_coins",
     "output": {
       "id": "big_stack_of_coins",
       "count": 1
     },
     "methods": [
-      "Shop: Costen Exchange"
+      "Shop: Costen Exchange",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -535,7 +518,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Katelin"
+      "Shop: Katelin",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -545,7 +529,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Costen Exchange"
+      "Shop: Costen Exchange",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -555,7 +540,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Sab"
+      "Shop: Sab",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -635,7 +621,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Costen Guard"
+      "Shop: Costen Guard",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -645,7 +632,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Costen Guard"
+      "Shop: Costen Guard",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -655,7 +643,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Costen Guard"
+      "Shop: Costen Guard",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -665,7 +654,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Titanbo"
+      "Shop: Titanbo",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -675,7 +665,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Sab"
+      "Shop: Sab",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -729,7 +720,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Mongrael"
+      "Shop: Mongrael",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -833,7 +825,8 @@
     },
     "methods": [
       "Crafting",
-      "Daily Reward: Daily Rewards"
+      "Daily Reward: Daily Rewards",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -844,7 +837,8 @@
     },
     "methods": [
       "Crafting",
-      "Daily Reward: Daily Rewards"
+      "Daily Reward: Daily Rewards",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -855,7 +849,8 @@
     },
     "methods": [
       "Crafting",
-      "Daily Reward: Daily Rewards"
+      "Daily Reward: Daily Rewards",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -866,7 +861,8 @@
     },
     "methods": [
       "Crafting",
-      "Daily Reward: Daily Rewards"
+      "Daily Reward: Daily Rewards",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -877,7 +873,8 @@
     },
     "methods": [
       "Crafting",
-      "Daily Reward: Daily Rewards"
+      "Daily Reward: Daily Rewards",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -888,7 +885,8 @@
     },
     "methods": [
       "Crafting",
-      "Daily Reward: Daily Rewards"
+      "Daily Reward: Daily Rewards",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -899,7 +897,8 @@
     },
     "methods": [
       "Crafting",
-      "Daily Reward: Daily Rewards"
+      "Daily Reward: Daily Rewards",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -919,7 +918,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Sab"
+      "Shop: Sab",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -950,7 +950,7 @@
       "count": 1
     },
     "methods": [
-      "Quest Reward: Mythron"
+      "The Hunt I: Mythron"
     ]
   },
   {
@@ -960,7 +960,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Sab"
+      "Shop: Sab",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -1046,7 +1047,6 @@
       "Crafting",
       "Mob Drop: Goblin Mage",
       "Mob Drop: Goblin Warrior",
-      "Mining: Mining",
       "Raw resource breakdown available"
     ]
   },
@@ -1057,7 +1057,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Manuel"
+      "Shop: Manuel",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -1067,7 +1068,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Manuel"
+      "Shop: Manuel",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -1088,7 +1090,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Manuel"
+      "Shop: Manuel",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -1098,7 +1101,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Manuel"
+      "Shop: Manuel",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -1119,7 +1123,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Manuel"
+      "Shop: Manuel",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -1140,7 +1145,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Manuel"
+      "Shop: Manuel",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -1175,7 +1181,6 @@
     },
     "methods": [
       "Crafting",
-      "Mining: Mining",
       "Raw resource breakdown available"
     ]
   },
@@ -1219,7 +1224,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Sab"
+      "Shop: Sab",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -1229,7 +1235,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Mongrael"
+      "Shop: Mongrael",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -1238,9 +1245,7 @@
       "id": "compact_deepslate",
       "count": 1
     },
-    "methods": [
-      "Mining: Mining"
-    ]
+    "methods": []
   },
   {
     "id": "compass_of_the_abyss",
@@ -1293,7 +1298,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: H3xKnight"
+      "Shop: H3xKnight",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -1315,7 +1321,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Manuel"
+      "Shop: Manuel",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -1336,7 +1343,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Manuel"
+      "Shop: Manuel",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -1372,7 +1380,6 @@
     "methods": [
       "Crafting",
       "Mob Drop: Goblin Mage",
-      "Mining: Mining",
       "Raw resource breakdown available"
     ]
   },
@@ -1383,7 +1390,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Onyx"
+      "Shop: Onyx",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -1415,7 +1423,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Onyx"
+      "Shop: Onyx",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -1436,7 +1445,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Costen Guard"
+      "Shop: Costen Guard",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -1471,7 +1481,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Costen Guard"
+      "Shop: Costen Guard",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -1481,7 +1492,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Costen Guard"
+      "Shop: Costen Guard",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -1506,16 +1518,6 @@
     ]
   },
   {
-    "id": "crimson_apiary",
-    "output": {
-      "id": "crimson_apiary",
-      "count": 1
-    },
-    "methods": [
-      "Coming Soon: Kimi's Greenhouse"
-    ]
-  },
-  {
     "id": "critter_lasso",
     "output": {
       "id": "critter_lasso",
@@ -1532,16 +1534,6 @@
     "methods": [
       "Shop: Spider Altar",
       "Raw resource breakdown available"
-    ]
-  },
-  {
-    "id": "dandelion_petals",
-    "output": {
-      "id": "dandelion_petals",
-      "count": 1
-    },
-    "methods": [
-      "Gathering: Flower Clippers"
     ]
   },
   {
@@ -1756,7 +1748,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Faniel"
+      "Shop: Faniel",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -1766,8 +1759,7 @@
       "count": 1
     },
     "methods": [
-      "Shop: The Hunt",
-      "Quest Reward: Jeremy"
+      "The Hunt I: Jeremy"
     ]
   },
   {
@@ -1890,7 +1882,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Sab"
+      "Shop: Sab",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -1992,7 +1985,8 @@
     "methods": [
       "Shop: Shady Guy",
       "Daily Reward: Daily Rewards",
-      "Mining Treasure Chest"
+      "Mining Treasure Chest",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -2002,7 +1996,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Micheal"
+      "Shop: Micheal",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -2039,7 +2034,8 @@
     "methods": [
       "Shop: Shady Guy",
       "Daily Reward: Daily Rewards",
-      "Mining Treasure Chest"
+      "Mining Treasure Chest",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -2128,7 +2124,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: H3xKnight"
+      "Shop: H3xKnight",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -2138,7 +2135,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: H3xKnight"
+      "Shop: H3xKnight",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -2148,7 +2146,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: H3xKnight"
+      "Shop: H3xKnight",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -2158,7 +2157,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: H3xKnight"
+      "Shop: H3xKnight",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -2168,7 +2168,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: H3xKnight"
+      "Shop: H3xKnight",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -2178,7 +2179,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: H3xKnight"
+      "Shop: H3xKnight",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -2188,7 +2190,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: H3xKnight"
+      "Shop: H3xKnight",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -2198,7 +2201,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: H3xKnight"
+      "Shop: H3xKnight",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -2208,7 +2212,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Frozen Chad"
+      "Shop: Frozen Chad",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -2218,7 +2223,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Karla"
+      "Shop: Karla",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -2252,7 +2258,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Onyx"
+      "Shop: Onyx",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -2262,7 +2269,7 @@
       "count": 1
     },
     "methods": [
-      "Quest Reward: Imkas"
+      "The Hunt I: Imkas"
     ]
   },
   {
@@ -2280,7 +2287,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Titanbo"
+      "Shop: Titanbo",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -2290,7 +2298,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Titanbo"
+      "Shop: Titanbo",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -2300,7 +2309,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Titanbo"
+      "Shop: Titanbo",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -2310,7 +2320,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Titanbo"
+      "Shop: Titanbo",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -2320,7 +2331,6 @@
       "count": 1
     },
     "methods": [
-      "Mining: Mining",
       "Daily Reward: Daily Rewards"
     ]
   },
@@ -2375,7 +2385,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Nile"
+      "Shop: Nile",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -2385,7 +2396,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Nile"
+      "Shop: Nile",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -2395,7 +2407,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Nile"
+      "Shop: Nile",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -2405,7 +2418,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Nile"
+      "Shop: Nile",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -2478,7 +2492,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Jack"
+      "Shop: Jack",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -2488,7 +2503,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Jack"
+      "Shop: Jack",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -2498,7 +2514,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Jack"
+      "Shop: Jack",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -2508,7 +2525,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Jack"
+      "Shop: Jack",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -2518,7 +2536,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Emilia"
+      "Shop: Emilia",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -2541,7 +2560,8 @@
     "methods": [
       "Shop: Cryptkeep",
       "Mob Drop: Crypt Walker",
-      "Daily Reward: Daily Rewards"
+      "Daily Reward: Daily Rewards",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -2551,7 +2571,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Cryptkeep"
+      "Shop: Cryptkeep",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -2561,7 +2582,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Cryptkeep"
+      "Shop: Cryptkeep",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -2571,7 +2593,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Cryptkeep"
+      "Shop: Cryptkeep",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -2623,7 +2646,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Sab"
+      "Shop: Sab",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -2633,7 +2657,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Instability"
+      "Shop: Instability",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -2654,7 +2679,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Instability"
+      "Shop: Instability",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -2675,7 +2701,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Cryptkeep"
+      "Shop: Cryptkeep",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -2685,7 +2712,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Cryptkeep"
+      "Shop: Cryptkeep",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -2695,7 +2723,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Cryptkeep"
+      "Shop: Cryptkeep",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -2705,7 +2734,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Cryptkeep"
+      "Shop: Cryptkeep",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -2814,7 +2844,6 @@
     },
     "methods": [
       "Crafting",
-      "Mining: Mining",
       "Raw resource breakdown available"
     ]
   },
@@ -2858,7 +2887,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Ryan"
+      "Shop: Ryan",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -2912,7 +2942,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Ashysomm"
+      "Shop: Ashysomm",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -2933,7 +2964,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Ashysomm"
+      "Shop: Ashysomm",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -2965,7 +2997,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Delilah"
+      "Shop: Delilah",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -2975,7 +3008,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Delilah"
+      "Shop: Delilah",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -2985,7 +3019,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Mongrael"
+      "Shop: Mongrael",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -2995,7 +3030,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Delilah"
+      "Shop: Delilah",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -3005,7 +3041,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Delilah"
+      "Shop: Delilah",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -3026,7 +3063,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Hawn"
+      "Shop: Hawn",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -3036,7 +3074,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Delilah"
+      "Shop: Delilah",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -3046,7 +3085,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Delilah"
+      "Shop: Delilah",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -3056,7 +3096,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Hawn"
+      "Shop: Hawn",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -3066,7 +3107,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Delilah"
+      "Shop: Delilah",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -3076,7 +3118,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Delilah"
+      "Shop: Delilah",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -3086,7 +3129,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Hawn"
+      "Shop: Hawn",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -3096,7 +3140,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Hawn"
+      "Shop: Hawn",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -3106,7 +3151,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Hawn"
+      "Shop: Hawn",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -3127,7 +3173,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Titanbo"
+      "Shop: Titanbo",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -3137,7 +3184,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Titanbo"
+      "Shop: Titanbo",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -3214,7 +3262,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Manuel"
+      "Shop: Manuel",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -3235,7 +3284,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Manuel"
+      "Shop: Manuel",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -3270,7 +3320,6 @@
     },
     "methods": [
       "Crafting",
-      "Mining: Mining",
       "Raw resource breakdown available"
     ]
   },
@@ -3322,7 +3371,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Ryan"
+      "Shop: Ryan",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -3343,7 +3393,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Sab"
+      "Shop: Sab",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -3418,9 +3469,7 @@
       "id": "hardened_stone",
       "count": 1
     },
-    "methods": [
-      "Mining: Mining"
-    ]
+    "methods": []
   },
   {
     "id": "haste_augment",
@@ -3429,7 +3478,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Ashysomm"
+      "Shop: Ashysomm",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -3450,7 +3500,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Sab"
+      "Shop: Sab",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -3476,23 +3527,14 @@
     ]
   },
   {
-    "id": "honey_jar",
-    "output": {
-      "id": "honey_jar",
-      "count": 1
-    },
-    "methods": [
-      "Apiary: Kimi's Apiary"
-    ]
-  },
-  {
     "id": "ice_bait",
     "output": {
       "id": "ice_bait",
       "count": 1
     },
     "methods": [
-      "Shop: Sab"
+      "Shop: Sab",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -3646,7 +3688,6 @@
     },
     "methods": [
       "Crafting",
-      "Mining: Mining",
       "Raw resource breakdown available"
     ]
   },
@@ -3679,7 +3720,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Costen Exchange"
+      "Shop: Costen Exchange",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -3689,7 +3731,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Spider Altar"
+      "Shop: Spider Altar",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -3809,7 +3852,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Manuel"
+      "Shop: Manuel",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -3830,7 +3874,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Manuel"
+      "Shop: Manuel",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -3866,7 +3911,6 @@
     "methods": [
       "Crafting",
       "Mob Drop: Goblin Warrior",
-      "Mining: Mining",
       "Raw resource breakdown available"
     ]
   },
@@ -3910,7 +3954,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Hawn"
+      "Shop: Hawn",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -3920,7 +3965,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Hawn"
+      "Shop: Hawn",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -3930,7 +3976,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Hawn"
+      "Shop: Hawn",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -3963,7 +4010,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Sab"
+      "Shop: Sab",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -3973,7 +4021,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Instability"
+      "Shop: Instability",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -4017,7 +4066,8 @@
     },
     "methods": [
       "Crafting",
-      "Daily Reward: Daily Rewards"
+      "Daily Reward: Daily Rewards",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -4108,7 +4158,6 @@
     },
     "methods": [
       "Crafting",
-      "Mining: Mining",
       "Raw resource breakdown available"
     ]
   },
@@ -4130,7 +4179,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Delilah"
+      "Shop: Delilah",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -4140,7 +4190,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Delilah"
+      "Shop: Delilah",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -4151,7 +4202,8 @@
     },
     "methods": [
       "Shop: Hawn",
-      "Mob Drop: Leaflet Zombie"
+      "Mob Drop: Leaflet Zombie",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -4161,7 +4213,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Delilah"
+      "Shop: Delilah",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -4171,7 +4224,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Delilah"
+      "Shop: Delilah",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -4214,7 +4268,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Hawn"
+      "Shop: Hawn",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -4235,7 +4290,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Onyx"
+      "Shop: Onyx",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -4245,7 +4301,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Onyx"
+      "Shop: Onyx",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -4255,7 +4312,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Onyx"
+      "Shop: Onyx",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -4265,7 +4323,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Onyx"
+      "Shop: Onyx",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -4275,7 +4334,7 @@
       "count": 1
     },
     "methods": [
-      "Secret Discovery: Orchestrated Dance"
+      "The Hunt II: Orchestrated Dance"
     ]
   },
   {
@@ -4285,7 +4344,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Sab"
+      "Shop: Sab",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -4295,7 +4355,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Nile"
+      "Shop: Nile",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -4350,7 +4411,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Jack"
+      "Shop: Jack",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -4381,7 +4443,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Jack"
+      "Shop: Jack",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -4536,7 +4599,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Onyx"
+      "Shop: Onyx",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -4546,7 +4610,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Onyx"
+      "Shop: Onyx",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -4635,9 +4700,7 @@
       "id": "mithril_ore",
       "count": 1
     },
-    "methods": [
-      "Mining: Mining"
-    ]
+    "methods": []
   },
   {
     "id": "mithril_sack",
@@ -4657,7 +4720,6 @@
       "count": 1
     },
     "methods": [
-      "Mining: Mining",
       "Daily Reward: Daily Rewards"
     ]
   },
@@ -4668,7 +4730,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Shady Guy"
+      "Shop: Shady Guy",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -4689,7 +4752,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Natea"
+      "Shop: Natea",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -4699,7 +4763,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Sab"
+      "Shop: Sab",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -4720,7 +4785,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Micheal"
+      "Shop: Micheal",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -4753,7 +4819,8 @@
     },
     "methods": [
       "Crafting",
-      "Daily Reward: Daily Rewards"
+      "Daily Reward: Daily Rewards",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -4763,17 +4830,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Hawn"
-    ]
-  },
-  {
-    "id": "mystical_apiary",
-    "output": {
-      "id": "mystical_apiary",
-      "count": 1
-    },
-    "methods": [
-      "Coming Soon: Kimi's Greenhouse"
+      "Shop: Hawn",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -4783,7 +4841,7 @@
       "count": 1
     },
     "methods": [
-      "Quest Reward: Mythron"
+      "The Hunt II: Mythron"
     ]
   },
   {
@@ -4885,7 +4943,6 @@
     },
     "methods": [
       "Crafting",
-      "Mining: Mining",
       "Raw resource breakdown available"
     ]
   },
@@ -4917,17 +4974,7 @@
       "count": 1
     },
     "methods": [
-      "Boss Drop: Arachnid Hybrid"
-    ]
-  },
-  {
-    "id": "oozing_apiary",
-    "output": {
-      "id": "oozing_apiary",
-      "count": 1
-    },
-    "methods": [
-      "Coming Soon: Kimi's Greenhouse"
+      "The Hunt II: Arachnid Hybrid Altar"
     ]
   },
   {
@@ -4948,7 +4995,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Delilah"
+      "Shop: Delilah",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -4958,7 +5006,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Delilah"
+      "Shop: Delilah",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -4968,7 +5017,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Delilah"
+      "Shop: Delilah",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -4978,7 +5028,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Delilah"
+      "Shop: Delilah",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -5074,7 +5125,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Karla"
+      "Shop: Karla",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -5084,7 +5136,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Karla"
+      "Shop: Karla",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -5094,7 +5147,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Karla"
+      "Shop: Karla",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -5104,7 +5158,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Karla"
+      "Shop: Karla",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -5114,7 +5169,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Karla"
+      "Shop: Karla",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -5249,7 +5305,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Karla"
+      "Shop: Karla",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -5270,7 +5327,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Mongrael"
+      "Shop: Mongrael",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -5280,7 +5338,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Delilah"
+      "Shop: Delilah",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -5290,7 +5349,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Delilah"
+      "Shop: Delilah",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -5300,7 +5360,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Delilah"
+      "Shop: Delilah",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -5310,7 +5371,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Delilah"
+      "Shop: Delilah",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -5330,7 +5392,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Hawn"
+      "Shop: Hawn",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -5340,16 +5403,9 @@
       "count": 1
     },
     "methods": [
-      "Shop: Hawn"
+      "Shop: Hawn",
+      "Raw resource breakdown available"
     ]
-  },
-  {
-    "id": "poppy_petals",
-    "output": {
-      "id": "poppy_petals",
-      "count": 1
-    },
-    "methods": []
   },
   {
     "id": "pot_of_coins",
@@ -5358,7 +5414,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Costen Exchange"
+      "Shop: Costen Exchange",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -5368,7 +5425,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Ryan"
+      "Shop: Ryan",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -5378,7 +5436,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Ryan"
+      "Shop: Ryan",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -5388,7 +5447,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Ryan"
+      "Shop: Ryan",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -5398,7 +5458,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Ryan"
+      "Shop: Ryan",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -5408,7 +5469,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Ryan"
+      "Shop: Ryan",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -5429,7 +5491,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Ryan"
+      "Shop: Ryan",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -5439,7 +5502,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Ryan"
+      "Shop: Ryan",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -5486,7 +5550,8 @@
     },
     "methods": [
       "Daily Reward: Daily Rewards",
-      "Smithing: Level 20"
+      "Smithing: Level 20",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -5601,7 +5666,8 @@
       "count": 1
     },
     "methods": [
-      "Crafting"
+      "Crafting",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -5624,7 +5690,8 @@
       "count": 1
     },
     "methods": [
-      "Crafting"
+      "Crafting",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -5635,7 +5702,6 @@
     },
     "methods": [
       "Crafting",
-      "Mining: Mining",
       "Raw resource breakdown available"
     ]
   },
@@ -5646,7 +5712,8 @@
       "count": 1
     },
     "methods": [
-      "Crafting"
+      "Crafting",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -5656,7 +5723,8 @@
       "count": 1
     },
     "methods": [
-      "Crafting"
+      "Crafting",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -5666,7 +5734,8 @@
       "count": 1
     },
     "methods": [
-      "Crafting"
+      "Crafting",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -5690,7 +5759,8 @@
       "count": 1
     },
     "methods": [
-      "Crafting"
+      "Crafting",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -5700,7 +5770,8 @@
       "count": 1
     },
     "methods": [
-      "Crafting"
+      "Crafting",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -5710,7 +5781,8 @@
       "count": 1
     },
     "methods": [
-      "Crafting"
+      "Crafting",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -5740,7 +5812,8 @@
       "count": 1
     },
     "methods": [
-      "Crafting"
+      "Crafting",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -5761,7 +5834,6 @@
     },
     "methods": [
       "Crafting",
-      "Mining: Mining",
       "Raw resource breakdown available"
     ]
   },
@@ -5772,7 +5844,8 @@
       "count": 1
     },
     "methods": [
-      "Crafting"
+      "Crafting",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -5782,7 +5855,8 @@
       "count": 1
     },
     "methods": [
-      "Crafting"
+      "Crafting",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -5791,7 +5865,9 @@
       "id": "red_herring",
       "count": 1
     },
-    "methods": []
+    "methods": [
+      "The Hunt II: Cave Dweller"
+    ]
   },
   {
     "id": "red_research_pack",
@@ -5889,7 +5965,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Karla"
+      "Shop: Karla",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -5899,7 +5976,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Karla"
+      "Shop: Karla",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -5909,7 +5987,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Karla"
+      "Shop: Karla",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -5919,7 +5998,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Karla"
+      "Shop: Karla",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -5940,7 +6020,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Sab"
+      "Shop: Sab",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -5950,7 +6031,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Nile"
+      "Shop: Nile",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -5960,7 +6042,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Nile"
+      "Shop: Nile",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -5981,7 +6064,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Nile"
+      "Shop: Nile",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -5991,7 +6075,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Nile"
+      "Shop: Nile",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -6002,7 +6087,8 @@
     },
     "methods": [
       "Crafting",
-      "Daily Reward: Daily Rewards"
+      "Daily Reward: Daily Rewards",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -6025,7 +6111,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Mongrael"
+      "Shop: Mongrael",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -6035,17 +6122,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Mongrael"
-    ]
-  },
-  {
-    "id": "reinforced_apiary",
-    "output": {
-      "id": "reinforced_apiary",
-      "count": 1
-    },
-    "methods": [
-      "Coming Soon: Kimi's Greenhouse"
+      "Shop: Mongrael",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -6055,7 +6133,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Hawn"
+      "Shop: Hawn",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -6065,7 +6144,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Hawn"
+      "Shop: Hawn",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -6075,7 +6155,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Hawn"
+      "Shop: Hawn",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -6085,7 +6166,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Sab"
+      "Shop: Sab",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -6095,7 +6177,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Nile"
+      "Shop: Nile",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -6105,7 +6188,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Nile"
+      "Shop: Nile",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -6126,7 +6210,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Nile"
+      "Shop: Nile",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -6136,7 +6221,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Nile"
+      "Shop: Nile",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -6147,7 +6233,8 @@
     },
     "methods": [
       "Crafting",
-      "Daily Reward: Daily Rewards"
+      "Daily Reward: Daily Rewards",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -6170,7 +6257,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Mongrael"
+      "Shop: Mongrael",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -6202,7 +6290,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Ashysomm"
+      "Shop: Ashysomm",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -6266,10 +6355,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Noblequeen",
-      "Daily Reward: Daily Rewards",
-      "Used for an elevator upgrade",
-      "Use 5 Royal Gold to complete the Shattered Locket"
+      "Quest Reward: Noblequeen",
+      "Daily Reward: Daily Rewards"
     ]
   },
   {
@@ -6342,7 +6429,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Costen Exchange"
+      "Shop: Costen Exchange",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -6352,7 +6440,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Costen Exchange"
+      "Shop: Costen Exchange",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -6385,7 +6474,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Sab"
+      "Shop: Sab",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -6395,7 +6485,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Micheal"
+      "Shop: Micheal",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -6405,7 +6496,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Micheal"
+      "Shop: Micheal",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -6415,7 +6507,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Micheal"
+      "Shop: Micheal",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -6425,7 +6518,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Micheal"
+      "Shop: Micheal",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -6499,7 +6593,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Onyx"
+      "Shop: Onyx",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -6520,7 +6615,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Sab"
+      "Shop: Sab",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -6555,7 +6651,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Faniel"
+      "Shop: Faniel",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -6625,17 +6722,6 @@
     ]
   },
   {
-    "id": "spruce_apiary",
-    "output": {
-      "id": "spruce_apiary",
-      "count": 1
-    },
-    "methods": [
-      "Shop: Kimi",
-      "Raw resource breakdown available"
-    ]
-  },
-  {
     "id": "spruce_bark",
     "output": {
       "id": "spruce_bark",
@@ -6654,7 +6740,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Ashysomm"
+      "Shop: Ashysomm",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -6664,7 +6751,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Ashysomm"
+      "Shop: Ashysomm",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -6674,7 +6762,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Ashysomm"
+      "Shop: Ashysomm",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -6684,7 +6773,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Ashysomm"
+      "Shop: Ashysomm",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -6694,7 +6784,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Ashysomm"
+      "Shop: Ashysomm",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -6764,7 +6855,8 @@
     },
     "methods": [
       "Shop: Costen Exchange",
-      "Fishing: Fishing"
+      "Fishing: Fishing",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -6871,7 +6963,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Ashysomm"
+      "Shop: Ashysomm",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -6881,7 +6974,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Manuel"
+      "Shop: Manuel",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -6891,7 +6985,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Manuel"
+      "Shop: Manuel",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -6900,9 +6995,7 @@
       "id": "stone_chunk",
       "count": 1
     },
-    "methods": [
-      "Mining: Mining"
-    ]
+    "methods": []
   },
   {
     "id": "stone_compressor",
@@ -6922,7 +7015,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Manuel"
+      "Shop: Manuel",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -6932,7 +7026,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Manuel"
+      "Shop: Manuel",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -6995,7 +7090,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Sab"
+      "Shop: Sab",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -7015,7 +7111,9 @@
       "id": "supreme_eye",
       "count": 1
     },
-    "methods": []
+    "methods": [
+      "The Hunt II: Mysterious Altar"
+    ]
   },
   {
     "id": "supreme_star",
@@ -7023,7 +7121,9 @@
       "id": "supreme_star",
       "count": 1
     },
-    "methods": []
+    "methods": [
+      "The Hunt II: Mysterious Altar"
+    ]
   },
   {
     "id": "surpremely_mystical_ore",
@@ -7031,7 +7131,9 @@
       "id": "surpremely_mystical_ore",
       "count": 1
     },
-    "methods": []
+    "methods": [
+      "The Hunt II: Red Herring"
+    ]
   },
   {
     "id": "swamp_bait",
@@ -7040,7 +7142,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Sab"
+      "Shop: Sab",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -7050,7 +7153,7 @@
       "count": 1
     },
     "methods": [
-      "Quest Reward: Founder"
+      "The Hunt II: Founder"
     ]
   },
   {
@@ -7081,8 +7184,7 @@
       "count": 1
     },
     "methods": [
-      "Shop: The Hunt",
-      "Quest Reward: Titanbo"
+      "The Hunt II: Titanbo"
     ]
   },
   {
@@ -7103,7 +7205,7 @@
       "count": 1
     },
     "methods": [
-      "Quest Reward: Costengatekeeper"
+      "The Hunt II: Costengatekeeper"
     ]
   },
   {
@@ -7123,7 +7225,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Costen Exchange"
+      "Shop: Costen Exchange",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -7214,7 +7317,6 @@
     },
     "methods": [
       "Crafting",
-      "Mining: Mining",
       "Raw resource breakdown available"
     ]
   },
@@ -7281,7 +7383,8 @@
       "count": 1
     },
     "methods": [
-      "Crafting"
+      "Crafting",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -7345,7 +7448,8 @@
     "methods": [
       "Shop: Spider Altar",
       "Mob Drop: Brood Spider",
-      "Daily Reward: Daily Rewards"
+      "Daily Reward: Daily Rewards",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -7355,7 +7459,7 @@
       "count": 1
     },
     "methods": [
-      "Quest Reward: Costenguard"
+      "The Hunt II: Costenguard"
     ]
   },
   {
@@ -7546,7 +7650,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Sab"
+      "Shop: Sab",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -7637,7 +7742,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Ashysomm"
+      "Shop: Ashysomm",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -7647,7 +7753,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Delilah"
+      "Shop: Delilah",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -7669,7 +7776,8 @@
     },
     "methods": [
       "Shop: Hawn",
-      "Mob Drop: Wooden Zombie"
+      "Mob Drop: Wooden Zombie",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -7679,7 +7787,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Delilah"
+      "Shop: Delilah",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -7689,7 +7798,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Delilah"
+      "Shop: Delilah",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -7719,7 +7829,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Delilah"
+      "Shop: Delilah",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -7729,7 +7840,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Delilah"
+      "Shop: Delilah",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -7739,7 +7851,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Delilah"
+      "Shop: Delilah",
+      "Raw resource breakdown available"
     ]
   },
   {
@@ -7749,7 +7862,8 @@
       "count": 1
     },
     "methods": [
-      "Shop: Delilah"
+      "Shop: Delilah",
+      "Raw resource breakdown available"
     ]
   },
   {

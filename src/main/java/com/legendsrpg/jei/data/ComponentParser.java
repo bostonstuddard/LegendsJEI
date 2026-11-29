@@ -62,8 +62,8 @@ public final class ComponentParser {
 					// Keep default color.
 				}
 			} else {
-				ChatFormatting color = ChatFormatting.getByName(colorName);
-				if (color != null && color.isColor()) {
+				TextColor color = TextColor.parseColor(colorName.toLowerCase(java.util.Locale.ROOT)).result().orElse(null);
+				if (color != null) {
 					style = style.withColor(color);
 				}
 			}

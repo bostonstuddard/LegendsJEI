@@ -42,6 +42,13 @@ public record ThemePalette(
 		0xff181818, 0xff505050, 0xff050505, 0xff222222, 0xff8a8a8a
 	);
 
+	private static final ThemePalette DISCORD_AMOLED = new ThemePalette(
+		0xfc000000, 0xff000000, 0xff050505, 0xff090909, 0xff000000,
+		0xff1e1f22, 0xff111214, 0xff1a1b1e, 0xff5865f2,
+		0xfff2f3f5, 0xffb5bac1, 0xff80848e,
+		0xff080808, 0xff1e1f22, 0xff000000, 0xff111214, 0xff5865f2
+	);
+
 	private static final ThemePalette MINECRAFT = new ThemePalette(
 		0xe6181818, 0xf0050505, 0xf23b3b3b, 0xff555555, 0xff242424,
 		0xffbdbdbd, 0xff666666, 0xff777777, 0xffffffff,
@@ -49,12 +56,29 @@ public record ThemePalette(
 		0xff2b2b2b, 0xff8b8b8b, 0xff111111, 0xff4a4a4a, 0xffc6c6c6
 	);
 
+	private static final ThemePalette JEI_CLASSIC = new ThemePalette(
+		0xdd151515, 0xee050505, 0xffc6c6c6, 0xffd8d8d8, 0xffa7a7a7,
+		0xff373737, 0xff6f6f6f, 0xff8b8b8b, 0xffffffff,
+		0xff202020, 0xff4a4a4a, 0xff686868,
+		0xff8b8b8b, 0xffeeeeee, 0xff000000, 0xff555555, 0xffbdbdbd
+	);
+
+	private static volatile String cachedTheme = LegendsConfig.THEME_CRIMSON;
+	private static volatile ThemePalette cachedPalette = CRIMSON;
+
 	public static ThemePalette current() {
-		return switch (LegendsConfig.get().theme()) {
+		String theme = LegendsConfig.get().theme();
+		if (theme == cachedTheme || theme.equals(cachedTheme)) return cachedPalette;
+		ThemePalette palette = switch (theme) {
 			case LegendsConfig.THEME_SLATE -> SLATE;
 			case LegendsConfig.THEME_DARK -> DARK;
+			case LegendsConfig.THEME_DISCORD_AMOLED -> DISCORD_AMOLED;
 			case LegendsConfig.THEME_MINECRAFT -> MINECRAFT;
+			case LegendsConfig.THEME_JEI_CLASSIC -> JEI_CLASSIC;
 			default -> CRIMSON;
 		};
+		cachedTheme = theme;
+		cachedPalette = palette;
+		return palette;
 	}
 }

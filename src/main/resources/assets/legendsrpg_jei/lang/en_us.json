@@ -3,5 +3,7 @@
   "key.legendsrpg_jei.toggle_exact_pinned": "Invert Pinned Amount Formatting",
   "key.category.legendsrpg_jei.settings": "LegendsRPG JEI",
   "key.categories.legendsrpg_jei.settings": "LegendsRPG JEI",
-  "text.legendsrpg_jei.bundle": "Includes JEI and Fabric API"
+  "text.legendsrpg_jei.bundle": "Includes JEI and Fabric API",
+  "key.legendsrpg_jei.favorite_recipe_tree": "Open Favorite Recipe Tree",
+  "key.legendsrpg_jei.clear_pinned_recipe": "Clear Pinned Recipe"
 }

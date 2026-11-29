@@ -9,7 +9,7 @@ import com.legendsrpg.jei.data.RecipeSnapshot;
 import net.minecraft.client.DeltaTracker;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.Font;
-import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.core.component.DataComponents;
 
@@ -30,11 +30,12 @@ public final class PinnedRecipeHud {
 
 	private PinnedRecipeHud() {}
 
-	public static void render(GuiGraphics graphics, DeltaTracker tickCounter) {
+	public static void render(GuiGraphicsExtractor graphics, DeltaTracker tickCounter) {
 		Minecraft client = Minecraft.getInstance();
 		if (client.player == null || client.level == null) return;
 
 		LegendsConfig config = LegendsConfig.get();
+		if (!config.enabled()) return;
 		RecipeSnapshot recipe = config.pinnedRecipe();
 		if (recipe == null) return;
 
@@ -64,11 +65,11 @@ public final class PinnedRecipeHud {
 
 		drawFrame(graphics, height);
 		HeaderText header = cached.header();
-		graphics.drawString(font, fit(header.source(), WIDTH - 37, font), 8, 7, ThemePalette.current().secondary(), false);
-		graphics.drawString(font, fit(header.itemName(), WIDTH - 37, font), 8, 18, ThemePalette.current().text(), true);
+		graphics.text(font, fit(header.source(), WIDTH - 37, font), 8, 7, ThemePalette.current().secondary(), false);
+		graphics.text(font, fit(header.itemName(), WIDTH - 37, font), 8, 18, ThemePalette.current().text(), true);
 
 		if (cached.output() != null) {
-			graphics.renderItem(cached.output(), WIDTH - 24, 10);
+			graphics.item(cached.output(), WIDTH - 24, 10);
 			if (cached.outputCount() > 1) {
 				drawItemAmount(graphics, font, cached.outputCount(), WIDTH - 24, 10);
 			}
@@ -78,7 +79,7 @@ public final class PinnedRecipeHud {
 			for (int index = 0; index < cached.ingredients().size(); index++) {
 				IngredientRow ingredient = cached.ingredients().get(index);
 				int rowY = HEADER_HEIGHT + index * MATERIAL_ROW_HEIGHT;
-				graphics.renderItem(ingredient.stack(), 8, rowY);
+				graphics.item(ingredient.stack(), 8, rowY);
 
 				String name = ingredient.name();
 				String fullLine = ingredient.count() == 1
@@ -88,16 +89,16 @@ public final class PinnedRecipeHud {
 				int textLeft = 29;
 				int available = WIDTH - textLeft - 7;
 				int centeredX = textLeft + Math.max(0, (available - font.width(visibleLine)) / 2);
-				graphics.drawString(font, visibleLine, centeredX, rowY + 4, ThemePalette.current().text(), false);
+				graphics.text(font, visibleLine, centeredX, rowY + 4, ThemePalette.current().text(), false);
 			}
 		} else if (!cached.notes().isEmpty()) {
 			for (int index = 0; index < cached.notes().size(); index++) {
 				String note = cached.notes().get(index);
 				int rowY = HEADER_HEIGHT + 1 + index * NOTE_ROW_HEIGHT;
-				graphics.drawString(font, "• " + fit(note, WIDTH - 20, font), 9, rowY, ThemePalette.current().secondary(), false);
+				graphics.text(font, "• " + fit(note, WIDTH - 20, font), 9, rowY, ThemePalette.current().secondary(), false);
 			}
 		} else {
-			graphics.drawString(font, "No pinned details.", 9, HEADER_HEIGHT + 2, ThemePalette.current().muted(), false);
+			graphics.text(font, "No pinned details.", 9, HEADER_HEIGHT + 2, ThemePalette.current().muted(), false);
 		}
 
 		graphics.pose().popMatrix();
@@ -141,7 +142,7 @@ public final class PinnedRecipeHud {
 		return new HeaderText("Pinned Recipe:", title.trim());
 	}
 
-	private static void drawFrame(GuiGraphics graphics, int height) {
+	private static void drawFrame(GuiGraphicsExtractor graphics, int height) {
 		ThemePalette palette = ThemePalette.current();
 		graphics.fill(0, 0, WIDTH, height, palette.panel());
 		graphics.fill(2, 2, WIDTH - 2, HEADER_HEIGHT - 5, palette.header());
@@ -152,10 +153,10 @@ public final class PinnedRecipeHud {
 		drawOutline(graphics, 6, HEADER_HEIGHT - 2, WIDTH - 12, height - HEADER_HEIGHT - 4, palette.innerOutline());
 	}
 
-	private static void drawItemAmount(GuiGraphics graphics, Font font, int amount, int x, int y) {
+	private static void drawItemAmount(GuiGraphicsExtractor graphics, Font font, int amount, int x, int y) {
 		String text = formattedAmount(amount);
 		int drawX = Math.max(x + 1, x + 17 - font.width(text));
-		graphics.drawString(font, text, drawX, y + 10, 0xffffffff, true);
+		graphics.text(font, text, drawX, y + 10, 0xffffffff, true);
 	}
 
 	private static String formattedAmount(int amount) {
@@ -198,7 +199,7 @@ public final class PinnedRecipeHud {
 		return value.stripTrailing() + suffix;
 	}
 
-	private static void drawOutline(GuiGraphics graphics, int x, int y, int width, int height, int color) {
+	private static void drawOutline(GuiGraphicsExtractor graphics, int x, int y, int width, int height, int color) {
 		if (width <= 0 || height <= 0) return;
 		graphics.fill(x, y, x + width, y + 1, color);
 		graphics.fill(x, y + height - 1, x + width, y + height, color);

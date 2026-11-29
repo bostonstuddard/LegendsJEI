@@ -9,7 +9,7 @@ import net.minecraft.ChatFormatting;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.input.KeyEvent;
 import net.minecraft.client.input.MouseButtonEvent;
-import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.components.Button;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.network.chat.CommonComponents;
@@ -91,6 +91,10 @@ public final class FavoriteRecipeTreeScreen extends Screen {
 	@Override
 	protected void init() {
 		super.init();
+		if (!isAvailableInWorld()) {
+			if (this.minecraft != null) this.minecraft.gui.setScreen(parent);
+			return;
+		}
 		updateGeometry();
 		refreshRoots(currentRoot());
 
@@ -115,6 +119,19 @@ public final class FavoriteRecipeTreeScreen extends Screen {
 
 		rebuild(true);
 		refreshButtons();
+	}
+
+	@Override
+	public void tick() {
+		super.tick();
+		if (!isAvailableInWorld() && this.minecraft != null) this.minecraft.gui.setScreen(parent);
+	}
+
+	private boolean isAvailableInWorld() {
+		return com.legendsrpg.jei.config.LegendsConfig.get().enabled()
+			&& this.minecraft != null
+			&& this.minecraft.player != null
+			&& this.minecraft.level != null;
 	}
 
 	private void updateGeometry() {
@@ -144,7 +161,15 @@ public final class FavoriteRecipeTreeScreen extends Screen {
 	}
 
 	private void refreshRoots(RecipeSnapshot preferredRoot) {
-		roots = RecipeTreeCalculator.favoriteRoots();
+		List<RecipeSnapshot> favoriteRoots = RecipeTreeCalculator.favoriteRoots();
+		if (preferredRoot != null && favoriteRoots.stream().noneMatch(root -> root.key().equals(preferredRoot.key()))) {
+			List<RecipeSnapshot> availableRoots = new ArrayList<>(favoriteRoots.size() + 1);
+			availableRoots.add(preferredRoot);
+			availableRoots.addAll(favoriteRoots);
+			roots = List.copyOf(availableRoots);
+		} else {
+			roots = favoriteRoots;
+		}
 		if (roots.isEmpty()) {
 			rootIndex = 0;
 			result = RecipeTreeCalculator.Result.empty();
@@ -168,7 +193,7 @@ public final class FavoriteRecipeTreeScreen extends Screen {
 	}
 
 	private void openRootPicker() {
-		if (this.minecraft != null) this.minecraft.setScreen(new FavoriteRecipePickerScreen(this, roots, currentRoot()));
+		if (this.minecraft != null) this.minecraft.gui.setScreen(new FavoriteRecipePickerScreen(this, roots, currentRoot()));
 	}
 
 	void selectRoot(RecipeSnapshot root) {
@@ -363,7 +388,7 @@ public final class FavoriteRecipeTreeScreen extends Screen {
 	}
 
 	@Override
-	public void render(GuiGraphics graphics, int mouseX, int mouseY, float delta) {
+	public void extractRenderState(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float delta) {
 		updateGeometry();
 		ThemePalette palette = ThemePalette.current();
 		hoverInfo = null;
@@ -371,11 +396,11 @@ public final class FavoriteRecipeTreeScreen extends Screen {
 
 		graphics.fillGradient(0, 0, this.width, this.height, palette.screenTop(), palette.screenBottom());
 		graphics.fill(panelLeft, panelTop, panelRight, panelBottom, palette.panel());
-		graphics.renderOutline(panelLeft, panelTop, panelRight - panelLeft, panelBottom - panelTop, palette.outline());
+		graphics.outline(panelLeft, panelTop, panelRight - panelLeft, panelBottom - panelTop, palette.outline());
 		graphics.fill(panelLeft, panelTop, panelRight, panelTop + 3, palette.stripe());
 
 		graphics.fill(treeLeft, treeTop, treeRight, treeBottom, palette.inner());
-		graphics.renderOutline(treeLeft, treeTop, treeRight - treeLeft, treeBottom - treeTop, palette.innerOutline());
+		graphics.outline(treeLeft, treeTop, treeRight - treeLeft, treeBottom - treeTop, palette.innerOutline());
 
 		int totalWidth = panelRight - panelLeft - 24;
 		int baseWidth = Math.max(180, (int) (totalWidth * 0.68F));
@@ -389,30 +414,30 @@ public final class FavoriteRecipeTreeScreen extends Screen {
 			drawTree(graphics, mouseX, mouseY);
 		}
 
-		super.render(graphics, mouseX, mouseY, delta);
+		super.extractRenderState(graphics, mouseX, mouseY, delta);
 
-		graphics.drawCenteredString(this.font, Component.literal("Recipe Tree").withStyle(ChatFormatting.GOLD), this.width / 2, panelTop + 9, 0xffffcf63);
+		graphics.centeredText(this.font, Component.literal("Recipe Tree").withStyle(ChatFormatting.GOLD), this.width / 2, panelTop + 9, 0xffffcf63);
 		RecipeSnapshot root = currentRoot();
 		if (root == null) {
-			graphics.drawCenteredString(this.font, "Favorite a recipe with the star button first.", this.width / 2, (treeTop + treeBottom) / 2, palette.muted());
+			graphics.centeredText(this.font, "Favorite a recipe with the star button first.", this.width / 2, (treeTop + treeBottom) / 2, palette.muted());
 		} else {
 			String title = fit(root.title(), Math.max(120, panelRight - panelLeft - 40));
-			graphics.drawCenteredString(this.font, title, this.width / 2, panelTop + 22, palette.text());
-			graphics.drawCenteredString(this.font, "Target: " + format(targetAmount), this.width / 2, panelTop + 50, palette.secondary());
-			graphics.drawString(this.font, Math.round(zoom * 100F) + "%", panelRight - 154, panelTop + 50, palette.muted(), false);
+			graphics.centeredText(this.font, title, this.width / 2, panelTop + 22, palette.text());
+			graphics.centeredText(this.font, "Target: " + format(targetAmount), this.width / 2, panelTop + 50, palette.secondary());
+			graphics.text(this.font, Math.round(zoom * 100F) + "%", panelRight - 154, panelTop + 50, palette.muted(), false);
 		}
 
 		String controls = "Wheel: scroll  •  Shift+wheel: sideways  •  Ctrl+wheel: zoom  •  Shift +/-: 10";
-		graphics.drawString(this.font, fit(controls, panelRight - panelLeft - 90), panelLeft + 10, panelBottom - 19, palette.muted(), false);
+		graphics.text(this.font, fit(controls, panelRight - panelLeft - 90), panelLeft + 10, panelBottom - 19, palette.muted(), false);
 		if (result.truncated()) {
-			graphics.drawCenteredString(this.font, "A cycle or tree safety limit was shortened.", this.width / 2, panelBottom - 19, 0xffff9f43);
+			graphics.centeredText(this.font, "A cycle or tree safety limit was shortened.", this.width / 2, panelBottom - 19, 0xffff9f43);
 		}
 
 		if (hoverInfo != null) drawHoverInfo(graphics, hoverInfo, mouseX, mouseY);
 		refreshButtons();
 	}
 
-	private void drawTree(GuiGraphics graphics, int mouseX, int mouseY) {
+	private void drawTree(GuiGraphicsExtractor graphics, int mouseX, int mouseY) {
 		ThemePalette palette = ThemePalette.current();
 		graphics.enableScissor(treeLeft + 1, treeTop + 1, treeRight - 1, treeBottom - 1);
 		graphics.pose().pushMatrix();
@@ -440,7 +465,7 @@ public final class FavoriteRecipeTreeScreen extends Screen {
 		}
 	}
 
-	private void drawConnectors(GuiGraphics graphics, RecipeTreeCalculator.TreeNode parent, ThemePalette palette) {
+	private void drawConnectors(GuiGraphicsExtractor graphics, RecipeTreeCalculator.TreeNode parent, ThemePalette palette) {
 		if (parent == null || parent.children().isEmpty()) return;
 		LayoutNode parentLayout = layout.byNode().get(parent);
 		if (parentLayout == null) return;
@@ -472,7 +497,7 @@ public final class FavoriteRecipeTreeScreen extends Screen {
 		}
 	}
 
-	private void drawNode(GuiGraphics graphics, LayoutNode layoutNode, boolean root, ThemePalette palette) {
+	private void drawNode(GuiGraphicsExtractor graphics, LayoutNode layoutNode, boolean root, ThemePalette palette) {
 		RecipeTreeCalculator.TreeNode node = layoutNode.node();
 		int x = Math.round(layoutNode.x());
 		int y = Math.round(layoutNode.y());
@@ -481,21 +506,21 @@ public final class FavoriteRecipeTreeScreen extends Screen {
 			int fill = root ? palette.header() : palette.slot();
 			int outline = node.cycle() ? 0xffff6b6b : (root ? 0xffffcf63 : palette.slotOutline());
 			graphics.fill(x, y, x + NODE_WIDTH, y + NODE_HEIGHT, fill);
-			graphics.renderOutline(x, y, NODE_WIDTH, NODE_HEIGHT, outline);
+			graphics.outline(x, y, NODE_WIDTH, NODE_HEIGHT, outline);
 			graphics.fill(x + 31, y + 4, x + 32, y + NODE_HEIGHT - 4, palette.divider());
 
-			ItemStack recipeIcon = recipeIconCache.computeIfAbsent(node.recipeKey(), key -> ItemStackFactory.create(recipeIcon(key), 1));
-			graphics.renderItem(recipeIcon, x + 8, y + 9);
-			graphics.renderItem(treeStack(node.itemId()), x + 42, y + 9);
+			ItemStack recipeIcon = recipeIconCache.computeIfAbsent(node.recipeKey(), this::createRecipeIcon);
+			graphics.item(recipeIcon, x + 8, y + 9);
+			graphics.item(treeStack(node.itemId()), x + 42, y + 9);
 			if (node.required() > 1L) drawAmount(graphics, node.required(), x + NODE_WIDTH + 3, y + 12, palette.text());
 			if (RecipeTreeCalculator.favoriteRecipesForOutput(node.itemId()).size() > 1) {
-				graphics.drawString(this.font, "◆", x + NODE_WIDTH - 7, y + 1, 0xffffcf63, false);
+				graphics.text(this.font, "◆", x + NODE_WIDTH - 7, y + 1, 0xffffcf63, false);
 			}
 		} else {
 			int itemX = x + (LEAF_WIDTH - 16) / 2;
-			graphics.renderItem(treeStack(node.itemId()), itemX, y + 1);
+			graphics.item(treeStack(node.itemId()), itemX, y + 1);
 			if (node.required() > 1L) drawAmount(graphics, node.required(), itemX + 16, y + 9, palette.text());
-			if (node.cycle()) graphics.drawString(this.font, "!", itemX + 13, y, 0xffff6b6b, true);
+			if (node.cycle()) graphics.text(this.font, "!", itemX + 13, y, 0xffff6b6b, true);
 		}
 	}
 
@@ -506,18 +531,34 @@ public final class FavoriteRecipeTreeScreen extends Screen {
 
 	private ItemStack createTreeStack(String itemId) {
 		if (itemId.startsWith("mob_icon_")) {
-			ItemDefinition definition = AddonData.get().item(itemId);
+			ItemDefinition definition = AddonData.get().dropRecipes().stream()
+				.map(recipe -> recipe.icon())
+				.filter(icon -> icon != null && itemId.equals(icon.id()))
+				.findFirst()
+				.orElse(null);
 			String visualItem = definition == null ? "" : definition.item();
 			if (visualItem == null || visualItem.isBlank() || visualItem.equals("minecraft:barrier") || visualItem.equals("barrier")) {
 				visualItem = "minecraft:zombie_head";
 			}
-			return ItemStackFactory.vanilla(visualItem, 1);
+			return definition == null
+				? ItemStackFactory.vanilla(visualItem, 1)
+				: ItemStackFactory.createVisual(definition, 1);
 		}
 		return ItemStackFactory.create(itemId, 1);
 	}
 
-	private void drawAmount(GuiGraphics graphics, long amount, int x, int y, int color) {
-		graphics.drawString(this.font, formatCompact(amount), x, y, color, true);
+	private ItemStack createRecipeIcon(String recipeKey) {
+		if (recipeKey != null && recipeKey.startsWith("mob_drop/")) {
+			RecipeSnapshot snapshot = RecipeSnapshotCatalog.get().byKey(recipeKey);
+			if (snapshot != null && !snapshot.ingredients().isEmpty()) {
+				return treeStack(snapshot.ingredients().get(0).id()).copy();
+			}
+		}
+		return ItemStackFactory.create(recipeIcon(recipeKey), 1);
+	}
+
+	private void drawAmount(GuiGraphicsExtractor graphics, long amount, int x, int y, int color) {
+		graphics.text(this.font, formatCompact(amount), x, y, color, true);
 	}
 
 	private String recipeIcon(String recipeKey) {
@@ -535,7 +576,7 @@ public final class FavoriteRecipeTreeScreen extends Screen {
 	}
 
 	private void drawSummaryPanel(
-		GuiGraphics graphics,
+		GuiGraphicsExtractor graphics,
 		int x,
 		int y,
 		int width,
@@ -547,11 +588,11 @@ public final class FavoriteRecipeTreeScreen extends Screen {
 	) {
 		ThemePalette palette = ThemePalette.current();
 		graphics.fill(x, y, x + width, y + height, palette.inner());
-		graphics.renderOutline(x, y, width, height, palette.innerOutline());
-		graphics.drawCenteredString(this.font, title, x + width / 2, y + 5, 0xffffcf63);
+		graphics.outline(x, y, width, height, palette.innerOutline());
+		graphics.centeredText(this.font, title, x + width / 2, y + 5, 0xffffcf63);
 
 		if (values.isEmpty()) {
-			graphics.drawCenteredString(this.font, "None", x + width / 2, y + height / 2, palette.muted());
+			graphics.centeredText(this.font, "None", x + width / 2, y + height / 2, palette.muted());
 			return;
 		}
 
@@ -573,10 +614,10 @@ public final class FavoriteRecipeTreeScreen extends Screen {
 			Map.Entry<String, Long> entry = entries.get(index);
 			int itemX = startX + column * cellWidth + Math.max(0, (cellWidth - 16) / 2);
 			int itemY = startY + row * 19;
-			graphics.renderItem(treeStack(entry.getKey()), itemX, itemY);
+			graphics.item(treeStack(entry.getKey()), itemX, itemY);
 			if (entry.getValue() > 1L) {
 				String amount = formatCompact(entry.getValue());
-				graphics.drawString(this.font, amount, itemX + 17 - this.font.width(amount), itemY + 10, 0xffffffff, true);
+				graphics.text(this.font, amount, itemX + 17 - this.font.width(amount), itemY + 10, 0xffffffff, true);
 			}
 			if (mouseX >= itemX && mouseX < itemX + 18 && mouseY >= itemY && mouseY < itemY + 18) {
 				hoveredItemId = entry.getKey();
@@ -585,7 +626,7 @@ public final class FavoriteRecipeTreeScreen extends Screen {
 		}
 	}
 
-	private void drawHoverInfo(GuiGraphics graphics, HoverInfo info, int mouseX, int mouseY) {
+	private void drawHoverInfo(GuiGraphicsExtractor graphics, HoverInfo info, int mouseX, int mouseY) {
 		ThemePalette palette = ThemePalette.current();
 		int width = 0;
 		for (String line : info.lines()) width = Math.max(width, this.font.width(line));
@@ -596,9 +637,9 @@ public final class FavoriteRecipeTreeScreen extends Screen {
 		x = Math.max(4, x);
 		y = Math.max(4, y);
 		graphics.fill(x, y, x + width, y + height, palette.panel());
-		graphics.renderOutline(x, y, width, height, palette.outline());
+		graphics.outline(x, y, width, height, palette.outline());
 		for (int index = 0; index < info.lines().size(); index++) {
-			graphics.drawString(this.font, info.lines().get(index), x + 6, y + 5 + index * 10, index == 0 ? 0xffffcf63 : palette.text(), false);
+			graphics.text(this.font, info.lines().get(index), x + 6, y + 5 + index * 10, index == 0 ? 0xffffcf63 : palette.text(), false);
 		}
 	}
 
@@ -630,7 +671,7 @@ public final class FavoriteRecipeTreeScreen extends Screen {
 	@Override
 	public void onClose() {
 		persistTreeState();
-		if (minecraft != null) minecraft.setScreen(parent);
+		if (minecraft != null) minecraft.gui.setScreen(parent);
 	}
 
 	private record HoverInfo(List<String> lines) {

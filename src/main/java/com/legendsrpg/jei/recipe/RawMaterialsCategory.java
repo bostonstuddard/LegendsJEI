@@ -4,6 +4,7 @@ import com.legendsrpg.jei.data.IngredientDefinition;
 import com.legendsrpg.jei.data.ItemStackFactory;
 import com.legendsrpg.jei.data.RawMaterialsRecipeData;
 import com.legendsrpg.jei.data.RecipeSnapshot;
+import com.legendsrpg.jei.data.RecipeSnapshotCatalog;
 import mezz.jei.api.gui.builder.IRecipeLayoutBuilder;
 import mezz.jei.api.gui.builder.ITooltipBuilder;
 import mezz.jei.api.gui.drawable.IDrawable;
@@ -14,7 +15,7 @@ import mezz.jei.api.recipe.IFocusGroup;
 import mezz.jei.api.recipe.category.IRecipeCategory;
 import mezz.jei.api.recipe.types.IRecipeType;
 import net.minecraft.ChatFormatting;
-import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.item.Items;
@@ -59,7 +60,7 @@ public final class RawMaterialsCategory implements IRecipeCategory<RawMaterialsR
 	}
 
 	@Override
-	public void draw(RawMaterialsRecipeData recipe, IRecipeSlotsView slots, GuiGraphics graphics, double mouseX, double mouseY) {
+	public void draw(RawMaterialsRecipeData recipe, IRecipeSlotsView slots, GuiGraphicsExtractor graphics, double mouseX, double mouseY) {
 		CategoryUi.drawPanel(graphics, HEIGHT, ACCENT, "raw");
 		CategoryUi.drawArrow(graphics, 116, 78, 0xff8baec6);
 		CategoryUi.drawActionButtons(graphics, snapshot(recipe), mouseX, mouseY, ACCENT);
@@ -83,13 +84,7 @@ public final class RawMaterialsCategory implements IRecipeCategory<RawMaterialsR
 	}
 
 	private static RecipeSnapshot snapshot(RawMaterialsRecipeData recipe) {
-		return new RecipeSnapshot(
-			"raw/" + recipe.id(),
-			"Raw Cost: " + CategoryUi.itemName(recipe.output().id()),
-			recipe.rawInputs(),
-			recipe.output(),
-			List.of("Calculated from " + recipe.source())
-		);
+		return RecipeSnapshotCatalog.get().byKey("raw/" + recipe.id());
 	}
 
 	@Override public boolean needsRecipeBorder() { return false; }

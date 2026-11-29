@@ -2,7 +2,7 @@ package com.legendsrpg.jei.client;
 
 import com.legendsrpg.jei.data.ItemStackFactory;
 import com.legendsrpg.jei.data.RecipeSnapshot;
-import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.components.Button;
 import net.minecraft.client.gui.components.EditBox;
 import net.minecraft.client.gui.screens.Screen;
@@ -17,6 +17,8 @@ public final class FavoriteRecipePickerScreen extends Screen {
 	private static final int MAX_ROWS = 10;
 	private static final int PANEL_WIDTH = 390;
 	private static final int ROW_HEIGHT = 24;
+	private static final int HEADER_SPACE = 62;
+	private static final int FOOTER_SPACE = 38;
 
 	private final FavoriteRecipeTreeScreen parent;
 	private final List<RecipeSnapshot> allRoots;
@@ -29,6 +31,7 @@ public final class FavoriteRecipePickerScreen extends Screen {
 	private int panelTop;
 	private int panelRight;
 	private int panelBottom;
+	private int visibleRows;
 
 	public FavoriteRecipePickerScreen(FavoriteRecipeTreeScreen parent, List<RecipeSnapshot> roots, RecipeSnapshot selected) {
 		super(Component.literal("Select Favorite Recipe"));
@@ -41,9 +44,11 @@ public final class FavoriteRecipePickerScreen extends Screen {
 	protected void init() {
 		super.init();
 		int panelWidth = Math.min(PANEL_WIDTH, this.width - 24);
-		int panelHeight = Math.min(this.height - 24, 66 + MAX_ROWS * ROW_HEIGHT + 34);
+		int availableHeight = Math.max(148, this.height - 24);
+		visibleRows = Math.max(2, Math.min(MAX_ROWS, (availableHeight - HEADER_SPACE - FOOTER_SPACE) / ROW_HEIGHT));
+		int panelHeight = Math.min(availableHeight, HEADER_SPACE + FOOTER_SPACE + visibleRows * ROW_HEIGHT);
 		panelLeft = (this.width - panelWidth) / 2;
-		panelTop = (this.height - panelHeight) / 2;
+		panelTop = Math.max(12, (this.height - panelHeight) / 2);
 		panelRight = panelLeft + panelWidth;
 		panelBottom = panelTop + panelHeight;
 
@@ -61,16 +66,16 @@ public final class FavoriteRecipePickerScreen extends Screen {
 			filter();
 		});
 
-		for (int index = 0; index < MAX_ROWS; index++) {
+		for (int index = 0; index < visibleRows; index++) {
 			final int row = index;
 			Button button = this.addRenderableWidget(Button.builder(Component.empty(), ignored -> choose(row))
-				.bounds(panelLeft + 16, panelTop + 62 + index * ROW_HEIGHT, panelWidth - 32, 20)
+				.bounds(panelLeft + 16, panelTop + HEADER_SPACE + index * ROW_HEIGHT, panelWidth - 32, 20)
 				.build());
 			rowButtons.add(button);
 		}
 
 		this.addRenderableWidget(Button.builder(CommonComponents.GUI_BACK, ignored -> onClose())
-			.bounds(panelLeft + panelWidth / 2 - 55, panelBottom - 26, 110, 20)
+			.bounds(panelLeft + panelWidth / 2 - 55, panelBottom - 28, 110, 20)
 			.build());
 
 		filter();
@@ -85,7 +90,7 @@ public final class FavoriteRecipePickerScreen extends Screen {
 			if (query.isBlank() || searchable.contains(query)) result.add(root);
 		}
 		filtered = List.copyOf(result);
-		firstRow = Math.max(0, Math.min(firstRow, Math.max(0, filtered.size() - MAX_ROWS)));
+		firstRow = Math.max(0, Math.min(firstRow, Math.max(0, filtered.size() - visibleRows)));
 		refreshRows();
 	}
 
@@ -108,13 +113,13 @@ public final class FavoriteRecipePickerScreen extends Screen {
 		int index = firstRow + row;
 		if (index < 0 || index >= filtered.size() || this.minecraft == null) return;
 		parent.selectRoot(filtered.get(index));
-		this.minecraft.setScreen(parent);
+		this.minecraft.gui.setScreen(parent);
 	}
 
 	@Override
 	public boolean mouseScrolled(double mouseX, double mouseY, double horizontalAmount, double verticalAmount) {
-		if (mouseX >= panelLeft && mouseX < panelRight && mouseY >= panelTop + 58 && mouseY < panelBottom - 30) {
-			int maximum = Math.max(0, filtered.size() - MAX_ROWS);
+		if (mouseX >= panelLeft && mouseX < panelRight && mouseY >= panelTop + HEADER_SPACE - 4 && mouseY < panelBottom - FOOTER_SPACE + 4) {
+			int maximum = Math.max(0, filtered.size() - visibleRows);
 			int next = Math.max(0, Math.min(maximum, firstRow - (int) Math.signum(verticalAmount)));
 			if (next != firstRow) {
 				firstRow = next;
@@ -126,16 +131,16 @@ public final class FavoriteRecipePickerScreen extends Screen {
 	}
 
 	@Override
-	public void render(GuiGraphics graphics, int mouseX, int mouseY, float delta) {
+	public void extractRenderState(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float delta) {
 		ThemePalette palette = ThemePalette.current();
 		graphics.fillGradient(0, 0, this.width, this.height, palette.screenTop(), palette.screenBottom());
 		graphics.fill(panelLeft, panelTop, panelRight, panelBottom, palette.panel());
-		graphics.renderOutline(panelLeft, panelTop, panelRight - panelLeft, panelBottom - panelTop, palette.outline());
+		graphics.outline(panelLeft, panelTop, panelRight - panelLeft, panelBottom - panelTop, palette.outline());
 		graphics.fill(panelLeft, panelTop, panelRight, panelTop + 3, palette.stripe());
-		graphics.drawCenteredString(this.font, "Select Favorite Recipe", this.width / 2, panelTop + 11, 0xffffcf63);
-		graphics.drawCenteredString(this.font, filtered.size() + " matching favorites", this.width / 2, panelTop + 22, palette.muted());
+		graphics.centeredText(this.font, "Select Favorite Recipe", this.width / 2, panelTop + 11, 0xffffcf63);
+		graphics.centeredText(this.font, filtered.size() + " matching favorites", this.width / 2, panelTop + 22, palette.muted());
 
-		super.render(graphics, mouseX, mouseY, delta);
+		super.extractRenderState(graphics, mouseX, mouseY, delta);
 
 		for (int row = 0; row < rowButtons.size(); row++) {
 			int index = firstRow + row;
@@ -143,14 +148,12 @@ public final class FavoriteRecipePickerScreen extends Screen {
 			RecipeSnapshot recipe = filtered.get(index);
 			if (recipe.output() == null) continue;
 			int itemX = panelLeft + 20;
-			int itemY = panelTop + 64 + row * ROW_HEIGHT;
-			graphics.renderItem(ItemStackFactory.create(recipe.output().id(), 1), itemX, itemY);
+			int itemY = panelTop + HEADER_SPACE + 2 + row * ROW_HEIGHT;
+			graphics.item(ItemStackFactory.create(recipe.output().id(), 1), itemX, itemY);
 		}
 
 		if (filtered.isEmpty()) {
-			graphics.drawCenteredString(this.font, "No favorite recipes match that search.", this.width / 2, (panelTop + panelBottom) / 2, palette.muted());
-		} else if (filtered.size() > MAX_ROWS) {
-			graphics.drawString(this.font, "Mouse wheel to scroll", panelRight - 116, panelBottom - 20, palette.muted(), false);
+			graphics.centeredText(this.font, "No favorite recipes match that search.", this.width / 2, (panelTop + panelBottom) / 2, palette.muted());
 		}
 	}
 
@@ -162,6 +165,6 @@ public final class FavoriteRecipePickerScreen extends Screen {
 
 	@Override
 	public void onClose() {
-		if (this.minecraft != null) this.minecraft.setScreen(parent);
+		if (this.minecraft != null) this.minecraft.gui.setScreen(parent);
 	}
 }

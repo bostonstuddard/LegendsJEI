@@ -4,6 +4,7 @@ import com.legendsrpg.jei.client.ClientInputState;
 import com.legendsrpg.jei.data.IngredientDefinition;
 import com.legendsrpg.jei.data.ItemStackFactory;
 import com.legendsrpg.jei.data.RecipeSnapshot;
+import com.legendsrpg.jei.data.RecipeSnapshotCatalog;
 import com.legendsrpg.jei.data.ShopGroupData;
 import com.legendsrpg.jei.data.ShopRecipeData;
 import mezz.jei.api.gui.builder.IRecipeLayoutBuilder;
@@ -18,7 +19,7 @@ import mezz.jei.api.recipe.RecipeIngredientRole;
 import mezz.jei.api.recipe.category.IRecipeCategory;
 import mezz.jei.api.recipe.types.IRecipeType;
 import net.minecraft.ChatFormatting;
-import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.item.ItemStack;
@@ -113,7 +114,7 @@ public final class ShopCategory implements IRecipeCategory<ShopRecipeData> {
 	}
 
 	@Override
-	public void draw(ShopRecipeData recipe, IRecipeSlotsView slots, GuiGraphics graphics, double mouseX, double mouseY) {
+	public void draw(ShopRecipeData recipe, IRecipeSlotsView slots, GuiGraphicsExtractor graphics, double mouseX, double mouseY) {
 		CategoryUi.drawPanel(graphics, HEIGHT, ACCENT, "shop");
 		CategoryUi.drawArrow(graphics, 108, 68, 0xffb8aa87);
 		CategoryUi.drawActionButtons(graphics, snapshot(recipe), mouseX, mouseY, ACCENT);
@@ -145,17 +146,7 @@ public final class ShopCategory implements IRecipeCategory<ShopRecipeData> {
 	}
 
 	private static RecipeSnapshot snapshot(ShopRecipeData recipe) {
-		List<String> notes = new ArrayList<>();
-		if (recipe.anyOf()) notes.add("Choose any one payment item");
-		if (recipe.researchLevel() > 0) notes.add("Mining Research Tier " + recipe.researchLevel());
-		notes.addAll(recipe.tradeRequirements());
-		return new RecipeSnapshot(
-			"shop/" + recipe.sourceKey() + "/" + recipe.id(),
-			recipe.source() + ": " + CategoryUi.itemName(recipe.output().id()),
-			recipe.inputs(),
-			recipe.output(),
-			notes
-		);
+		return RecipeSnapshotCatalog.get().byKey("shop/" + recipe.sourceKey() + "/" + recipe.id());
 	}
 
 	@Override public boolean needsRecipeBorder() { return false; }

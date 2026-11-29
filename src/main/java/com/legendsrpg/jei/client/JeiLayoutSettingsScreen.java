@@ -1,8 +1,9 @@
 package com.legendsrpg.jei.client;
 
 import com.legendsrpg.jei.config.JeiClientConfigEditor;
+import com.legendsrpg.jei.config.LegendsConfig;
 import net.minecraft.ChatFormatting;
-import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.components.Button;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.network.chat.CommonComponents;
@@ -11,9 +12,13 @@ import net.minecraft.network.chat.Component;
 import java.util.function.Supplier;
 
 public final class JeiLayoutSettingsScreen extends Screen {
-	private static final int PANEL_WIDTH = 400;
-	private static final int PANEL_HEIGHT = 362;
+	private static final int PANEL_WIDTH = 430;
+	private static final int PANEL_HEIGHT = 350;
 	private final Screen parent;
+	private Button viewer;
+	private Button rawPages;
+	private Button overlayButtons;
+	private Button defaultPage;
 	private Button centerSearch;
 	private Button lookupHistory;
 	private Button ingredientBackground;
@@ -28,6 +33,13 @@ public final class JeiLayoutSettingsScreen extends Screen {
 	private Button lowMemory;
 	private Component status = Component.literal("Changes are written directly to JEI's config.");
 	private int statusColor = 0xffaeb8c2;
+	private int panelWidth;
+	private int panelHeight;
+	private int panelLeft;
+	private int panelTop;
+	private int panelBottom;
+	private int columnWidth;
+	private int rowGap;
 
 	public JeiLayoutSettingsScreen(Screen parent) {
 		super(Component.literal("JEI Layout Settings"));
@@ -36,42 +48,68 @@ public final class JeiLayoutSettingsScreen extends Screen {
 
 	@Override
 	protected void init() {
-		int panelWidth = Math.min(PANEL_WIDTH, this.width - 24);
-		int left = (this.width - panelWidth) / 2;
-		int top = (this.height - PANEL_HEIGHT) / 2;
-		int column = (panelWidth - 40) / 2;
-		int rightColumn = left + 24 + column;
+		updateGeometry();
+		int rightColumn = panelLeft + 24 + columnWidth;
 
-		centerSearch = addToggle(left + 16, top + 58, column, this::centerSearchText, () -> toggle("appearance", "centerSearch", true));
-		lookupHistory = addToggle(rightColumn, top + 58, column, this::lookupHistoryText, () -> toggle("lookupHistory", "enabled", false));
-		ingredientBackground = addToggle(left + 16, top + 86, column, this::ingredientBackgroundText, () -> toggle("ingredientList", "drawBackground", true));
-		bookmarkBackground = addToggle(rightColumn, top + 86, column, this::bookmarkBackgroundText, () -> toggle("bookmarkList", "drawBackground", false));
-		pageNavigation = addToggle(left + 16, top + 114, column, this::pageNavigationText, this::cycleNavigation);
-		bookmarksFront = addToggle(rightColumn, top + 114, column, this::bookmarksFrontText, () -> toggle("bookmarks", "addBookmarksToFrontEnabled", true));
+		viewer = addToggle(panelLeft + 16, rowY(0), columnWidth, this::viewerText, () -> {
+			JeiRuntimeController.toggle();
+			setStatus(true, LegendsConfig.get().enabled() ? "LegendsRPG viewer enabled." : "LegendsRPG viewer disabled; JEI restored.");
+		});
+		rawPages = addToggle(rightColumn, rowY(0), columnWidth, this::rawPagesText, JeiRuntimeController::toggleRawRecipes);
+		overlayButtons = addToggle(panelLeft + 16, rowY(1), columnWidth, this::overlayButtonsText, () -> {
+			LegendsConfig.get().toggleShowJeiButtons();
+			setStatus(true, "JEI overlay buttons updated.");
+		});
+		defaultPage = addToggle(rightColumn, rowY(1), columnWidth, this::defaultPageText, () -> {
+			LegendsConfig.get().cycleDefaultRecipePage();
+			setStatus(true, "Default LegendsRPG page updated.");
+		});
 
-		recipeGuiHeight = addToggle(left + 16, top + 146, panelWidth - 32, this::recipeGuiHeightText,
+		centerSearch = addToggle(panelLeft + 16, rowY(2), columnWidth, this::centerSearchText, () -> toggle("appearance", "centerSearch", true));
+		lookupHistory = addToggle(rightColumn, rowY(2), columnWidth, this::lookupHistoryText, () -> toggle("lookupHistory", "enabled", false));
+		ingredientBackground = addToggle(panelLeft + 16, rowY(3), columnWidth, this::ingredientBackgroundText, () -> toggle("ingredientList", "drawBackground", true));
+		bookmarkBackground = addToggle(rightColumn, rowY(3), columnWidth, this::bookmarkBackgroundText, () -> toggle("bookmarkList", "drawBackground", false));
+		pageNavigation = addToggle(panelLeft + 16, rowY(4), columnWidth, this::pageNavigationText, this::cycleNavigation);
+		bookmarksFront = addToggle(rightColumn, rowY(4), columnWidth, this::bookmarksFrontText, () -> toggle("bookmarks", "addBookmarksToFrontEnabled", true));
+
+		recipeGuiHeight = addToggle(panelLeft + 16, rowY(5), panelWidth - 32, this::recipeGuiHeightText,
 			() -> cycleInt("appearance", "recipeGuiHeight", 350, 175, 600, 25));
-		ingredientRows = addToggle(left + 16, top + 174, column, this::ingredientRowsText,
+		ingredientRows = addToggle(panelLeft + 16, rowY(6), columnWidth, this::ingredientRowsText,
 			() -> cycleInt("ingredientList", "maxRows", 12, 1, 24, 1));
-		ingredientColumns = addToggle(rightColumn, top + 174, column, this::ingredientColumnsText,
+		ingredientColumns = addToggle(rightColumn, rowY(6), columnWidth, this::ingredientColumnsText,
 			() -> cycleInt("ingredientList", "maxColumns", 9, 2, 24, 1));
-		bookmarkRows = addToggle(left + 16, top + 202, column, this::bookmarkRowsText,
+		bookmarkRows = addToggle(panelLeft + 16, rowY(7), columnWidth, this::bookmarkRowsText,
 			() -> cycleInt("bookmarkList", "maxRows", 2, 1, 16, 1));
-		bookmarkColumns = addToggle(rightColumn, top + 202, column, this::bookmarkColumnsText,
+		bookmarkColumns = addToggle(rightColumn, rowY(7), columnWidth, this::bookmarkColumnsText,
 			() -> cycleInt("bookmarkList", "maxColumns", 9, 2, 24, 1));
-		lowMemory = addToggle(left + 16, top + 234, panelWidth - 32, this::lowMemoryText,
+		lowMemory = addToggle(panelLeft + 16, rowY(8), panelWidth - 32, this::lowMemoryText,
 			() -> toggle("performance", "lowMemorySlowSearchEnabled", false));
 
 		this.addRenderableWidget(Button.builder(CommonComponents.GUI_DONE, button -> onClose())
-			.bounds(left + panelWidth / 2 - 55, top + 312, 110, 20).build());
+			.bounds(panelLeft + panelWidth / 2 - 55, panelBottom - 23, 110, 20).build());
 		refresh();
+	}
+
+	private void updateGeometry() {
+		panelWidth = Math.min(PANEL_WIDTH, Math.max(220, this.width - 16));
+		panelHeight = Math.min(PANEL_HEIGHT, Math.max(202, this.height - 8));
+		panelLeft = (this.width - panelWidth) / 2;
+		panelTop = Math.max(4, (this.height - panelHeight) / 2);
+		panelBottom = panelTop + panelHeight;
+		columnWidth = Math.max(80, (panelWidth - 40) / 2);
+		int availableForRows = panelHeight - 48 - 18 - 29;
+		rowGap = Math.max(18, Math.min(27, availableForRows / 8));
+	}
+
+	private int rowY(int row) {
+		return panelTop + 48 + row * rowGap;
 	}
 
 	private Button addToggle(int x, int y, int width, Supplier<Component> label, Runnable action) {
 		return this.addRenderableWidget(Button.builder(label.get(), button -> {
 			action.run();
 			refresh();
-		}).bounds(x, y, width, 20).build());
+		}).bounds(x, y, width, 18).build());
 	}
 
 	private void toggle(String section, String key, boolean fallback) {
@@ -105,6 +143,10 @@ public final class JeiLayoutSettingsScreen extends Screen {
 
 	private void refresh() {
 		if (centerSearch == null) return;
+		viewer.setMessage(viewerText());
+		rawPages.setMessage(rawPagesText());
+		overlayButtons.setMessage(overlayButtonsText());
+		defaultPage.setMessage(defaultPageText());
 		centerSearch.setMessage(centerSearchText());
 		lookupHistory.setMessage(lookupHistoryText());
 		ingredientBackground.setMessage(ingredientBackgroundText());
@@ -117,8 +159,18 @@ public final class JeiLayoutSettingsScreen extends Screen {
 		bookmarkRows.setMessage(bookmarkRowsText());
 		bookmarkColumns.setMessage(bookmarkColumnsText());
 		lowMemory.setMessage(lowMemoryText());
+		boolean enabled = LegendsConfig.get().enabled();
+		rawPages.active = enabled;
+		overlayButtons.active = enabled;
+		defaultPage.active = enabled;
 	}
 
+	private Component viewerText() { return onOff("Viewer", LegendsConfig.get().enabled()); }
+	private Component rawPagesText() { return onOff("Raw Pages", LegendsConfig.get().rawRecipesEnabled()); }
+	private Component overlayButtonsText() { return onOff("JEI Overlay Buttons", LegendsConfig.get().showJeiButtons()); }
+	private Component defaultPageText() {
+		return Component.literal("Default Page: " + LegendsConfig.get().defaultRecipePageDisplayName()).withStyle(ChatFormatting.AQUA);
+	}
 	private Component centerSearchText() { return onOff("Centered Search", JeiClientConfigEditor.getBoolean("appearance", "centerSearch", true)); }
 	private Component lookupHistoryText() { return onOff("Lookup History", JeiClientConfigEditor.getBoolean("lookupHistory", "enabled", false)); }
 	private Component ingredientBackgroundText() { return onOff("Item Background", JeiClientConfigEditor.getBoolean("ingredientList", "drawBackground", true)); }
@@ -145,27 +197,26 @@ public final class JeiLayoutSettingsScreen extends Screen {
 	}
 
 	@Override
-	public void render(GuiGraphics graphics, int mouseX, int mouseY, float delta) {
-		int panelWidth = Math.min(PANEL_WIDTH, this.width - 24);
-		int left = (this.width - panelWidth) / 2;
-		int top = (this.height - PANEL_HEIGHT) / 2;
+	public void extractRenderState(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float delta) {
 		ThemePalette palette = ThemePalette.current();
+		int right = panelLeft + panelWidth;
 		graphics.fillGradient(0, 0, this.width, this.height, palette.screenTop(), palette.screenBottom());
-		graphics.fill(left, top, left + panelWidth, top + PANEL_HEIGHT, palette.panel());
-		graphics.renderOutline(left, top, panelWidth, PANEL_HEIGHT, palette.outline());
-		graphics.fill(left, top, left + panelWidth, top + 3, palette.stripe());
-		graphics.fill(left + 12, top + 138, left + panelWidth - 12, top + 139, palette.divider());
-		graphics.fill(left + 12, top + 226, left + panelWidth - 12, top + 227, palette.divider());
-		graphics.drawCenteredString(this.font, "JEI Layout Settings", this.width / 2, top + 13, palette.secondary());
-		graphics.drawCenteredString(this.font, "Overlay visibility, backgrounds, and grid sizing.", this.width / 2, top + 29, palette.text());
-		graphics.drawCenteredString(this.font, "Click a size repeatedly to cycle through its allowed range.", this.width / 2, top + 41, palette.muted());
-		super.render(graphics, mouseX, mouseY, delta);
-		graphics.drawCenteredString(this.font, status, this.width / 2, top + 270, statusColor);
-		graphics.drawCenteredString(this.font, "Favorite backgrounds default to OFF.", this.width / 2, top + 286, palette.muted());
+		graphics.fill(panelLeft, panelTop, right, panelBottom, palette.panel());
+		graphics.outline(panelLeft, panelTop, panelWidth, panelHeight, palette.outline());
+		graphics.fill(panelLeft, panelTop, right, panelTop + 3, palette.stripe());
+		graphics.fill(panelLeft + 12, panelTop + 43, right - 12, panelTop + 44, palette.divider());
+		graphics.fill(panelLeft + 12, panelBottom - 28, right - 12, panelBottom - 27, palette.divider());
+		graphics.centeredText(this.font, "JEI Layout Settings", this.width / 2, panelTop + 10, palette.secondary());
+		graphics.centeredText(this.font, "Viewer behavior, backgrounds, navigation, and sizing.", this.width / 2, panelTop + 26, palette.muted());
+		super.extractRenderState(graphics, mouseX, mouseY, delta);
+		int statusY = panelBottom - 39;
+		if (rowY(8) + 18 < statusY - 2) {
+			graphics.centeredText(this.font, status, this.width / 2, statusY, statusColor);
+		}
 	}
 
 	@Override
 	public void onClose() {
-		if (this.minecraft != null) this.minecraft.setScreen(parent);
+		if (this.minecraft != null) this.minecraft.gui.setScreen(parent);
 	}
 }

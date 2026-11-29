@@ -4,6 +4,7 @@ import com.legendsrpg.jei.client.ThemePalette;
 import com.legendsrpg.jei.data.IngredientDefinition;
 import com.legendsrpg.jei.data.ItemStackFactory;
 import com.legendsrpg.jei.data.RecipeSnapshot;
+import com.legendsrpg.jei.data.RecipeSnapshotCatalog;
 import com.legendsrpg.jei.data.ResearchPageRecipeData;
 import mezz.jei.api.gui.builder.IRecipeLayoutBuilder;
 import mezz.jei.api.gui.builder.ITooltipBuilder;
@@ -17,7 +18,7 @@ import mezz.jei.api.recipe.category.IRecipeCategory;
 import mezz.jei.api.recipe.types.IRecipeType;
 import net.minecraft.ChatFormatting;
 import net.minecraft.client.Minecraft;
-import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.item.Items;
@@ -70,26 +71,26 @@ public final class MiningResearchCategory implements IRecipeCategory<ResearchPag
 	}
 
 	@Override
-	public void draw(ResearchPageRecipeData recipe, IRecipeSlotsView slots, GuiGraphics graphics, double mouseX, double mouseY) {
+	public void draw(ResearchPageRecipeData recipe, IRecipeSlotsView slots, GuiGraphicsExtractor graphics, double mouseX, double mouseY) {
 		CategoryUi.drawPanel(graphics, HEIGHT, ACCENT, "research");
 		var font = Minecraft.getInstance().font;
 		ThemePalette palette = ThemePalette.current();
 		if (!recipe.ingredients().isEmpty()) {
-			graphics.drawCenteredString(font, "Required Materials", CategoryUi.WIDTH / 2, 38, 0xffffd166);
+			graphics.centeredText(font, "Required Materials", CategoryUi.WIDTH / 2, 38, 0xffffd166);
 			int shown = Math.min(18, recipe.ingredients().size());
 			String footer = shown + " material" + (shown == 1 ? "" : "s") + " • hover items for details";
-			graphics.drawCenteredString(font, CategoryUi.fit(footer, 160), CategoryUi.WIDTH / 2, HEIGHT - 13, palette.muted());
+			graphics.centeredText(font, CategoryUi.fit(footer, 160), CategoryUi.WIDTH / 2, HEIGHT - 13, palette.muted());
 		} else {
 			List<String> wrapped = wrappedDetails(recipe.lines());
 			int maxRows = 8;
 			int shown = Math.min(maxRows, wrapped.size());
 			for (int index = 0; index < shown; index++) {
-				graphics.drawString(font, "• " + CategoryUi.fit(wrapped.get(index), 154), 10, 42 + index * 10, palette.secondary(), false);
+				graphics.text(font, "• " + CategoryUi.fit(wrapped.get(index), 154), 10, 42 + index * 10, palette.secondary(), false);
 			}
 			if (wrapped.isEmpty()) {
-				graphics.drawCenteredString(font, "No additional details for this view.", CategoryUi.WIDTH / 2, 63, palette.muted());
+				graphics.centeredText(font, "No additional details for this view.", CategoryUi.WIDTH / 2, 63, palette.muted());
 			} else if (wrapped.size() > maxRows) {
-				graphics.drawString(font, "+" + (wrapped.size() - maxRows) + " more — hover for full details", 10, HEIGHT - 13, palette.muted(), false);
+				graphics.text(font, "+" + (wrapped.size() - maxRows) + " more — hover for full details", 10, HEIGHT - 13, palette.muted(), false);
 			}
 		}
 		CategoryUi.drawActionButtons(graphics, snapshot(recipe), mouseX, mouseY, ACCENT);
@@ -117,15 +118,7 @@ public final class MiningResearchCategory implements IRecipeCategory<ResearchPag
 	}
 
 	private static RecipeSnapshot snapshot(ResearchPageRecipeData recipe) {
-		List<String> notes = new ArrayList<>(recipe.lines());
-		notes.add("View: " + recipe.pageTitle());
-		return new RecipeSnapshot(
-			"research/tier_" + recipe.tier() + "/" + recipe.pageId(),
-			"Mining Research Tier " + recipe.tier() + " — " + recipe.pageTitle(),
-			recipe.ingredients(),
-			new IngredientDefinition("minecraft:knowledge_book", 1, "Mining Research Tier " + recipe.tier()),
-			notes
-		);
+		return RecipeSnapshotCatalog.get().byKey("research/tier_" + recipe.tier() + "/" + recipe.pageId());
 	}
 
 	@Override public boolean needsRecipeBorder() { return false; }

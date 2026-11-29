@@ -1,6 +1,6 @@
 package com.legendsrpg.jei.client;
 
-import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.client.gui.components.Button;
 import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.network.chat.Component;
@@ -37,11 +37,11 @@ public final class LegendsConfirmScreen extends Screen {
 
 	private void confirm() {
 		onConfirm.run();
-		if (this.minecraft != null) this.minecraft.setScreen(parent);
+		if (this.minecraft != null) this.minecraft.gui.setScreen(parent);
 	}
 
 	@Override
-	public void render(GuiGraphics graphics, int mouseX, int mouseY, float delta) {
+	public void extractRenderState(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float delta) {
 		ThemePalette palette = ThemePalette.current();
 		graphics.fillGradient(0, 0, this.width, this.height, palette.screenTop(), palette.screenBottom());
 		int panelWidth = Math.min(PANEL_WIDTH, this.width - 24);
@@ -49,15 +49,15 @@ public final class LegendsConfirmScreen extends Screen {
 		int left = (this.width - panelWidth) / 2;
 		int top = (this.height - panelHeight) / 2;
 		graphics.fill(left, top, left + panelWidth, top + panelHeight, palette.panel());
-		graphics.renderOutline(left, top, panelWidth, panelHeight, palette.outline());
+		graphics.outline(left, top, panelWidth, panelHeight, palette.outline());
 		graphics.fill(left, top, left + panelWidth, top + 3, palette.stripe());
-		graphics.drawCenteredString(this.font, this.title, this.width / 2, top + 18, palette.secondary());
-		graphics.drawCenteredString(this.font, message, this.width / 2, top + 53, palette.text());
-		super.render(graphics, mouseX, mouseY, delta);
+		graphics.centeredText(this.font, this.title, this.width / 2, top + 18, palette.secondary());
+		graphics.centeredText(this.font, message, this.width / 2, top + 53, palette.text());
+		super.extractRenderState(graphics, mouseX, mouseY, delta);
 	}
 
 	@Override
 	public void onClose() {
-		if (this.minecraft != null) this.minecraft.setScreen(parent);
+		if (this.minecraft != null) this.minecraft.gui.setScreen(parent);
 	}
 }

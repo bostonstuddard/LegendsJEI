@@ -42,6 +42,7 @@ public final class UpdateManager {
 	private static volatile State state = State.DISABLED;
 	private static volatile UpdateManifest availableManifest;
 	private static volatile String statusMessage = "Updater not configured";
+	private static volatile long checkGeneration;
 
 	private UpdateManager() {}
 
@@ -52,7 +53,7 @@ public final class UpdateManager {
 			statusMessage = "Updater disabled";
 			return;
 		}
-		if (UpdaterConfig.get().manifestUrl().isBlank()) {
+		if (UpdaterConfig.get().manifestUrls().isEmpty()) {
 			state = State.DISABLED;
 			statusMessage = "Updater not configured";
 			return;
@@ -61,16 +62,37 @@ public final class UpdateManager {
 	}
 
 	public static void checkForUpdates() {
-		String manifestUrl = UpdaterConfig.get().manifestUrl();
-		if (!UpdaterConfig.get().enabled() || manifestUrl.isBlank()) {
+		UpdaterConfig config = UpdaterConfig.get();
+		List<String> manifestUrls = config.manifestUrls();
+		if (!config.enabled() || manifestUrls.isEmpty()) {
 			state = State.DISABLED;
-			statusMessage = manifestUrl.isBlank() ? "Updater not configured" : "Updater disabled";
+			statusMessage = manifestUrls.isEmpty() ? "Updater not configured" : "Updater disabled";
 			return;
 		}
-		if (state == State.CHECKING || state == State.DOWNLOADING || state == State.STAGED) return;
+		if (state == State.DOWNLOADING || state == State.STAGED) return;
 
+		long generation = ++checkGeneration;
 		state = State.CHECKING;
-		statusMessage = "Checking for updates...";
+		statusMessage = manifestUrls.size() > 1
+			? "Checking stable and development updates..."
+			: "Checking for updates...";
+
+		List<CompletableFuture<ManifestCheck>> checks = new ArrayList<>(manifestUrls.size());
+		for (String manifestUrl : manifestUrls) checks.add(fetchManifest(manifestUrl));
+
+		CompletableFuture.allOf(checks.toArray(CompletableFuture[]::new))
+			.thenRun(() -> {
+				if (generation != checkGeneration) return;
+				List<ManifestCheck> results = checks.stream().map(CompletableFuture::join).toList();
+				handleManifestChecks(results);
+			})
+			.exceptionally(throwable -> {
+				if (generation == checkGeneration) failCheck("Could not check for updates", throwable);
+				return null;
+			});
+	}
+
+	private static CompletableFuture<ManifestCheck> fetchManifest(String manifestUrl) {
 		HttpRequest request;
 		try {
 			request = HttpRequest.newBuilder(URI.create(manifestUrl))
@@ -79,15 +101,26 @@ public final class UpdateManager {
 				.GET()
 				.build();
 		} catch (RuntimeException exception) {
-			failCheck("Invalid updater manifest URL", exception);
-			return;
+			return CompletableFuture.completedFuture(ManifestCheck.failed(manifestUrl, "Invalid manifest URL", exception));
 		}
 
-		HTTP_CLIENT.sendAsync(request, HttpResponse.BodyHandlers.ofString(StandardCharsets.UTF_8))
-			.thenAccept(UpdateManager::handleManifestResponse)
-			.exceptionally(throwable -> {
-				failCheck("Could not check for updates", throwable);
-				return null;
+		return HTTP_CLIENT.sendAsync(request, HttpResponse.BodyHandlers.ofString(StandardCharsets.UTF_8))
+			.handle((response, throwable) -> {
+				if (throwable != null) return ManifestCheck.failed(manifestUrl, "Request failed", throwable);
+				try {
+					if (response.statusCode() < 200 || response.statusCode() >= 300) {
+						throw new IOException("Manifest returned HTTP " + response.statusCode());
+					}
+					UpdateManifest manifest = parseManifest(response.body());
+					String gameVersion = FabricLoader.getInstance().getRawGameVersion();
+					String manifestGameVersion = trim(manifest.minecraftVersion());
+					if (!manifestGameVersion.isBlank() && !manifestGameVersion.equals(gameVersion)) {
+						return ManifestCheck.incompatible(manifestUrl, manifest);
+					}
+					return ManifestCheck.success(manifestUrl, manifest);
+				} catch (Exception exception) {
+					return ManifestCheck.failed(manifestUrl, "Could not read manifest", exception);
+				}
 			});
 	}
 
@@ -180,30 +213,42 @@ public final class UpdateManager {
 			});
 	}
 
-	private static void handleManifestResponse(HttpResponse<String> response) {
-		try {
-			if (response.statusCode() < 200 || response.statusCode() >= 300) {
-				throw new IOException("Manifest returned HTTP " + response.statusCode());
+	private static void handleManifestChecks(List<ManifestCheck> checks) {
+		String gameVersion = FabricLoader.getInstance().getRawGameVersion();
+		UpdateManifest best = null;
+		boolean hadReadableManifest = false;
+		boolean hadCompatibleManifest = false;
+		Throwable firstFailure = null;
+
+		for (ManifestCheck check : checks) {
+			if (check.failure() != null) {
+				if (firstFailure == null) firstFailure = check.failure();
+				LegendsRpgJeiClient.LOGGER.warn("Updater manifest check failed for {}: {}", check.url(), check.message(), check.failure());
+				continue;
 			}
-			UpdateManifest manifest = parseManifest(response.body());
-			String gameVersion = FabricLoader.getInstance().getRawGameVersion();
-			if (!trim(manifest.minecraftVersion()).isBlank() && !trim(manifest.minecraftVersion()).equals(gameVersion)) {
-				availableManifest = null;
-				state = State.UP_TO_DATE;
-				statusMessage = "No update for Minecraft " + gameVersion;
-				return;
-			}
-			if (isRemoteVersionNewer(manifest.version())) {
-				availableManifest = manifest;
-				state = State.AVAILABLE;
-				statusMessage = "Update " + manifest.version() + " available";
-			} else {
-				availableManifest = null;
-				state = State.UP_TO_DATE;
-				statusMessage = "Up to date";
-			}
-		} catch (Exception exception) {
-			failCheck("Could not read update manifest", exception);
+			hadReadableManifest = true;
+			if (check.incompatible()) continue;
+			hadCompatibleManifest = true;
+			UpdateManifest candidate = check.manifest();
+			if (best == null || compareVersions(candidate.version(), best.version()) > 0) best = candidate;
+		}
+
+		if (best != null && isRemoteVersionNewer(best.version())) {
+			availableManifest = best;
+			state = State.AVAILABLE;
+			statusMessage = "Update " + best.version() + " available";
+			return;
+		}
+
+		availableManifest = null;
+		if (hadCompatibleManifest) {
+			state = State.UP_TO_DATE;
+			statusMessage = "Up to date";
+		} else if (hadReadableManifest) {
+			state = State.UP_TO_DATE;
+			statusMessage = "No update for Minecraft " + gameVersion;
+		} else {
+			failCheck("Could not check for updates", firstFailure);
 		}
 	}
 
@@ -211,7 +256,7 @@ public final class UpdateManager {
 		JsonObject object = JsonParser.parseString(json).getAsJsonObject();
 		UpdateManifest manifest = new UpdateManifest(
 			getString(object, "version"),
-			getString(object, "minecraftVersion"),
+			(object.has("minecraftVersion") ? getString(object, "minecraftVersion") : getString(object, "minecraft")),
 			getString(object, "jarName"),
 			getString(object, "downloadUrl"),
 			getString(object, "sha256"),
@@ -228,10 +273,14 @@ public final class UpdateManager {
 	}
 
 	private static boolean isRemoteVersionNewer(String remote) {
+		return compareVersions(remote, getInstalledVersion()) > 0;
+	}
+
+	private static int compareVersions(String left, String right) {
 		try {
-			return Version.parse(trim(remote)).compareTo(Version.parse(getInstalledVersion())) > 0;
+			return Version.parse(trim(left)).compareTo(Version.parse(trim(right)));
 		} catch (VersionParsingException exception) {
-			return compareLooseVersions(remote, getInstalledVersion()) > 0;
+			return compareLooseVersions(left, right);
 		}
 	}
 
@@ -412,6 +461,26 @@ public final class UpdateManager {
 
 	private static String trim(String value) {
 		return value == null ? "" : value.trim();
+	}
+
+	private record ManifestCheck(
+		String url,
+		UpdateManifest manifest,
+		boolean incompatible,
+		String message,
+		Throwable failure
+	) {
+		private static ManifestCheck success(String url, UpdateManifest manifest) {
+			return new ManifestCheck(url, manifest, false, "", null);
+		}
+
+		private static ManifestCheck incompatible(String url, UpdateManifest manifest) {
+			return new ManifestCheck(url, manifest, true, "Incompatible Minecraft version", null);
+		}
+
+		private static ManifestCheck failed(String url, String message, Throwable failure) {
+			return new ManifestCheck(url, null, false, message, failure);
+		}
 	}
 
 	public enum State {

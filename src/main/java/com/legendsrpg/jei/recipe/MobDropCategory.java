@@ -3,7 +3,9 @@ package com.legendsrpg.jei.recipe;
 import com.legendsrpg.jei.data.DropRecipeData;
 import com.legendsrpg.jei.data.IngredientDefinition;
 import com.legendsrpg.jei.data.ItemStackFactory;
+import com.legendsrpg.jei.data.MobDropSnapshots;
 import com.legendsrpg.jei.data.RecipeSnapshot;
+import com.legendsrpg.jei.data.RecipeSnapshotCatalog;
 import mezz.jei.api.gui.builder.IRecipeLayoutBuilder;
 import mezz.jei.api.gui.builder.ITooltipBuilder;
 import mezz.jei.api.gui.drawable.IDrawable;
@@ -14,13 +16,10 @@ import mezz.jei.api.recipe.IFocusGroup;
 import mezz.jei.api.recipe.category.IRecipeCategory;
 import mezz.jei.api.recipe.types.IRecipeType;
 import net.minecraft.ChatFormatting;
-import net.minecraft.client.gui.GuiGraphics;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.item.Items;
-
-import java.util.ArrayList;
-import java.util.List;
 
 public final class MobDropCategory implements IRecipeCategory<DropRecipeData> {
 	private static final int HEIGHT = 96;
@@ -49,7 +48,7 @@ public final class MobDropCategory implements IRecipeCategory<DropRecipeData> {
 	}
 
 	@Override
-	public void draw(DropRecipeData recipe, IRecipeSlotsView slots, GuiGraphics graphics, double mouseX, double mouseY) {
+	public void draw(DropRecipeData recipe, IRecipeSlotsView slots, GuiGraphicsExtractor graphics, double mouseX, double mouseY) {
 		CategoryUi.drawPanel(graphics, HEIGHT, ACCENT, "boss");
 		CategoryUi.drawArrow(graphics, 91, 51, 0xffbd8790);
 		CategoryUi.drawActionButtons(graphics, snapshot(recipe), mouseX, mouseY, ACCENT);
@@ -69,17 +68,7 @@ public final class MobDropCategory implements IRecipeCategory<DropRecipeData> {
 	}
 
 	private static RecipeSnapshot snapshot(DropRecipeData recipe) {
-		List<String> notes = new ArrayList<>();
-		notes.add("Dropped by " + recipe.mobName());
-		notes.add(formatChance(recipe.chance()) + "% chance");
-		if (recipe.location() != null && !recipe.location().isBlank()) notes.add(recipe.location());
-		return new RecipeSnapshot(
-			"mob_drop/" + recipe.id(),
-			recipe.mobName() + " Drop",
-			List.of(new IngredientDefinition(recipe.icon().id(), 1, recipe.mobName())),
-			recipe.output(),
-			notes
-		);
+		return RecipeSnapshotCatalog.get().byKey("mob_drop/" + recipe.id());
 	}
 
 	@Override public boolean needsRecipeBorder() { return false; }

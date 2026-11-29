@@ -14,13 +14,13 @@ public abstract class JeiConfigButtonControllerMixin {
 	@Inject(method = "openSettings", at = @At("HEAD"), cancellable = true, remap = false)
 	private static void legendsrpg$openImprovedSettings(CallbackInfo callback) {
 		Minecraft minecraft = Minecraft.getInstance();
-		Screen parent = minecraft.screen;
+		Screen parent = minecraft.gui.screen();
 		if (parent instanceof AbstractContainerScreen<?> && minecraft.player != null) {
 			minecraft.player.closeContainer();
 			parent = null;
 		}
 		Screen finalParent = parent;
-		minecraft.execute(() -> minecraft.setScreen(new LegendsSettingsScreen(finalParent)));
+		minecraft.execute(() -> minecraft.gui.setScreen(new LegendsSettingsScreen(finalParent)));
 		callback.cancel();
 	}
 }
