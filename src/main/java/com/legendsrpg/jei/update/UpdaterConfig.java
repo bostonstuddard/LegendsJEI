@@ -15,8 +15,8 @@ import java.util.Locale;
 public final class UpdaterConfig {
 	public static final String CHANNEL_STABLE = "STABLE";
 	public static final String CHANNEL_DEV = "DEV";
-	private static final String DEFAULT_STABLE_MANIFEST_URL = "https://raw.githubusercontent.com/bostonstuddard/LegendsRPG-JEI-Releases/main/update.json";
-	private static final String DEFAULT_DEV_MANIFEST_URL = "https://raw.githubusercontent.com/bostonstuddard/LegendsRPG-JEI-Releases/main/update-dev.json";
+	private static final String DEFAULT_STABLE_MANIFEST_URL = "https://raw.githubusercontent.com/bostonstuddard/LegendsJEI/main/update.json";
+	private static final String DEFAULT_DEV_MANIFEST_URL = "https://raw.githubusercontent.com/bostonstuddard/LegendsJEI/main/update-dev.json";
 	private static final Gson GSON = new GsonBuilder().setPrettyPrinting().create();
 	private static final Path PATH = FabricLoader.getInstance().getConfigDir().resolve("legendsrpg-jei-updater.json");
 	private static UpdaterConfig instance = load();
@@ -74,6 +74,13 @@ public final class UpdaterConfig {
 		}
 		if (stableManifestUrl == null || stableManifestUrl.isBlank()) stableManifestUrl = DEFAULT_STABLE_MANIFEST_URL;
 		if (devManifestUrl == null || devManifestUrl.isBlank()) devManifestUrl = DEFAULT_DEV_MANIFEST_URL;
+		// Migrate only the original project defaults. Keep custom feeds intact.
+		if (stableManifestUrl.equals(DEFAULT_STABLE_MANIFEST_URL.replace("/LegendsJEI/", "/LegendsRPG-JEI-Releases/"))) {
+			stableManifestUrl = DEFAULT_STABLE_MANIFEST_URL;
+		}
+		if (devManifestUrl.equals(DEFAULT_DEV_MANIFEST_URL.replace("/LegendsJEI/", "/LegendsRPG-JEI-Releases/"))) {
+			devManifestUrl = DEFAULT_DEV_MANIFEST_URL;
+		}
 		manifestUrl = stableManifestUrl;
 	}
 

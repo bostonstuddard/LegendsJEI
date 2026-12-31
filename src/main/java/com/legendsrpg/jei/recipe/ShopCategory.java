@@ -20,6 +20,7 @@ import mezz.jei.api.recipe.category.IRecipeCategory;
 import mezz.jei.api.recipe.types.IRecipeType;
 import net.minecraft.ChatFormatting;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
+import net.minecraft.client.Minecraft;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.item.ItemStack;
@@ -84,8 +85,18 @@ public final class ShopCategory implements IRecipeCategory<ShopRecipeData> {
 						}
 					});
 				}
+				if (recipe.changed().contains(input.id())) {
+					slot.addRichTooltipCallback((view, tooltip) ->
+						CategoryUi.line(tooltip, "⚚ Expert cost", ChatFormatting.LIGHT_PURPLE));
+				}
 				index++;
 			}
+		}
+
+		if (recipe.catalyst() != null) {
+			builder.addInputSlot(114, 39).setStandardSlotBackground()
+				.add(ItemStackFactory.create(recipe.catalyst(), 1))
+				.addRichTooltipCallback((view, tooltip) -> CategoryUi.line(tooltip, "Reusable requirement", ChatFormatting.AQUA));
 		}
 
 		if (recipe.researchLevel() > 0) {
@@ -109,20 +120,27 @@ public final class ShopCategory implements IRecipeCategory<ShopRecipeData> {
 
 	@Override
 	public void createRecipeExtras(IRecipeExtrasBuilder builder, ShopRecipeData recipe, IFocusGroup focuses) {
-		CategoryUi.addHeader(builder, recipe.source(), recipe.anyOf() ? "Choose one payment item" : "Purchase recipe", ACCENT);
+		CategoryUi.addHeader(builder, recipe.source(), recipe.subtitle(), recipe.expert() ? 0xffcc77ff : ACCENT);
 		CategoryUi.addActionListeners(builder, () -> snapshot(recipe));
 	}
 
 	@Override
 	public void draw(ShopRecipeData recipe, IRecipeSlotsView slots, GuiGraphicsExtractor graphics, double mouseX, double mouseY) {
-		CategoryUi.drawPanel(graphics, HEIGHT, ACCENT, "shop");
+		CategoryUi.drawPanel(graphics, HEIGHT, recipe.expert() ? 0xffcc77ff : ACCENT, "shop");
+		if (recipe.expert()) {
+			for (int i = 0; i < recipe.inputs().size(); i++) {
+				if (recipe.changed().contains(recipe.inputs().get(i).id())) {
+					graphics.text(Minecraft.getInstance().font, "⚚", 7 + (i % 4) * 23, 42 + (i / 4) * 20, 0xffcc77ff, false);
+				}
+			}
+		}
 		CategoryUi.drawArrow(graphics, 108, 68, 0xffb8aa87);
 		CategoryUi.drawActionButtons(graphics, snapshot(recipe), mouseX, mouseY, ACCENT);
 	}
 
 	@Override
 	public void getTooltip(ITooltipBuilder tooltip, ShopRecipeData recipe, IRecipeSlotsView slots, double mouseX, double mouseY) {
-		String headerSubtitle = recipe.anyOf() ? "Choose one payment item" : "Purchase recipe";
+		String headerSubtitle = recipe.subtitle();
 		if (CategoryUi.addHeaderTooltip(tooltip, recipe.source(), headerSubtitle, mouseX, mouseY)) return;
 		if (CategoryUi.addActionTooltip(tooltip, snapshot(recipe), mouseX, mouseY)) return;
 		if (!CategoryUi.isInfoHovered(mouseX, mouseY)) return;

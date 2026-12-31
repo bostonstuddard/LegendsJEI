@@ -244,7 +244,17 @@ public final class RecipeTreeCalculator {
 				}
 			}
 			List<RecipeSnapshot> favorites = favoriteRecipesForOutput(entry.itemId);
-			return favorites.isEmpty() ? null : favorites.get(0);
+			// Respect explicit choices above. Prefer the matching mode when both
+			// price variants are pinned, including level-specific Ore Forge pages.
+			boolean expert = isExpert(root);
+			for (RecipeSnapshot candidate : favorites) {
+				if (expert == isExpert(candidate)) return candidate;
+			}
+			return favorites.isEmpty() ? null : favorites.getFirst();
+		}
+
+		private static boolean isExpert(RecipeSnapshot recipe) {
+			return recipe.key().endsWith("_expert") || recipe.key().contains("_expert/tier_");
 		}
 
 		private void detectCycles(String itemId, List<String> path, Set<String> visiting, RecipeSnapshot forced) {

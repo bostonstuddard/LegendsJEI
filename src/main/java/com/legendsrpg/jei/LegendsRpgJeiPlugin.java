@@ -8,6 +8,7 @@ import com.legendsrpg.jei.data.ShopGroupData;
 import com.legendsrpg.jei.recipe.CraftingCategory;
 import com.legendsrpg.jei.recipe.ExpertItemCategory;
 import com.legendsrpg.jei.recipe.ForgeCategory;
+import com.legendsrpg.jei.recipe.GuideCategory;
 import com.legendsrpg.jei.recipe.ItemInfoCategory;
 import com.legendsrpg.jei.recipe.LegendsRecipeTypes;
 import com.legendsrpg.jei.recipe.CompactItemStackRenderer;
@@ -84,6 +85,14 @@ public final class LegendsRpgJeiPlugin implements IModPlugin {
 	}
 
 	@Override
+	public void registerIngredientAliases(mezz.jei.api.registration.IIngredientAliasRegistration registration) {
+		for (var page : AddonData.get().itemInfoRecipes()) {
+			if (page.methods().isEmpty()) continue;
+			registration.addAlias(ItemStackFactory.create(page.id(), 1), page.id());
+		}
+	}
+
+	@Override
 	public void registerRecipeCatalysts(IRecipeCatalystRegistration registration) {
 		registration.addRecipeCatalyst(new ItemStack(Items.KNOWLEDGE_BOOK), LegendsRecipeTypes.MINING_RESEARCH);
 	}
@@ -105,6 +114,7 @@ public final class LegendsRpgJeiPlugin implements IModPlugin {
 		categories.add(new MiningTreasureCategory(guiHelper));
 		categories.add(new MobDropCategory(guiHelper));
 		categories.add(new SourceCategory(guiHelper));
+		categories.add(new GuideCategory(guiHelper));
 		categories.add(new ExpertItemCategory(guiHelper));
 		categories.add(new RawMaterialsCategory(guiHelper));
 		categories.add(new ItemInfoCategory(guiHelper));
@@ -126,6 +136,7 @@ public final class LegendsRpgJeiPlugin implements IModPlugin {
 		registration.addRecipes(LegendsRecipeTypes.MINING_TREASURE, data.treasureRecipes());
 		registration.addRecipes(LegendsRecipeTypes.MOB_DROP, data.dropRecipes());
 		registration.addRecipes(LegendsRecipeTypes.SOURCE, data.sourceRecipes());
+		registration.addRecipes(LegendsRecipeTypes.PROGRESSION, data.guides());
 		registration.addRecipes(LegendsRecipeTypes.RAW_MATERIALS, data.rawMaterialsRecipes());
 		registration.addRecipes(
 			LegendsRecipeTypes.EXPERT_ITEMS,

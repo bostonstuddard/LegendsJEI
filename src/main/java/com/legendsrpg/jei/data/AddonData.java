@@ -20,6 +20,7 @@ public final class AddonData {
 	private static final Gson GSON = new GsonBuilder().create();
 	private static final AddonData INSTANCE = load();
 
+	private final List<GuideData> guides;
 	private final List<ItemDefinition> items;
 	private final Map<String, ItemDefinition> itemById;
 	private final List<CraftingRecipeData> craftingRecipes;
@@ -36,6 +37,7 @@ public final class AddonData {
 	private final List<ItemInfoRecipeData> itemInfoRecipes;
 
 	private AddonData(
+		List<GuideData> guides,
 		List<ItemDefinition> items,
 		List<CraftingRecipeData> craftingRecipes,
 		List<ShopRecipeData> shopRecipes,
@@ -48,6 +50,7 @@ public final class AddonData {
 		List<ResearchTierRecipeData> researchRecipes,
 		List<ItemInfoRecipeData> itemInfoRecipes
 	) {
+		this.guides = List.copyOf(guides);
 		this.items = List.copyOf(items);
 		Map<String, ItemDefinition> byId = new LinkedHashMap<>();
 		for (ItemDefinition item : items) {
@@ -96,6 +99,7 @@ public final class AddonData {
 		Type researchType = new TypeToken<List<ResearchTierRecipeData>>() {}.getType();
 		Type itemInfoType = new TypeToken<List<ItemInfoRecipeData>>() {}.getType();
 		return new AddonData(
+			read("guides.json", new TypeToken<List<GuideData>>() {}.getType()),
 			read("items.json", itemsType),
 			read("crafting.json", craftingType),
 			read("shops.json", shopsType),
@@ -124,6 +128,7 @@ public final class AddonData {
 		}
 	}
 
+	public List<GuideData> guides() { return guides; }
 	public List<ItemDefinition> items() { return items; }
 	public ItemDefinition item(String id) { return itemById.get(id); }
 	public List<CraftingRecipeData> craftingRecipes() { return craftingRecipes; }

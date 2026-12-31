@@ -59,6 +59,32 @@ public final class SourceCategory implements IRecipeCategory<SourceRecipeData> {
 
 	@Override
 	public void setRecipe(IRecipeLayoutBuilder builder, SourceRecipeData recipe, IFocusGroup focuses) {
+		if (recipe.inputs().isEmpty() && recipe.requirements().isEmpty()) {
+			addGuideIcon(builder, recipe);
+		} else {
+			int index = 0;
+			for (IngredientDefinition input : recipe.inputs()) addIngredient(builder, input, index++, false);
+			for (IngredientDefinition required : recipe.requirements()) addIngredient(builder, required, index++, true);
+		}
+		CompactItemStackRenderer.apply(builder.addOutputSlot(137, 50).setStandardSlotBackground())
+			.add(ItemStackFactory.create(recipe.output().id(), recipe.output().count()))
+			.addRichTooltipCallback((view, tooltip) -> {
+				CategoryUi.blank(tooltip);
+				CategoryUi.line(tooltip, recipe.type() + " • " + recipe.source(), headingColor(recipe.type()));
+				CategoryUi.line(tooltip, recipe.detail(), ChatFormatting.GRAY);
+				if (recipe.chanceText() != null && !recipe.chanceText().isBlank())
+					CategoryUi.line(tooltip, recipe.chanceText(), ChatFormatting.GOLD);
+			});
+	}
+
+	private static void addIngredient(IRecipeLayoutBuilder builder, IngredientDefinition input, int index, boolean retained) {
+		var slot = CompactItemStackRenderer.apply(builder.addInputSlot(12 + index % 3 * 22, 38 + index / 3 * 21)
+			.setStandardSlotBackground()).add(ItemStackFactory.createIngredient(input));
+		if (retained) slot.addRichTooltipCallback((view, tooltip) ->
+			CategoryUi.line(tooltip, "Required and retained", ChatFormatting.AQUA));
+	}
+
+	private static void addGuideIcon(IRecipeLayoutBuilder builder, SourceRecipeData recipe) {
 		CompactItemStackRenderer.apply(builder.addInputSlot(28, 50).setStandardSlotBackground())
 			.add(ItemStackFactory.guideIcon(recipe.icon(), recipe.source()))
 			.addRichTooltipCallback((view, tooltip) -> {
@@ -69,12 +95,6 @@ public final class SourceCategory implements IRecipeCategory<SourceRecipeData> {
 				}
 			});
 
-		CompactItemStackRenderer.apply(builder.addOutputSlot(137, 50).setStandardSlotBackground())
-			.add(ItemStackFactory.create(recipe.output().id(), recipe.output().count()))
-			.addRichTooltipCallback((view, tooltip) -> {
-				CategoryUi.blank(tooltip);
-				CategoryUi.line(tooltip, recipe.type() + ": " + recipe.source(), headingColor(recipe.type()));
-			});
 	}
 
 	@Override
@@ -90,7 +110,13 @@ public final class SourceCategory implements IRecipeCategory<SourceRecipeData> {
 		CategoryUi.drawArrow(graphics, 78, 51, 0xff8fa9bb);
 
 		var font = Minecraft.getInstance().font;
-		graphics.centeredText(font, "Source", 37, 38, 0xff91a8b8);
+		if (recipe.inputs().isEmpty() && recipe.requirements().isEmpty()) {
+			graphics.centeredText(font, "Source", 37, 38, 0xff91a8b8);
+		}
+		for (int i = recipe.inputs().size(); i < recipe.inputs().size() + recipe.requirements().size(); i++) {
+			int x = 12 + i % 3 * 22, y = 38 + i / 3 * 21;
+			graphics.fill(x - 1, y + 17, x + 17, y + 18, 0xff54dfef);
+		}
 		graphics.centeredText(font, "Result", 146, 38, 0xff91a8b8);
 		graphics.text(font, CategoryUi.fit(recipe.detail(), 154), 10, 79, 0xffa9bac6, false);
 		CategoryUi.drawActionButtons(graphics, snapshot(recipe), mouseX, mouseY, accent);
@@ -159,7 +185,7 @@ public final class SourceCategory implements IRecipeCategory<SourceRecipeData> {
 		return switch (type) {
 			case "Mining" -> "mining";
 			case "Fishing" -> "fishing";
-			case "Foraging", "Gathering", "Apiary" -> "foraging";
+			case "Foraging", "Gathering", "Gardening", "Apiary" -> "foraging";
 			case "Boss Drop", "Dungeon Reward" -> "boss";
 			case "Smithing" -> "forge";
 			default -> "guide";

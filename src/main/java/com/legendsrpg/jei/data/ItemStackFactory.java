@@ -23,6 +23,7 @@ import net.minecraft.world.item.alchemy.PotionContents;
 import net.minecraft.world.item.component.CustomData;
 import net.minecraft.world.item.component.CustomModelData;
 import net.minecraft.world.item.component.DyedItemColor;
+import net.minecraft.world.item.component.UseCooldown;
 import net.minecraft.world.item.component.ItemLore;
 import net.minecraft.world.item.component.ResolvableProfile;
 import net.minecraft.world.item.component.TooltipDisplay;
@@ -173,6 +174,21 @@ public final class ItemStackFactory {
 
 		if (markAsServerItem) {
 			CompoundTag customTag = new CompoundTag();
+			if (definition.customData() != null && !definition.customData().isBlank()) {
+				try {
+					customTag = net.minecraft.nbt.TagParser.parseCompoundFully(definition.customData());
+				} catch (com.mojang.brigadier.exceptions.CommandSyntaxException exception) {
+					LegendsRpgJeiClient.LOGGER.warn("Invalid custom data for {}", definition.id(), exception);
+				}
+			}
+			if (customTag.contains("stacksize")) {
+				if (definition.maxStackSize() > 1) stack.remove(DataComponents.MAX_DAMAGE);
+				stack.set(DataComponents.MAX_STACK_SIZE, definition.maxStackSize());
+			}
+			if ("infinite_arachnid_eye".equals(definition.id())) {
+				stack.set(DataComponents.USE_COOLDOWN, new UseCooldown(30.0F,
+					java.util.Optional.of(Identifier.parse("legendsrpg:infinite_arachnid_eye"))));
+			}
 			customTag.putString(SERVER_CUSTOM_ID_KEY, definition.id());
 			customTag.putString(INTERNAL_CUSTOM_ID_KEY, definition.id());
 			stack.set(DataComponents.CUSTOM_DATA, CustomData.of(customTag));
@@ -215,7 +231,13 @@ public final class ItemStackFactory {
 			CompoundTag tag = data.copyTag();
 			String serverId = findString(tag, SERVER_CUSTOM_ID_KEY, 0);
 			if (serverId != null && !serverId.isBlank()) {
-				return serverId;
+				return switch (serverId) {
+					case "enchanted_pale_tuilp_petal" -> "enchanted_pale_tulip_petal";
+					case "gilded_sights" -> "lapis_sights";
+					case "riptide_hilt" -> "refractal_hilt";
+					case "refracted_fletching" -> "riptide_fletching";
+					default -> serverId;
+				};
 			}
 			String internalId = findString(tag, INTERNAL_CUSTOM_ID_KEY, 0);
 			if (internalId != null && !internalId.isBlank()) {
@@ -307,7 +329,7 @@ public final class ItemStackFactory {
 
 	private static void applyRegistryVisuals(ItemStack stack, ItemDefinition definition) {
 		Minecraft client = Minecraft.getInstance();
-		if (client.level == null) {
+		if (client == null || client.level == null) {
 			return;
 		}
 		DynamicOps<Tag> ops = client.level.registryAccess().createSerializationContext(NbtOps.INSTANCE);

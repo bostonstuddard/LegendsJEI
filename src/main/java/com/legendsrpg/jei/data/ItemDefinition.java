@@ -25,7 +25,8 @@ public record ItemDefinition(
 	String trimPattern,
 	String potionType,
 	boolean glint,
-	int maxStackSize
+	int maxStackSize,
+	String customData
 ) {
 	public ItemDefinition {
 		loreJson = loreJson == null ? List.of() : List.copyOf(loreJson);

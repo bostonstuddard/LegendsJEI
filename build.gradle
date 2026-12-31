@@ -1,3 +1,5 @@
+import java.security.MessageDigest
+
 plugins {
 	id 'net.fabricmc.fabric-loom' version "${loom_version}"
 	id 'maven-publish'
@@ -61,9 +63,40 @@ tasks.withType(JavaCompile).configureEach {
 	options.encoding = 'UTF-8'
 }
 
+def modVersion = project.version.toString()
+def mcVersion = project.minecraft_version.toString()
+def releaseVersion = modVersion.tokenize('+').first()
+def releaseTag = "v$releaseVersion-$mcVersion"
+def releaseJar = "LegendsRPG-JEI-$releaseVersion-MC${mcVersion}.jar"
+
 jar {
+	archiveFileName = releaseJar
 	from('LICENSE') {
 		rename { "${it}_${project.archives_base_name}" }
 	}
 	from('THIRD_PARTY_NOTICES.md')
 }
+
+// Publish the manifest(s) from the same build as the GitHub release asset.
+// A preview build updates only the development channel.
+def channels = releaseVersion.contains('-') ? ['update-dev.json'] : ['update.json', 'update-dev.json']
+def manifests = channels.collect { file(it) }
+def binary = tasks.named('jar', Jar).flatMap { it.archiveFile }
+tasks.register('generateUpdateManifests') {
+	dependsOn tasks.named('jar')
+	inputs.file(binary)
+	inputs.property('version', modVersion)
+	inputs.property('minecraft', mcVersion)
+	outputs.files(manifests)
+	doLast {
+		def asset = binary.get().asFile
+		def hash = MessageDigest.getInstance('SHA-256').digest(asset.bytes).encodeHex().toString()
+		def releases = 'https://github.com/bostonstuddard/LegendsJEI/releases'
+		def manifest = [version: modVersion, minecraftVersion: mcVersion, minecraft: mcVersion,
+			jarName: asset.name, downloadUrl: "$releases/download/$releaseTag/$asset.name",
+			sha256: hash, releasePage: "$releases/tag/$releaseTag"]
+		def json = groovy.json.JsonOutput.prettyPrint(groovy.json.JsonOutput.toJson(manifest)) + '\n'
+		manifests.each { it.setText(json, 'UTF-8') }
+	}
+}
+tasks.named('build') { dependsOn tasks.named('generateUpdateManifests') }

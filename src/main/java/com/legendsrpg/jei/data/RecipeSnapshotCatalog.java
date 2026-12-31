@@ -23,7 +23,7 @@ public final class RecipeSnapshotCatalog {
 		}
 		for (RawMaterialsRecipeData recipe : data.rawMaterialsRecipes()) {
 			add(snapshots, new RecipeSnapshot(
-				"raw/" + recipe.id(), "Raw Cost: " + itemName(recipe.output().id()), recipe.rawInputs(), recipe.output(),
+				"raw/" + recipe.id(), (recipe.source().startsWith("Expert") ? "Expert raw cost • " : "Raw cost • ") + itemName(recipe.output().id()), recipe.rawInputs(), recipe.output(),
 				List.of("Calculated from " + recipe.source())
 			));
 		}
@@ -38,7 +38,7 @@ public final class RecipeSnapshotCatalog {
 				int amount = recipe.amountAt(tier);
 				add(snapshots, new RecipeSnapshot(
 					"ore_forge/" + recipe.id() + "/tier_" + tier,
-					itemName(recipe.ingotId()) + " — Forge Level " + tier,
+					(recipe.expert() ? "Expert • " : "") + itemName(recipe.ingotId()) + " — Forge Level " + tier,
 					List.of(
 						new IngredientDefinition(recipe.oreId(), amount, null),
 						new IngredientDefinition("enchanted_coal_block", recipe.coalCost(), null)
@@ -52,10 +52,12 @@ public final class RecipeSnapshotCatalog {
 			List<String> notes = new ArrayList<>();
 			if (recipe.anyOf()) notes.add("Choose any one payment item");
 			if (recipe.researchLevel() > 0) notes.add("Mining Research Tier " + recipe.researchLevel());
+			notes.addAll(recipe.shopRequirements());
 			notes.addAll(recipe.tradeRequirements());
+			if (recipe.catalyst() != null) notes.add("Keep " + itemName(recipe.catalyst()));
 			add(snapshots, new RecipeSnapshot(
 				"shop/" + recipe.sourceKey() + "/" + recipe.id(),
-				recipe.source() + ": " + itemName(recipe.output().id()),
+				(recipe.variant().isEmpty() ? "" : recipe.variant() + " • ") + recipe.source() + ": " + itemName(recipe.output().id()),
 				recipe.inputs(), recipe.output(), notes
 			));
 		}
@@ -74,9 +76,12 @@ public final class RecipeSnapshotCatalog {
 			notes.add(recipe.type() + ": " + recipe.source());
 			if (recipe.detail() != null && !recipe.detail().isBlank()) notes.add(recipe.detail());
 			if (recipe.chanceText() != null && !recipe.chanceText().isBlank()) notes.add("Chance: " + recipe.chanceText());
+			for (IngredientDefinition required : recipe.requirements()) {
+				notes.add("Required and retained • " + required.count() + "× " + itemName(required.id()));
+			}
 			notes.addAll(recipe.notes());
 			add(snapshots, new RecipeSnapshot(
-				"source/" + sanitize(recipe.id()), recipe.source(), List.of(),
+				"source/" + sanitize(recipe.id()), recipe.source(), recipe.inputs(),
 				new IngredientDefinition(recipe.output().id(), recipe.output().count(), recipe.output().label()), notes
 			));
 		}

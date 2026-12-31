@@ -12,8 +12,13 @@ public final class MobDropSnapshots {
 		List<String> notes = new ArrayList<>();
 		notes.add("Dropped by " + recipe.mobName());
 		notes.add(formatChance(recipe.chance()) + "% chance");
-		notes.add("Estimated average: " + estimatedKills + " kill" + (estimatedKills == 1 ? "" : "s") + " per item");
-		if (recipe.amount() > 1) notes.add("A successful drop gives " + recipe.amount() + " items");
+		if (recipe.maxAmount() == recipe.amount()) {
+			notes.add("Estimated kills per item, rounded up • " + estimatedKills);
+		} else {
+			notes.add("Estimate uses the minimum quantity per drop.");
+		}
+		notes.addAll(recipe.notes());
+		if (recipe.maxAmount() > 1) notes.add("A successful drop gives " + recipe.amountText() + " items");
 		if (recipe.location() != null && !recipe.location().isBlank()) notes.add(recipe.location());
 		return new RecipeSnapshot(
 			"mob_drop/" + recipe.id(),

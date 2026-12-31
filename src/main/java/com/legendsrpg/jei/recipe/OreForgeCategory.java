@@ -71,6 +71,7 @@ public final class OreForgeCategory implements IRecipeCategory<OreForgeRecipeDat
 		});
 		coalSlot.addRichTooltipCallback((view, tooltip) -> {
 			CategoryUi.blank(tooltip);
+			if (recipe.expert()) CategoryUi.line(tooltip, "⚚ Expert fuel costs 50% more, rounded up.", ChatFormatting.LIGHT_PURPLE);
 			CategoryUi.line(tooltip, "Fuel cost is unchanged by Forge Level", ChatFormatting.GRAY);
 		});
 		outputSlot.addRichTooltipCallback((view, tooltip) -> {
@@ -81,7 +82,7 @@ public final class OreForgeCategory implements IRecipeCategory<OreForgeRecipeDat
 
 	@Override
 	public void createRecipeExtras(IRecipeExtrasBuilder builder, OreForgeRecipeData recipe, IFocusGroup focuses) {
-		CategoryUi.addHeader(builder, CategoryUi.itemName(recipe.ingotId()) + " Forge", "Selectable Forge Level 1–7", ACCENT);
+		CategoryUi.addHeader(builder, CategoryUi.itemName(recipe.ingotId()) + " Forge", recipe.expert() ? "Expert • Forge 1–7" : "Standard • Forge 1–7", recipe.expert() ? 0xffcc77ff : ACCENT);
 
 		List<IRecipeSlotDrawable> slots = builder.getRecipeSlots().getSlots();
 		applyTier(recipe, slots);
@@ -120,7 +121,7 @@ public final class OreForgeCategory implements IRecipeCategory<OreForgeRecipeDat
 
 	@Override
 	public void draw(OreForgeRecipeData recipe, IRecipeSlotsView slots, GuiGraphicsExtractor graphics, double mouseX, double mouseY) {
-		CategoryUi.drawPanel(graphics, HEIGHT, ACCENT, "forge");
+		CategoryUi.drawPanel(graphics, HEIGHT, recipe.expert() ? 0xffcc77ff : ACCENT, "forge");
 		var font = Minecraft.getInstance().font;
 		graphics.text(font, "Forge Level", 10, 39, 0xffd9b28a, false);
 		for (int tier = 1; tier <= 7; tier++) {
@@ -134,7 +135,7 @@ public final class OreForgeCategory implements IRecipeCategory<OreForgeRecipeDat
 			graphics.centeredText(font, Integer.toString(tier), x + TIER_WIDTH / 2, TIER_Y + 5, selected ? 0xffffffff : 0xffb8cad8);
 		}
 		graphics.text(font, "Ore", 25, 76, 0xff8fa3b5, false);
-		graphics.text(font, "Fuel", 55, 76, 0xff8fa3b5, false);
+		graphics.text(font, recipe.expert() ? "⚚ Fuel" : "Fuel", 55, 76, recipe.expert() ? 0xffcc77ff : 0xff8fa3b5, false);
 		graphics.text(font, "Output", 136, 76, 0xff8fa3b5, false);
 		CategoryUi.drawArrow(graphics, 100, 90, 0xffc6a183);
 
@@ -147,7 +148,7 @@ public final class OreForgeCategory implements IRecipeCategory<OreForgeRecipeDat
 	@Override
 	public void getTooltip(ITooltipBuilder tooltip, OreForgeRecipeData recipe, IRecipeSlotsView slots, double mouseX, double mouseY) {
 		String headerTitle = CategoryUi.itemName(recipe.ingotId()) + " Forge";
-		if (CategoryUi.addHeaderTooltip(tooltip, headerTitle, "Selectable Forge Level 1–7", mouseX, mouseY)) return;
+		if (CategoryUi.addHeaderTooltip(tooltip, headerTitle, recipe.expert() ? "Expert • Forge 1–7" : "Standard • Forge 1–7", mouseX, mouseY)) return;
 		if (CategoryUi.addActionTooltip(tooltip, snapshot(recipe), mouseX, mouseY)) return;
 
 		String details = CategoryUi.compactAmount(recipe.amountAt(selectedTier)) + "x • " + recipe.minutesAt(selectedTier) + "m • "

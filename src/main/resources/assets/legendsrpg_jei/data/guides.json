@@ -1,0 +1,8080 @@
+[
+  {
+    "id": "kimi_start",
+    "title": "A Place to Grow",
+    "subtitle": "Buzzier Kimi",
+    "lines": [
+      "Foraging 33 • Combat Avg 20",
+      "Fishing, Mining and Smithing 28",
+      "Onyx Reputation 10,000",
+      "Deliver the Spruce Singularities first, then the steel blocks and shards."
+    ],
+    "inputs": [
+      {
+        "id": "spruce_singularity",
+        "count": 24
+      },
+      {
+        "id": "block_of_steel",
+        "count": 8
+      },
+      {
+        "id": "refractal_shard",
+        "count": 8
+      }
+    ],
+    "related": [
+      "advanced_azalea_clippers",
+      "advanced_flower_clippers",
+      "advanced_pale_clippers",
+      "azalea_clippers",
+      "flower_clippers",
+      "pale_clippers"
+    ]
+  },
+  {
+    "id": "kimi_skills",
+    "title": "Gardening",
+    "subtitle": "Greenhouse",
+    "lines": [
+      "+0.005 Health Regen and Mana Regen per skill level",
+      "Discover a plant or bee for 5 Legend XP.",
+      "Pollen auto-deposit fills apiaries.",
+      "Pay directly from Gardening Sacks.",
+      "Combine 256 petals or pollen per condensed item."
+    ],
+    "inputs": [
+      {
+        "id": "gardening_sack",
+        "count": 1
+      }
+    ],
+    "related": [
+      "advanced_azalea_clippers",
+      "advanced_flower_clippers",
+      "advanced_pale_clippers",
+      "azalea_clippers",
+      "crystalline_bee",
+      "flower_clippers",
+      "hellish_bee",
+      "honey_bee",
+      "mossy_bee",
+      "mysterious_bee",
+      "pale_clippers",
+      "robotic_bee",
+      "stony_bee"
+    ]
+  },
+  {
+    "id": "kimi_azalea",
+    "title": "Azalea Gardens",
+    "subtitle": "Azaleaknight",
+    "lines": [
+      "Complete A Place to Grow.",
+      "Reach Gardening 10.",
+      "Deliver both items to unlock the garden.",
+      "28 additional plots • Azalea only"
+    ],
+    "inputs": [
+      {
+        "id": "greenhouse_azalea",
+        "count": 16
+      },
+      {
+        "id": "honeycomb",
+        "count": 16
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "azalea_row_1",
+    "title": "Azalea Gardens",
+    "subtitle": "Row 1 • 7 plots",
+    "lines": [
+      "Price per plot • +1 Legend XP",
+      "Azalea only • 3.5× grow time",
+      "Shares greenhouse upgrades.",
+      "Co-op plot unlocks are shared. Crops remain personal."
+    ],
+    "inputs": [
+      {
+        "id": "greenhouse_azalea",
+        "count": 2
+      },
+      {
+        "id": "dark_oak_singularity",
+        "count": 1
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "azalea_row_2",
+    "title": "Azalea Gardens",
+    "subtitle": "Row 2 • 7 plots",
+    "lines": [
+      "Price per plot • +1 Legend XP",
+      "Azalea only • 3.5× grow time",
+      "Shares greenhouse upgrades.",
+      "Co-op plot unlocks are shared. Crops remain personal."
+    ],
+    "inputs": [
+      {
+        "id": "greenhouse_azalea",
+        "count": 4
+      },
+      {
+        "id": "dark_oak_singularity",
+        "count": 2
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "azalea_row_3",
+    "title": "Azalea Gardens",
+    "subtitle": "Row 3 • 7 plots",
+    "lines": [
+      "Price per plot • +1 Legend XP",
+      "Azalea only • 3.5× grow time",
+      "Shares greenhouse upgrades.",
+      "Co-op plot unlocks are shared. Crops remain personal."
+    ],
+    "inputs": [
+      {
+        "id": "greenhouse_azalea",
+        "count": 12
+      },
+      {
+        "id": "dark_oak_singularity",
+        "count": 6
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "azalea_row_4",
+    "title": "Azalea Gardens",
+    "subtitle": "Row 4 • 7 plots",
+    "lines": [
+      "Price per plot • +1 Legend XP",
+      "Azalea only • 3.5× grow time",
+      "Shares greenhouse upgrades.",
+      "Co-op plot unlocks are shared. Crops remain personal."
+    ],
+    "inputs": [
+      {
+        "id": "greenhouse_azalea",
+        "count": 16
+      },
+      {
+        "id": "dark_oak_singularity",
+        "count": 8
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "soil-plots1",
+    "title": "Soil Amount",
+    "subtitle": "Rank 1",
+    "lines": [
+      "Unlock plot 1 of 7",
+      "Complete A Place to Grow"
+    ],
+    "inputs": [
+      {
+        "id": "azalea_petals",
+        "count": 12
+      },
+      {
+        "id": "spruce_singularity",
+        "count": 3
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "soil-plots2",
+    "title": "Soil Amount",
+    "subtitle": "Rank 2",
+    "lines": [
+      "Unlock plot 2 of 7",
+      "Gardening 3"
+    ],
+    "inputs": [
+      {
+        "id": "azalea_petals",
+        "count": 32
+      },
+      {
+        "id": "greenhouse_azalea",
+        "count": 4
+      },
+      {
+        "id": "spruce_singularity",
+        "count": 6
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "soil-plots3",
+    "title": "Soil Amount",
+    "subtitle": "Rank 3",
+    "lines": [
+      "Unlock plot 3 of 7",
+      "Gardening 6"
+    ],
+    "inputs": [
+      {
+        "id": "dandelion_petals",
+        "count": 48
+      },
+      {
+        "id": "greenhouse_dandelion",
+        "count": 6
+      },
+      {
+        "id": "dark_oak_singularity",
+        "count": 7
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "soil-plots4",
+    "title": "Soil Amount",
+    "subtitle": "Rank 4",
+    "lines": [
+      "Unlock plot 4 of 7",
+      "Gardening 9"
+    ],
+    "inputs": [
+      {
+        "id": "poppy_petals",
+        "count": 64
+      },
+      {
+        "id": "greenhouse_poppy",
+        "count": 8
+      },
+      {
+        "id": "dark_oak_singularity",
+        "count": 12
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "soil-plots5",
+    "title": "Soil Amount",
+    "subtitle": "Rank 5",
+    "lines": [
+      "Unlock plot 5 of 7",
+      "Gardening 16"
+    ],
+    "inputs": [
+      {
+        "id": "sunburst_bloom",
+        "count": 12
+      },
+      {
+        "id": "honeycomb",
+        "count": 32
+      },
+      {
+        "id": "magical_singularity",
+        "count": 12
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "soil-plots6",
+    "title": "Soil Amount",
+    "subtitle": "Rank 6",
+    "lines": [
+      "Unlock plot 6 of 7",
+      "Gardening 24"
+    ],
+    "inputs": [
+      {
+        "id": "greenhouse_pale_tulip",
+        "count": 16
+      },
+      {
+        "id": "stonecomb",
+        "count": 48
+      },
+      {
+        "id": "magical_singularity",
+        "count": 16
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "soil-plots7",
+    "title": "Soil Amount",
+    "subtitle": "Rank 7",
+    "lines": [
+      "Unlock plot 7 of 7",
+      "Gardening 35"
+    ],
+    "inputs": [
+      {
+        "id": "moonbloom",
+        "count": 16
+      },
+      {
+        "id": "darkcomb",
+        "count": 64
+      },
+      {
+        "id": "pale_oak_singularity",
+        "count": 11
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "soil-quality1",
+    "title": "Soil Quality",
+    "subtitle": "Rank 1",
+    "lines": [
+      "−2.5% growth time",
+      "Complete A Place to Grow"
+    ],
+    "inputs": [
+      {
+        "id": "azalea_petals",
+        "count": 8
+      },
+      {
+        "id": "spruce_singularity",
+        "count": 2
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "soil-quality2",
+    "title": "Soil Quality",
+    "subtitle": "Rank 2",
+    "lines": [
+      "−5% growth time",
+      "Gardening 1"
+    ],
+    "inputs": [
+      {
+        "id": "azalea_petals",
+        "count": 12
+      },
+      {
+        "id": "spruce_singularity",
+        "count": 2
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "soil-quality3",
+    "title": "Soil Quality",
+    "subtitle": "Rank 3",
+    "lines": [
+      "−7.5% growth time",
+      "Gardening 2"
+    ],
+    "inputs": [
+      {
+        "id": "azalea_petals",
+        "count": 16
+      },
+      {
+        "id": "spruce_singularity",
+        "count": 3
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "soil-quality4",
+    "title": "Soil Quality",
+    "subtitle": "Rank 4",
+    "lines": [
+      "−10% growth time",
+      "Gardening 3"
+    ],
+    "inputs": [
+      {
+        "id": "azalea_petals",
+        "count": 24
+      },
+      {
+        "id": "spruce_singularity",
+        "count": 4
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "soil-quality5",
+    "title": "Soil Quality",
+    "subtitle": "Rank 5",
+    "lines": [
+      "−12.5% growth time",
+      "Gardening 5"
+    ],
+    "inputs": [
+      {
+        "id": "dandelion_petals",
+        "count": 12
+      },
+      {
+        "id": "dark_oak_singularity",
+        "count": 2
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "soil-quality6",
+    "title": "Soil Quality",
+    "subtitle": "Rank 6",
+    "lines": [
+      "−15% growth time",
+      "Gardening 6"
+    ],
+    "inputs": [
+      {
+        "id": "greenhouse_dandelion",
+        "count": 4
+      },
+      {
+        "id": "dark_oak_singularity",
+        "count": 4
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "soil-quality7",
+    "title": "Soil Quality",
+    "subtitle": "Rank 7",
+    "lines": [
+      "−17.5% growth time",
+      "Gardening 7"
+    ],
+    "inputs": [
+      {
+        "id": "greenhouse_dandelion",
+        "count": 6
+      },
+      {
+        "id": "dark_oak_singularity",
+        "count": 5
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "soil-quality8",
+    "title": "Soil Quality",
+    "subtitle": "Rank 8",
+    "lines": [
+      "−20% growth time",
+      "Gardening 9"
+    ],
+    "inputs": [
+      {
+        "id": "greenhouse_poppy",
+        "count": 8
+      },
+      {
+        "id": "dark_oak_singularity",
+        "count": 6
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "soil-quality9",
+    "title": "Soil Quality",
+    "subtitle": "Rank 9",
+    "lines": [
+      "−22.5% growth time",
+      "Gardening 12"
+    ],
+    "inputs": [
+      {
+        "id": "greenhouse_poppy",
+        "count": 8
+      },
+      {
+        "id": "honeycomb",
+        "count": 12
+      },
+      {
+        "id": "dark_oak_singularity",
+        "count": 6
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "soil-quality10",
+    "title": "Soil Quality",
+    "subtitle": "Rank 10",
+    "lines": [
+      "−25% growth time",
+      "Gardening 13"
+    ],
+    "inputs": [
+      {
+        "id": "greenhouse_poppy",
+        "count": 10
+      },
+      {
+        "id": "mossycomb",
+        "count": 16
+      },
+      {
+        "id": "dark_oak_singularity",
+        "count": 7
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "soil-quality11",
+    "title": "Soil Quality",
+    "subtitle": "Rank 11",
+    "lines": [
+      "−27.5% growth time",
+      "Gardening 16"
+    ],
+    "inputs": [
+      {
+        "id": "sunburst_bloom",
+        "count": 8
+      },
+      {
+        "id": "mossycomb",
+        "count": 18
+      },
+      {
+        "id": "magical_singularity",
+        "count": 6
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "soil-quality12",
+    "title": "Soil Quality",
+    "subtitle": "Rank 12",
+    "lines": [
+      "−30% growth time",
+      "Gardening 18"
+    ],
+    "inputs": [
+      {
+        "id": "sunburst_bloom",
+        "count": 12
+      },
+      {
+        "id": "stonecomb",
+        "count": 24
+      },
+      {
+        "id": "magical_singularity",
+        "count": 8
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "soil-quality13",
+    "title": "Soil Quality",
+    "subtitle": "Rank 13",
+    "lines": [
+      "−32.5% growth time",
+      "Gardening 23"
+    ],
+    "inputs": [
+      {
+        "id": "greenhouse_pale_tulip",
+        "count": 10
+      },
+      {
+        "id": "stonecomb",
+        "count": 20
+      },
+      {
+        "id": "magical_singularity",
+        "count": 10
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "soil-quality14",
+    "title": "Soil Quality",
+    "subtitle": "Rank 14",
+    "lines": [
+      "−35% growth time",
+      "Gardening 24"
+    ],
+    "inputs": [
+      {
+        "id": "greenhouse_pale_tulip",
+        "count": 12
+      },
+      {
+        "id": "crystalcomb",
+        "count": 24
+      },
+      {
+        "id": "magical_singularity",
+        "count": 12
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "soil-quality15",
+    "title": "Soil Quality",
+    "subtitle": "Rank 15",
+    "lines": [
+      "−37.5% growth time",
+      "Gardening 26"
+    ],
+    "inputs": [
+      {
+        "id": "greenhouse_pale_tulip",
+        "count": 16
+      },
+      {
+        "id": "crystalcomb",
+        "count": 32
+      },
+      {
+        "id": "magical_singularity",
+        "count": 14
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "soil-quality16",
+    "title": "Soil Quality",
+    "subtitle": "Rank 16",
+    "lines": [
+      "−40% growth time",
+      "Gardening 29"
+    ],
+    "inputs": [
+      {
+        "id": "greenhouse_pale_daisy",
+        "count": 16
+      },
+      {
+        "id": "crystalcomb",
+        "count": 36
+      },
+      {
+        "id": "magical_singularity",
+        "count": 16
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "soil-quality17",
+    "title": "Soil Quality",
+    "subtitle": "Rank 17",
+    "lines": [
+      "−42.5% growth time",
+      "Gardening 30"
+    ],
+    "inputs": [
+      {
+        "id": "greenhouse_pale_daisy",
+        "count": 20
+      },
+      {
+        "id": "darkcomb",
+        "count": 24
+      },
+      {
+        "id": "magical_singularity",
+        "count": 18
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "soil-quality18",
+    "title": "Soil Quality",
+    "subtitle": "Rank 18",
+    "lines": [
+      "−45% growth time",
+      "Gardening 35"
+    ],
+    "inputs": [
+      {
+        "id": "moonbloom",
+        "count": 16
+      },
+      {
+        "id": "robocomb",
+        "count": 24
+      },
+      {
+        "id": "pale_oak_singularity",
+        "count": 8
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "soil-quality19",
+    "title": "Soil Quality",
+    "subtitle": "Rank 19",
+    "lines": [
+      "−47.5% growth time",
+      "Gardening 37"
+    ],
+    "inputs": [
+      {
+        "id": "moonbloom",
+        "count": 20
+      },
+      {
+        "id": "robocomb",
+        "count": 32
+      },
+      {
+        "id": "pale_oak_singularity",
+        "count": 11
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "soil-quality20",
+    "title": "Soil Quality",
+    "subtitle": "Rank 20",
+    "lines": [
+      "−50% growth time",
+      "Gardening 40"
+    ],
+    "inputs": [
+      {
+        "id": "moonbloom",
+        "count": 24
+      },
+      {
+        "id": "firecomb",
+        "count": 40
+      },
+      {
+        "id": "pale_oak_singularity",
+        "count": 14
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "quality-gardening1",
+    "title": "Quality Gardening",
+    "subtitle": "Rank 1",
+    "lines": [
+      "+20% crops • +5% petals",
+      "Gardening 6"
+    ],
+    "inputs": [
+      {
+        "id": "greenhouse_azalea",
+        "count": 8
+      },
+      {
+        "id": "dandelion_petals",
+        "count": 48
+      },
+      {
+        "id": "dark_oak_singularity",
+        "count": 7
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "quality-gardening2",
+    "title": "Quality Gardening",
+    "subtitle": "Rank 2",
+    "lines": [
+      "+40% crops • +10% petals",
+      "Gardening 12"
+    ],
+    "inputs": [
+      {
+        "id": "greenhouse_poppy",
+        "count": 12
+      },
+      {
+        "id": "honeycomb",
+        "count": 24
+      },
+      {
+        "id": "dark_oak_singularity",
+        "count": 14
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "quality-gardening3",
+    "title": "Quality Gardening",
+    "subtitle": "Rank 3",
+    "lines": [
+      "+60% crops • +15% petals",
+      "Gardening 20"
+    ],
+    "inputs": [
+      {
+        "id": "sunburst_bloom",
+        "count": 16
+      },
+      {
+        "id": "stonecomb",
+        "count": 32
+      },
+      {
+        "id": "magical_singularity",
+        "count": 12
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "quality-gardening4",
+    "title": "Quality Gardening",
+    "subtitle": "Rank 4",
+    "lines": [
+      "+80% crops • +20% petals",
+      "Gardening 28"
+    ],
+    "inputs": [
+      {
+        "id": "greenhouse_pale_tulip",
+        "count": 20
+      },
+      {
+        "id": "crystalcomb",
+        "count": 48
+      },
+      {
+        "id": "magical_singularity",
+        "count": 20
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "quality-gardening5",
+    "title": "Quality Gardening",
+    "subtitle": "Rank 5",
+    "lines": [
+      "+100% crops • +25% petals",
+      "Gardening 40"
+    ],
+    "inputs": [
+      {
+        "id": "moonbloom",
+        "count": 24
+      },
+      {
+        "id": "firecomb",
+        "count": 48
+      },
+      {
+        "id": "pale_oak_singularity",
+        "count": 17
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "pollen-strength1",
+    "title": "Pollen Strength",
+    "subtitle": "Rank 1",
+    "lines": [
+      "−5% pollen cost",
+      "Gardening 12"
+    ],
+    "inputs": [
+      {
+        "id": "bee_pollen",
+        "count": 64
+      },
+      {
+        "id": "honeycomb",
+        "count": 24
+      },
+      {
+        "id": "dark_oak_singularity",
+        "count": 7
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "pollen-strength2",
+    "title": "Pollen Strength",
+    "subtitle": "Rank 2",
+    "lines": [
+      "−10% pollen cost",
+      "Gardening 20"
+    ],
+    "inputs": [
+      {
+        "id": "bee_pollen",
+        "count": 128
+      },
+      {
+        "id": "stonecomb",
+        "count": 32
+      },
+      {
+        "id": "magical_singularity",
+        "count": 10
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "pollen-strength3",
+    "title": "Pollen Strength",
+    "subtitle": "Rank 3",
+    "lines": [
+      "−15% pollen cost",
+      "Gardening 30"
+    ],
+    "inputs": [
+      {
+        "id": "bee_pollen",
+        "count": 192
+      },
+      {
+        "id": "darkcomb",
+        "count": 48
+      },
+      {
+        "id": "magical_singularity",
+        "count": 16
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "pollen-strength4",
+    "title": "Pollen Strength",
+    "subtitle": "Rank 4",
+    "lines": [
+      "−20% pollen cost",
+      "Gardening 40"
+    ],
+    "inputs": [
+      {
+        "id": "bee_pollen",
+        "count": 256
+      },
+      {
+        "id": "firecomb",
+        "count": 64
+      },
+      {
+        "id": "pale_oak_singularity",
+        "count": 14
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "beehive-frame-expansion1",
+    "title": "Beehive Frame Expansion",
+    "subtitle": "Rank 1",
+    "lines": [
+      "700 pollen per apiary",
+      "Gardening 9"
+    ],
+    "inputs": [
+      {
+        "id": "bee_pollen",
+        "count": 24
+      },
+      {
+        "id": "greenhouse_azalea",
+        "count": 2
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "beehive-frame-expansion2",
+    "title": "Beehive Frame Expansion",
+    "subtitle": "Rank 2",
+    "lines": [
+      "900 pollen per apiary",
+      "Gardening 9"
+    ],
+    "inputs": [
+      {
+        "id": "bee_pollen",
+        "count": 32
+      },
+      {
+        "id": "greenhouse_azalea",
+        "count": 4
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "beehive-frame-expansion3",
+    "title": "Beehive Frame Expansion",
+    "subtitle": "Rank 3",
+    "lines": [
+      "1,100 pollen per apiary",
+      "Gardening 9"
+    ],
+    "inputs": [
+      {
+        "id": "bee_pollen",
+        "count": 40
+      },
+      {
+        "id": "greenhouse_azalea",
+        "count": 6
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "beehive-frame-expansion4",
+    "title": "Beehive Frame Expansion",
+    "subtitle": "Rank 4",
+    "lines": [
+      "1,500 pollen per apiary",
+      "Gardening 9"
+    ],
+    "inputs": [
+      {
+        "id": "bee_pollen",
+        "count": 48
+      },
+      {
+        "id": "greenhouse_azalea",
+        "count": 8
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "beehive-frame-expansion5",
+    "title": "Beehive Frame Expansion",
+    "subtitle": "Rank 5",
+    "lines": [
+      "1,900 pollen per apiary",
+      "Gardening 9"
+    ],
+    "inputs": [
+      {
+        "id": "bee_pollen",
+        "count": 56
+      },
+      {
+        "id": "greenhouse_azalea",
+        "count": 10
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "beehive-frame-expansion6",
+    "title": "Beehive Frame Expansion",
+    "subtitle": "Rank 6",
+    "lines": [
+      "2,500 pollen per apiary",
+      "Gardening 9"
+    ],
+    "inputs": [
+      {
+        "id": "bee_pollen",
+        "count": 64
+      },
+      {
+        "id": "greenhouse_azalea",
+        "count": 12
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "beehive-frame-expansion7",
+    "title": "Beehive Frame Expansion",
+    "subtitle": "Rank 7",
+    "lines": [
+      "3,200 pollen per apiary",
+      "Gardening 9"
+    ],
+    "inputs": [
+      {
+        "id": "bee_pollen",
+        "count": 72
+      },
+      {
+        "id": "greenhouse_azalea",
+        "count": 14
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "beehive-frame-expansion8",
+    "title": "Beehive Frame Expansion",
+    "subtitle": "Rank 8",
+    "lines": [
+      "4,200 pollen per apiary",
+      "Gardening 9"
+    ],
+    "inputs": [
+      {
+        "id": "bee_pollen",
+        "count": 80
+      },
+      {
+        "id": "greenhouse_azalea",
+        "count": 16
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "beehive-frame-expansion9",
+    "title": "Beehive Frame Expansion",
+    "subtitle": "Rank 9",
+    "lines": [
+      "5,500 pollen per apiary",
+      "Gardening 9"
+    ],
+    "inputs": [
+      {
+        "id": "bee_pollen",
+        "count": 88
+      },
+      {
+        "id": "greenhouse_azalea",
+        "count": 18
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "beehive-frame-expansion10",
+    "title": "Beehive Frame Expansion",
+    "subtitle": "Rank 10",
+    "lines": [
+      "7,200 pollen per apiary",
+      "Gardening 9"
+    ],
+    "inputs": [
+      {
+        "id": "bee_pollen",
+        "count": 96
+      },
+      {
+        "id": "greenhouse_azalea",
+        "count": 20
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "beehive-frame-expansion11",
+    "title": "Beehive Frame Expansion",
+    "subtitle": "Rank 11",
+    "lines": [
+      "9,300 pollen per apiary",
+      "Gardening 9"
+    ],
+    "inputs": [
+      {
+        "id": "bee_pollen",
+        "count": 104
+      },
+      {
+        "id": "greenhouse_azalea",
+        "count": 22
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "beehive-frame-expansion12",
+    "title": "Beehive Frame Expansion",
+    "subtitle": "Rank 12",
+    "lines": [
+      "12,100 pollen per apiary",
+      "Gardening 9"
+    ],
+    "inputs": [
+      {
+        "id": "bee_pollen",
+        "count": 112
+      },
+      {
+        "id": "greenhouse_azalea",
+        "count": 24
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "beehive-frame-expansion13",
+    "title": "Beehive Frame Expansion",
+    "subtitle": "Rank 13",
+    "lines": [
+      "15,800 pollen per apiary",
+      "Gardening 9"
+    ],
+    "inputs": [
+      {
+        "id": "bee_pollen",
+        "count": 120
+      },
+      {
+        "id": "greenhouse_azalea",
+        "count": 26
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "beehive-frame-expansion14",
+    "title": "Beehive Frame Expansion",
+    "subtitle": "Rank 14",
+    "lines": [
+      "20,500 pollen per apiary",
+      "Gardening 9"
+    ],
+    "inputs": [
+      {
+        "id": "bee_pollen",
+        "count": 128
+      },
+      {
+        "id": "greenhouse_azalea",
+        "count": 28
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "beehive-frame-expansion15",
+    "title": "Beehive Frame Expansion",
+    "subtitle": "Rank 15",
+    "lines": [
+      "26,700 pollen per apiary",
+      "Gardening 9"
+    ],
+    "inputs": [
+      {
+        "id": "bee_pollen",
+        "count": 136
+      },
+      {
+        "id": "greenhouse_azalea",
+        "count": 30
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "beehive-frame-expansion16",
+    "title": "Beehive Frame Expansion",
+    "subtitle": "Rank 16",
+    "lines": [
+      "34,800 pollen per apiary",
+      "Gardening 9"
+    ],
+    "inputs": [
+      {
+        "id": "bee_pollen",
+        "count": 144
+      },
+      {
+        "id": "greenhouse_azalea",
+        "count": 32
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "beehive-frame-expansion17",
+    "title": "Beehive Frame Expansion",
+    "subtitle": "Rank 17",
+    "lines": [
+      "45,300 pollen per apiary",
+      "Gardening 9"
+    ],
+    "inputs": [
+      {
+        "id": "bee_pollen",
+        "count": 152
+      },
+      {
+        "id": "greenhouse_azalea",
+        "count": 34
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "beehive-frame-expansion18",
+    "title": "Beehive Frame Expansion",
+    "subtitle": "Rank 18",
+    "lines": [
+      "59,000 pollen per apiary",
+      "Gardening 9"
+    ],
+    "inputs": [
+      {
+        "id": "bee_pollen",
+        "count": 160
+      },
+      {
+        "id": "greenhouse_azalea",
+        "count": 36
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "beehive-frame-expansion19",
+    "title": "Beehive Frame Expansion",
+    "subtitle": "Rank 19",
+    "lines": [
+      "76,800 pollen per apiary",
+      "Gardening 9"
+    ],
+    "inputs": [
+      {
+        "id": "bee_pollen",
+        "count": 168
+      },
+      {
+        "id": "greenhouse_azalea",
+        "count": 38
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "beehive-frame-expansion20",
+    "title": "Beehive Frame Expansion",
+    "subtitle": "Rank 20",
+    "lines": [
+      "100,000 pollen per apiary",
+      "Gardening 9"
+    ],
+    "inputs": [
+      {
+        "id": "bee_pollen",
+        "count": 176
+      },
+      {
+        "id": "greenhouse_azalea",
+        "count": 40
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "apiary-efficiency1",
+    "title": "Apiary Efficiency",
+    "subtitle": "Rank 1",
+    "lines": [
+      "−2.5% production time",
+      "Gardening 9",
+      "Each additional bee also reduces production time by 3%, up to 30%. These bonuses multiply."
+    ],
+    "inputs": [
+      {
+        "id": "greenhouse_azalea",
+        "count": 64
+      },
+      {
+        "id": "honeycomb",
+        "count": 4
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "apiary-efficiency2",
+    "title": "Apiary Efficiency",
+    "subtitle": "Rank 2",
+    "lines": [
+      "−5% production time",
+      "Gardening 12",
+      "Each additional bee also reduces production time by 3%, up to 30%. These bonuses multiply."
+    ],
+    "inputs": [
+      {
+        "id": "greenhouse_azalea",
+        "count": 96
+      },
+      {
+        "id": "honeycomb",
+        "count": 6
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "apiary-efficiency3",
+    "title": "Apiary Efficiency",
+    "subtitle": "Rank 3",
+    "lines": [
+      "−7.5% production time",
+      "Gardening 15",
+      "Each additional bee also reduces production time by 3%, up to 30%. These bonuses multiply."
+    ],
+    "inputs": [
+      {
+        "id": "greenhouse_dandelion",
+        "count": 128
+      },
+      {
+        "id": "honeycomb",
+        "count": 8
+      },
+      {
+        "id": "greenhouse_azalea",
+        "count": 32
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "apiary-efficiency4",
+    "title": "Apiary Efficiency",
+    "subtitle": "Rank 4",
+    "lines": [
+      "−10% production time",
+      "Gardening 18",
+      "Each additional bee also reduces production time by 3%, up to 30%. These bonuses multiply."
+    ],
+    "inputs": [
+      {
+        "id": "greenhouse_dandelion",
+        "count": 160
+      },
+      {
+        "id": "honeycomb",
+        "count": 10
+      },
+      {
+        "id": "greenhouse_azalea",
+        "count": 32
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "apiary-efficiency5",
+    "title": "Apiary Efficiency",
+    "subtitle": "Rank 5",
+    "lines": [
+      "−12.5% production time",
+      "Gardening 21",
+      "Each additional bee also reduces production time by 3%, up to 30%. These bonuses multiply."
+    ],
+    "inputs": [
+      {
+        "id": "greenhouse_poppy",
+        "count": 192
+      },
+      {
+        "id": "honeycomb",
+        "count": 12
+      },
+      {
+        "id": "greenhouse_azalea",
+        "count": 32
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "apiary-efficiency6",
+    "title": "Apiary Efficiency",
+    "subtitle": "Rank 6",
+    "lines": [
+      "−15% production time",
+      "Gardening 24",
+      "Each additional bee also reduces production time by 3%, up to 30%. These bonuses multiply."
+    ],
+    "inputs": [
+      {
+        "id": "greenhouse_poppy",
+        "count": 224
+      },
+      {
+        "id": "honeycomb",
+        "count": 16
+      },
+      {
+        "id": "greenhouse_azalea",
+        "count": 32
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "apiary-efficiency7",
+    "title": "Apiary Efficiency",
+    "subtitle": "Rank 7",
+    "lines": [
+      "−17.5% production time",
+      "Gardening 27",
+      "Each additional bee also reduces production time by 3%, up to 30%. These bonuses multiply."
+    ],
+    "inputs": [
+      {
+        "id": "sunburst_bloom",
+        "count": 256
+      },
+      {
+        "id": "honeycomb",
+        "count": 20
+      },
+      {
+        "id": "greenhouse_azalea",
+        "count": 32
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "apiary-efficiency8",
+    "title": "Apiary Efficiency",
+    "subtitle": "Rank 8",
+    "lines": [
+      "−20% production time",
+      "Gardening 30",
+      "Each additional bee also reduces production time by 3%, up to 30%. These bonuses multiply."
+    ],
+    "inputs": [
+      {
+        "id": "greenhouse_pale_tulip",
+        "count": 288
+      },
+      {
+        "id": "honeycomb",
+        "count": 24
+      },
+      {
+        "id": "greenhouse_azalea",
+        "count": 32
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "apiary-efficiency9",
+    "title": "Apiary Efficiency",
+    "subtitle": "Rank 9",
+    "lines": [
+      "−22.5% production time",
+      "Gardening 35",
+      "Each additional bee also reduces production time by 3%, up to 30%. These bonuses multiply."
+    ],
+    "inputs": [
+      {
+        "id": "greenhouse_pale_daisy",
+        "count": 320
+      },
+      {
+        "id": "honeycomb",
+        "count": 28
+      },
+      {
+        "id": "greenhouse_azalea",
+        "count": 32
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "apiary-efficiency10",
+    "title": "Apiary Efficiency",
+    "subtitle": "Rank 10",
+    "lines": [
+      "−25% production time",
+      "Gardening 40",
+      "Each additional bee also reduces production time by 3%, up to 30%. These bonuses multiply."
+    ],
+    "inputs": [
+      {
+        "id": "moonbloom",
+        "count": 384
+      },
+      {
+        "id": "honeycomb",
+        "count": 32
+      },
+      {
+        "id": "greenhouse_azalea",
+        "count": 32
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "accelerated-breeding1",
+    "title": "Accelerated Breeding",
+    "subtitle": "Rank 1",
+    "lines": [
+      "−10% breeding time",
+      "Gardening 12"
+    ],
+    "inputs": [
+      {
+        "id": "honey_jar",
+        "count": 4
+      },
+      {
+        "id": "honeycomb",
+        "count": 16
+      },
+      {
+        "id": "greenhouse_azalea",
+        "count": 8
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "accelerated-breeding2",
+    "title": "Accelerated Breeding",
+    "subtitle": "Rank 2",
+    "lines": [
+      "−20% breeding time",
+      "Gardening 18"
+    ],
+    "inputs": [
+      {
+        "id": "honey_jar",
+        "count": 6
+      },
+      {
+        "id": "mossycomb",
+        "count": 24
+      },
+      {
+        "id": "greenhouse_dandelion",
+        "count": 12
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "accelerated-breeding3",
+    "title": "Accelerated Breeding",
+    "subtitle": "Rank 3",
+    "lines": [
+      "−30% breeding time",
+      "Gardening 25"
+    ],
+    "inputs": [
+      {
+        "id": "honey_jar",
+        "count": 8
+      },
+      {
+        "id": "stonecomb",
+        "count": 24
+      },
+      {
+        "id": "greenhouse_poppy",
+        "count": 16
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "accelerated-breeding4",
+    "title": "Accelerated Breeding",
+    "subtitle": "Rank 4",
+    "lines": [
+      "−40% breeding time",
+      "Gardening 32"
+    ],
+    "inputs": [
+      {
+        "id": "honey_jar",
+        "count": 10
+      },
+      {
+        "id": "darkcomb",
+        "count": 32
+      },
+      {
+        "id": "greenhouse_pale_tulip",
+        "count": 20
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "accelerated-breeding5",
+    "title": "Accelerated Breeding",
+    "subtitle": "Rank 5",
+    "lines": [
+      "−50% breeding time",
+      "Gardening 40"
+    ],
+    "inputs": [
+      {
+        "id": "honey_jar",
+        "count": 12
+      },
+      {
+        "id": "firecomb",
+        "count": 48
+      },
+      {
+        "id": "moonbloom",
+        "count": 24
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "comfortable-hives1",
+    "title": "Comfortable Hives",
+    "subtitle": "Rank 1",
+    "lines": [
+      "50% bonus child chance",
+      "Gardening 25"
+    ],
+    "inputs": [
+      {
+        "id": "honey_jar",
+        "count": 8
+      },
+      {
+        "id": "crystalcomb",
+        "count": 32
+      },
+      {
+        "id": "magical_singularity",
+        "count": 16
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "comfortable-hives2",
+    "title": "Comfortable Hives",
+    "subtitle": "Rank 2",
+    "lines": [
+      "100% bonus child chance",
+      "Gardening 40"
+    ],
+    "inputs": [
+      {
+        "id": "moonbloom",
+        "count": 16
+      },
+      {
+        "id": "robocomb",
+        "count": 48
+      },
+      {
+        "id": "firecomb",
+        "count": 48
+      },
+      {
+        "id": "pale_oak_singularity",
+        "count": 17
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "apiary-1-tier1",
+    "title": "Apiary 1",
+    "subtitle": "Rank 1",
+    "lines": [
+      "Spruce • 4 bee slots",
+      "Gardening 9"
+    ],
+    "inputs": [
+      {
+        "id": "spruce_apiary",
+        "count": 1
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "apiary-1-tier2",
+    "title": "Apiary 1",
+    "subtitle": "Rank 2",
+    "lines": [
+      "Reinforced • 6 bee slots",
+      "Gardening 17"
+    ],
+    "inputs": [
+      {
+        "id": "reinforced_apiary",
+        "count": 1
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "apiary-1-tier3",
+    "title": "Apiary 1",
+    "subtitle": "Rank 3",
+    "lines": [
+      "Oozing • 8 bee slots",
+      "Gardening 23"
+    ],
+    "inputs": [
+      {
+        "id": "oozing_apiary",
+        "count": 1
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "apiary-1-tier4",
+    "title": "Apiary 1",
+    "subtitle": "Rank 4",
+    "lines": [
+      "Mystical • 10 bee slots",
+      "Gardening 33"
+    ],
+    "inputs": [
+      {
+        "id": "mystical_apiary",
+        "count": 1
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "apiary-2-tier1",
+    "title": "Apiary 2",
+    "subtitle": "Rank 1",
+    "lines": [
+      "Spruce • 4 bee slots",
+      "Gardening 30",
+      "Requires Apiary 1 at tier 3"
+    ],
+    "inputs": [
+      {
+        "id": "spruce_apiary",
+        "count": 1
+      },
+      {
+        "id": "basic_apiary",
+        "count": 4
+      },
+      {
+        "id": "magical_singularity",
+        "count": 8
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "apiary-2-tier2",
+    "title": "Apiary 2",
+    "subtitle": "Rank 2",
+    "lines": [
+      "Reinforced • 6 bee slots",
+      "Gardening 30",
+      "Requires Apiary 1 at tier 3"
+    ],
+    "inputs": [
+      {
+        "id": "reinforced_apiary",
+        "count": 1
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "apiary-2-tier3",
+    "title": "Apiary 2",
+    "subtitle": "Rank 3",
+    "lines": [
+      "Oozing • 8 bee slots",
+      "Gardening 30",
+      "Requires Apiary 1 at tier 3"
+    ],
+    "inputs": [
+      {
+        "id": "oozing_apiary",
+        "count": 1
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "apiary-2-tier4",
+    "title": "Apiary 2",
+    "subtitle": "Rank 4",
+    "lines": [
+      "Mystical • 10 bee slots",
+      "Gardening 33",
+      "Requires Apiary 1 at tier 4"
+    ],
+    "inputs": [
+      {
+        "id": "mystical_apiary",
+        "count": 1
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "bee_storage_1",
+    "title": "Bee Storage",
+    "subtitle": "Expansion 1",
+    "lines": [
+      "10 slots per species",
+      "+2 slots per upgrade",
+      "Rank 28 is the last that awards Legend XP."
+    ],
+    "inputs": [
+      {
+        "id": "honeycomb",
+        "count": 1
+      },
+      {
+        "id": "azalea_petals",
+        "count": 16
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "bee_storage_2",
+    "title": "Bee Storage",
+    "subtitle": "Expansion 2",
+    "lines": [
+      "12 slots per species",
+      "+2 slots per upgrade",
+      "Rank 28 is the last that awards Legend XP."
+    ],
+    "inputs": [
+      {
+        "id": "honeycomb",
+        "count": 1
+      },
+      {
+        "id": "azalea_petals",
+        "count": 32
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "bee_storage_3",
+    "title": "Bee Storage",
+    "subtitle": "Expansion 3",
+    "lines": [
+      "14 slots per species",
+      "+2 slots per upgrade",
+      "Rank 28 is the last that awards Legend XP."
+    ],
+    "inputs": [
+      {
+        "id": "honeycomb",
+        "count": 1
+      },
+      {
+        "id": "azalea_petals",
+        "count": 48
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "bee_storage_4",
+    "title": "Bee Storage",
+    "subtitle": "Expansion 4",
+    "lines": [
+      "16 slots per species",
+      "+2 slots per upgrade",
+      "Rank 28 is the last that awards Legend XP."
+    ],
+    "inputs": [
+      {
+        "id": "honeycomb",
+        "count": 1
+      },
+      {
+        "id": "azalea_petals",
+        "count": 64
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "bee_storage_5",
+    "title": "Bee Storage",
+    "subtitle": "Expansion 5",
+    "lines": [
+      "18 slots per species",
+      "+2 slots per upgrade",
+      "Rank 28 is the last that awards Legend XP."
+    ],
+    "inputs": [
+      {
+        "id": "honeycomb",
+        "count": 2
+      },
+      {
+        "id": "azalea_petals",
+        "count": 80
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "bee_storage_6",
+    "title": "Bee Storage",
+    "subtitle": "Expansion 6",
+    "lines": [
+      "20 slots per species",
+      "+2 slots per upgrade",
+      "Rank 28 is the last that awards Legend XP."
+    ],
+    "inputs": [
+      {
+        "id": "honeycomb",
+        "count": 2
+      },
+      {
+        "id": "azalea_petals",
+        "count": 96
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "bee_storage_7",
+    "title": "Bee Storage",
+    "subtitle": "Expansion 7",
+    "lines": [
+      "22 slots per species",
+      "+2 slots per upgrade",
+      "Rank 28 is the last that awards Legend XP."
+    ],
+    "inputs": [
+      {
+        "id": "honeycomb",
+        "count": 2
+      },
+      {
+        "id": "azalea_petals",
+        "count": 112
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "bee_storage_8",
+    "title": "Bee Storage",
+    "subtitle": "Expansion 8",
+    "lines": [
+      "24 slots per species",
+      "+2 slots per upgrade",
+      "Rank 28 is the last that awards Legend XP."
+    ],
+    "inputs": [
+      {
+        "id": "honeycomb",
+        "count": 3
+      },
+      {
+        "id": "azalea_petals",
+        "count": 128
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "bee_storage_9",
+    "title": "Bee Storage",
+    "subtitle": "Expansion 9",
+    "lines": [
+      "26 slots per species",
+      "+2 slots per upgrade",
+      "Rank 28 is the last that awards Legend XP."
+    ],
+    "inputs": [
+      {
+        "id": "honeycomb",
+        "count": 4
+      },
+      {
+        "id": "azalea_petals",
+        "count": 128
+      },
+      {
+        "id": "dandelion_petals",
+        "count": 32
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "bee_storage_10",
+    "title": "Bee Storage",
+    "subtitle": "Expansion 10",
+    "lines": [
+      "28 slots per species",
+      "+2 slots per upgrade",
+      "Rank 28 is the last that awards Legend XP."
+    ],
+    "inputs": [
+      {
+        "id": "honeycomb",
+        "count": 5
+      },
+      {
+        "id": "azalea_petals",
+        "count": 128
+      },
+      {
+        "id": "dandelion_petals",
+        "count": 64
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "bee_storage_11",
+    "title": "Bee Storage",
+    "subtitle": "Expansion 11",
+    "lines": [
+      "30 slots per species",
+      "+2 slots per upgrade",
+      "Rank 28 is the last that awards Legend XP."
+    ],
+    "inputs": [
+      {
+        "id": "honeycomb",
+        "count": 5
+      },
+      {
+        "id": "azalea_petals",
+        "count": 96
+      },
+      {
+        "id": "dandelion_petals",
+        "count": 128
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "bee_storage_12",
+    "title": "Bee Storage",
+    "subtitle": "Expansion 12",
+    "lines": [
+      "32 slots per species",
+      "+2 slots per upgrade",
+      "Rank 28 is the last that awards Legend XP."
+    ],
+    "inputs": [
+      {
+        "id": "honeycomb",
+        "count": 6
+      },
+      {
+        "id": "azalea_petals",
+        "count": 64
+      },
+      {
+        "id": "dandelion_petals",
+        "count": 192
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "bee_storage_13",
+    "title": "Bee Storage",
+    "subtitle": "Expansion 13",
+    "lines": [
+      "34 slots per species",
+      "+2 slots per upgrade",
+      "Rank 28 is the last that awards Legend XP."
+    ],
+    "inputs": [
+      {
+        "id": "honeycomb",
+        "count": 7
+      },
+      {
+        "id": "enchanted_dandelion_petal",
+        "count": 1
+      },
+      {
+        "id": "dandelion_petals",
+        "count": 32
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "bee_storage_14",
+    "title": "Bee Storage",
+    "subtitle": "Expansion 14",
+    "lines": [
+      "36 slots per species",
+      "+2 slots per upgrade",
+      "Rank 28 is the last that awards Legend XP."
+    ],
+    "inputs": [
+      {
+        "id": "honeycomb",
+        "count": 8
+      },
+      {
+        "id": "enchanted_dandelion_petal",
+        "count": 1
+      },
+      {
+        "id": "poppy_petals",
+        "count": 64
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "bee_storage_15",
+    "title": "Bee Storage",
+    "subtitle": "Expansion 15",
+    "lines": [
+      "38 slots per species",
+      "+2 slots per upgrade",
+      "Rank 28 is the last that awards Legend XP."
+    ],
+    "inputs": [
+      {
+        "id": "honeycomb",
+        "count": 10
+      },
+      {
+        "id": "dandelion_petals",
+        "count": 224
+      },
+      {
+        "id": "poppy_petals",
+        "count": 128
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "bee_storage_16",
+    "title": "Bee Storage",
+    "subtitle": "Expansion 16",
+    "lines": [
+      "40 slots per species",
+      "+2 slots per upgrade",
+      "Rank 28 is the last that awards Legend XP."
+    ],
+    "inputs": [
+      {
+        "id": "honeycomb",
+        "count": 11
+      },
+      {
+        "id": "dandelion_petals",
+        "count": 160
+      },
+      {
+        "id": "poppy_petals",
+        "count": 224
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "bee_storage_17",
+    "title": "Bee Storage",
+    "subtitle": "Expansion 17",
+    "lines": [
+      "42 slots per species",
+      "+2 slots per upgrade",
+      "Rank 28 is the last that awards Legend XP."
+    ],
+    "inputs": [
+      {
+        "id": "honeycomb",
+        "count": 12
+      },
+      {
+        "id": "dandelion_petals",
+        "count": 96
+      },
+      {
+        "id": "enchanted_poppy_petal",
+        "count": 1
+      },
+      {
+        "id": "poppy_petals",
+        "count": 64
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "bee_storage_18",
+    "title": "Bee Storage",
+    "subtitle": "Expansion 18",
+    "lines": [
+      "44 slots per species",
+      "+2 slots per upgrade",
+      "Rank 28 is the last that awards Legend XP."
+    ],
+    "inputs": [
+      {
+        "id": "honeycomb",
+        "count": 14
+      },
+      {
+        "id": "enchanted_poppy_petal",
+        "count": 1
+      },
+      {
+        "id": "poppy_petals",
+        "count": 192
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "bee_storage_19",
+    "title": "Bee Storage",
+    "subtitle": "Expansion 19",
+    "lines": [
+      "46 slots per species",
+      "+2 slots per upgrade",
+      "Rank 28 is the last that awards Legend XP."
+    ],
+    "inputs": [
+      {
+        "id": "honeycomb",
+        "count": 15
+      },
+      {
+        "id": "enchanted_poppy_petal",
+        "count": 1
+      },
+      {
+        "id": "poppy_petals",
+        "count": 128
+      },
+      {
+        "id": "pale_tulip_petals",
+        "count": 96
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "bee_storage_20",
+    "title": "Bee Storage",
+    "subtitle": "Expansion 20",
+    "lines": [
+      "48 slots per species",
+      "+2 slots per upgrade",
+      "Rank 28 is the last that awards Legend XP."
+    ],
+    "inputs": [
+      {
+        "id": "honeycomb",
+        "count": 17
+      },
+      {
+        "id": "enchanted_poppy_petal",
+        "count": 1
+      },
+      {
+        "id": "poppy_petals",
+        "count": 64
+      },
+      {
+        "id": "pale_tulip_petals",
+        "count": 192
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "bee_storage_21",
+    "title": "Bee Storage",
+    "subtitle": "Expansion 21",
+    "lines": [
+      "50 slots per species",
+      "+2 slots per upgrade",
+      "Rank 28 is the last that awards Legend XP."
+    ],
+    "inputs": [
+      {
+        "id": "honeycomb",
+        "count": 18
+      },
+      {
+        "id": "poppy_petals",
+        "count": 224
+      },
+      {
+        "id": "enchanted_pale_tulip_petal",
+        "count": 1
+      },
+      {
+        "id": "pale_tulip_petals",
+        "count": 64
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "bee_storage_22",
+    "title": "Bee Storage",
+    "subtitle": "Expansion 22",
+    "lines": [
+      "52 slots per species",
+      "+2 slots per upgrade",
+      "Rank 28 is the last that awards Legend XP."
+    ],
+    "inputs": [
+      {
+        "id": "honeycomb",
+        "count": 20
+      },
+      {
+        "id": "poppy_petals",
+        "count": 128
+      },
+      {
+        "id": "enchanted_pale_tulip_petal",
+        "count": 1
+      },
+      {
+        "id": "pale_tulip_petals",
+        "count": 192
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "bee_storage_23",
+    "title": "Bee Storage",
+    "subtitle": "Expansion 23",
+    "lines": [
+      "54 slots per species",
+      "+2 slots per upgrade",
+      "Rank 28 is the last that awards Legend XP."
+    ],
+    "inputs": [
+      {
+        "id": "honeycomb",
+        "count": 22
+      },
+      {
+        "id": "enchanted_pale_tulip_petal",
+        "count": 2
+      },
+      {
+        "id": "pale_tulip_petals",
+        "count": 96
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "bee_storage_24",
+    "title": "Bee Storage",
+    "subtitle": "Expansion 24",
+    "lines": [
+      "56 slots per species",
+      "+2 slots per upgrade",
+      "Rank 28 is the last that awards Legend XP."
+    ],
+    "inputs": [
+      {
+        "id": "honeycomb",
+        "count": 24
+      },
+      {
+        "id": "enchanted_pale_tulip_petal",
+        "count": 2
+      },
+      {
+        "id": "pale_daisy_petals",
+        "count": 128
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "bee_storage_25",
+    "title": "Bee Storage",
+    "subtitle": "Expansion 25",
+    "lines": [
+      "58 slots per species",
+      "+2 slots per upgrade",
+      "Rank 28 is the last that awards Legend XP."
+    ],
+    "inputs": [
+      {
+        "id": "honeycomb",
+        "count": 26
+      },
+      {
+        "id": "enchanted_pale_tulip_petal",
+        "count": 1
+      },
+      {
+        "id": "pale_tulip_petals",
+        "count": 160
+      },
+      {
+        "id": "enchanted_pale_daisy_petal",
+        "count": 1
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "bee_storage_26",
+    "title": "Bee Storage",
+    "subtitle": "Expansion 26",
+    "lines": [
+      "60 slots per species",
+      "+2 slots per upgrade",
+      "Rank 28 is the last that awards Legend XP."
+    ],
+    "inputs": [
+      {
+        "id": "honeycomb",
+        "count": 28
+      },
+      {
+        "id": "enchanted_pale_tulip_petal",
+        "count": 1
+      },
+      {
+        "id": "pale_tulip_petals",
+        "count": 32
+      },
+      {
+        "id": "enchanted_pale_daisy_petal",
+        "count": 1
+      },
+      {
+        "id": "pale_daisy_petals",
+        "count": 160
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "bee_storage_27",
+    "title": "Bee Storage",
+    "subtitle": "Expansion 27",
+    "lines": [
+      "62 slots per species",
+      "+2 slots per upgrade",
+      "Rank 28 is the last that awards Legend XP."
+    ],
+    "inputs": [
+      {
+        "id": "honeycomb",
+        "count": 30
+      },
+      {
+        "id": "pale_tulip_petals",
+        "count": 160
+      },
+      {
+        "id": "enchanted_pale_daisy_petal",
+        "count": 2
+      },
+      {
+        "id": "pale_daisy_petals",
+        "count": 64
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "bee_storage_28",
+    "title": "Bee Storage",
+    "subtitle": "Expansion 28",
+    "lines": [
+      "64 slots per species",
+      "+2 slots per upgrade",
+      "Rank 28 is the last that awards Legend XP."
+    ],
+    "inputs": [
+      {
+        "id": "honeycomb",
+        "count": 32
+      },
+      {
+        "id": "enchanted_pale_daisy_petal",
+        "count": 3
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "bee_storage_more",
+    "title": "Bee Storage",
+    "subtitle": "Beyond 64 slots",
+    "lines": [
+      "+2 slots • No Legend XP",
+      "Pay 64 Honeycomb plus both condensed pale petals.",
+      "For rank 28 + n, each petal costs 2 × 1.15ⁿ rounded up.",
+      "Example shown for rank 29."
+    ],
+    "inputs": [
+      {
+        "id": "honeycomb",
+        "count": 64
+      },
+      {
+        "id": "enchanted_pale_tulip_petal",
+        "count": 3
+      },
+      {
+        "id": "enchanted_pale_daisy_petal",
+        "count": 3
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "honey_breeding",
+    "title": "Honey Jar",
+    "subtitle": "Optional boost",
+    "lines": [
+      "−20% breeding time",
+      "Add one extra jar at start.",
+      "Applies after Accelerated Breeding.",
+      "Parent bees remain in the hive."
+    ],
+    "inputs": [
+      {
+        "id": "honey_jar",
+        "count": 1
+      }
+    ],
+    "related": [
+      "crystalline_bee",
+      "hellish_bee",
+      "honey_bee",
+      "mossy_bee",
+      "mysterious_bee",
+      "robotic_bee",
+      "stony_bee"
+    ]
+  },
+  {
+    "id": "lorekeeper",
+    "title": "Goblin Lorekeeper",
+    "subtitle": "Memories of the Depths",
+    "lines": [
+      "Finish Lonely Fisherman.",
+      "Combat Average 35",
+      "Expert • Combat 40 and Gathering 30 averages",
+      "Turn in both materials to access the Wandering Goblin."
+    ],
+    "inputs": [
+      {
+        "id": "goblin_soulbone",
+        "count": 1
+      },
+      {
+        "id": "goblin_soulsteel",
+        "count": 1
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "upgrade_forge_1",
+    "title": "Forge Level 1",
+    "subtitle": "Standard",
+    "lines": [
+      "Repair the Forge",
+      "1 active smelting slot(s)"
+    ],
+    "inputs": [
+      {
+        "id": "enchanted_hardened_stone",
+        "count": 128
+      },
+      {
+        "id": "enchanted_coal_block",
+        "count": 64
+      },
+      {
+        "id": "nickel_ingot",
+        "count": 32
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "upgrade_forge_1_expert",
+    "title": "Forge Level 1",
+    "subtitle": "Expert",
+    "lines": [
+      "Repair the Forge",
+      "1 active smelting slot(s)",
+      "⚚ 2× Spruce Singularity",
+      "⚚ 8× Rusty Anchor"
+    ],
+    "inputs": [
+      {
+        "id": "enchanted_hardened_stone",
+        "count": 128
+      },
+      {
+        "id": "enchanted_coal_block",
+        "count": 64
+      },
+      {
+        "id": "nickel_ingot",
+        "count": 32
+      },
+      {
+        "id": "spruce_singularity",
+        "count": 2
+      },
+      {
+        "id": "rusty_anchor",
+        "count": 8
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "upgrade_forge_2",
+    "title": "Forge Level 2",
+    "subtitle": "Standard",
+    "lines": [
+      "Requires Forge Level 1",
+      "2 active smelting slot(s)"
+    ],
+    "inputs": [
+      {
+        "id": "nickel_ingot",
+        "count": 64
+      },
+      {
+        "id": "enchanted_compact_deepslate",
+        "count": 32
+      },
+      {
+        "id": "lapis_ingot",
+        "count": 64
+      },
+      {
+        "id": "enchanted_hardened_stone",
+        "count": 64
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "upgrade_forge_2_expert",
+    "title": "Forge Level 2",
+    "subtitle": "Expert",
+    "lines": [
+      "Requires Forge Level 1",
+      "2 active smelting slot(s)",
+      "⚚ 4× Spruce Singularity"
+    ],
+    "inputs": [
+      {
+        "id": "nickel_ingot",
+        "count": 64
+      },
+      {
+        "id": "enchanted_compact_deepslate",
+        "count": 32
+      },
+      {
+        "id": "lapis_ingot",
+        "count": 64
+      },
+      {
+        "id": "enchanted_hardened_stone",
+        "count": 64
+      },
+      {
+        "id": "spruce_singularity",
+        "count": 4
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "upgrade_forge_3",
+    "title": "Forge Level 3",
+    "subtitle": "Standard",
+    "lines": [
+      "Requires Forge Level 2",
+      "2 active smelting slot(s)"
+    ],
+    "inputs": [
+      {
+        "id": "mithril_ingot",
+        "count": 64
+      },
+      {
+        "id": "enchanted_compact_deepslate",
+        "count": 64
+      },
+      {
+        "id": "enchanted_hardened_stone",
+        "count": 128
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "upgrade_forge_3_expert",
+    "title": "Forge Level 3",
+    "subtitle": "Expert",
+    "lines": [
+      "Requires Forge Level 2",
+      "2 active smelting slot(s)",
+      "⚚ 6× Dark Oak Singularity"
+    ],
+    "inputs": [
+      {
+        "id": "mithril_ingot",
+        "count": 64
+      },
+      {
+        "id": "enchanted_compact_deepslate",
+        "count": 64
+      },
+      {
+        "id": "enchanted_hardened_stone",
+        "count": 128
+      },
+      {
+        "id": "dark_oak_singularity",
+        "count": 6
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "upgrade_forge_4",
+    "title": "Forge Level 4",
+    "subtitle": "Standard",
+    "lines": [
+      "Requires Forge Level 3",
+      "3 active smelting slot(s)"
+    ],
+    "inputs": [
+      {
+        "id": "enchanted_coal_block",
+        "count": 256
+      },
+      {
+        "id": "enchanted_compact_deepslate",
+        "count": 64
+      },
+      {
+        "id": "enchanted_hardened_stone",
+        "count": 128
+      },
+      {
+        "id": "gemstone_ingot",
+        "count": 64
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "upgrade_forge_4_expert",
+    "title": "Forge Level 4",
+    "subtitle": "Expert",
+    "lines": [
+      "Requires Forge Level 3",
+      "3 active smelting slot(s)",
+      "⚚ 8× Dark Oak Singularity"
+    ],
+    "inputs": [
+      {
+        "id": "enchanted_coal_block",
+        "count": 256
+      },
+      {
+        "id": "enchanted_compact_deepslate",
+        "count": 64
+      },
+      {
+        "id": "enchanted_hardened_stone",
+        "count": 128
+      },
+      {
+        "id": "gemstone_ingot",
+        "count": 64
+      },
+      {
+        "id": "dark_oak_singularity",
+        "count": 8
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "upgrade_forge_5",
+    "title": "Forge Level 5",
+    "subtitle": "Standard",
+    "lines": [
+      "Requires Forge Level 4",
+      "3 active smelting slot(s)"
+    ],
+    "inputs": [
+      {
+        "id": "diamond_ingot",
+        "count": 64
+      },
+      {
+        "id": "enchanted_compact_deepslate",
+        "count": 128
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "upgrade_forge_5_expert",
+    "title": "Forge Level 5",
+    "subtitle": "Expert",
+    "lines": [
+      "Requires Forge Level 4",
+      "3 active smelting slot(s)",
+      "⚚ 8× Magical Singularity"
+    ],
+    "inputs": [
+      {
+        "id": "diamond_ingot",
+        "count": 64
+      },
+      {
+        "id": "enchanted_compact_deepslate",
+        "count": 128
+      },
+      {
+        "id": "magical_singularity",
+        "count": 8
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "upgrade_forge_6",
+    "title": "Forge Level 6",
+    "subtitle": "Standard",
+    "lines": [
+      "Requires Forge Level 5",
+      "4 active smelting slot(s)"
+    ],
+    "inputs": [
+      {
+        "id": "enchanted_coal_block",
+        "count": 512
+      },
+      {
+        "id": "diamond_ingot",
+        "count": 64
+      },
+      {
+        "id": "pickaxe/drill_polish",
+        "count": 32
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "upgrade_forge_6_expert",
+    "title": "Forge Level 6",
+    "subtitle": "Expert",
+    "lines": [
+      "Requires Forge Level 5",
+      "4 active smelting slot(s)",
+      "⚚ 12× Magical Singularity"
+    ],
+    "inputs": [
+      {
+        "id": "enchanted_coal_block",
+        "count": 512
+      },
+      {
+        "id": "diamond_ingot",
+        "count": 64
+      },
+      {
+        "id": "pickaxe/drill_polish",
+        "count": 32
+      },
+      {
+        "id": "magical_singularity",
+        "count": 12
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "upgrade_forge_7",
+    "title": "Forge Level 7",
+    "subtitle": "Standard",
+    "lines": [
+      "Requires Forge Level 6",
+      "4 active smelting slot(s)"
+    ],
+    "inputs": [
+      {
+        "id": "enchanted_compact_deepslate",
+        "count": 512
+      },
+      {
+        "id": "infernal_ingot",
+        "count": 32
+      },
+      {
+        "id": "pickaxe/drill_polish",
+        "count": 64
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "upgrade_forge_7_expert",
+    "title": "Forge Level 7",
+    "subtitle": "Expert",
+    "lines": [
+      "Requires Forge Level 6",
+      "4 active smelting slot(s)",
+      "⚚ 12× Pale Oak Singularity"
+    ],
+    "inputs": [
+      {
+        "id": "enchanted_compact_deepslate",
+        "count": 512
+      },
+      {
+        "id": "infernal_ingot",
+        "count": 32
+      },
+      {
+        "id": "pickaxe/drill_polish",
+        "count": 64
+      },
+      {
+        "id": "pale_oak_singularity",
+        "count": 12
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "ingot_storage",
+    "title": "Ingot Storage",
+    "subtitle": "Mining Sacks",
+    "lines": [
+      "Unlock ingot deposits.",
+      "Combining sacks keeps the upgrade and stored contents."
+    ],
+    "inputs": [
+      {
+        "id": "lapis_ingot",
+        "count": 32
+      },
+      {
+        "id": "pale_oak_singularity",
+        "count": 12
+      }
+    ],
+    "related": [
+      "cobalt_sack",
+      "copper_sack",
+      "diamond_sack",
+      "gemstone_sack",
+      "gold_sack",
+      "infernal_sack",
+      "iron_sack",
+      "lapis_sack",
+      "mithril_sack",
+      "moltenfernal_sack",
+      "nickel_sack",
+      "redstone_sack",
+      "steel_sack",
+      "tungsten_sack"
+    ]
+  },
+  {
+    "id": "winter_1",
+    "title": "Winter Level 1",
+    "subtitle": "Negative Claus",
+    "lines": [
+      "+0.5 Luck",
+      "+10 Legend XP",
+      "Winter Event • Pay from inventory or Winter Sack."
+    ],
+    "inputs": [
+      {
+        "id": "winter_holly",
+        "count": 4
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "winter_2",
+    "title": "Winter Level 2",
+    "subtitle": "Negative Claus",
+    "lines": [
+      "+0.5 HP",
+      "+10 Legend XP",
+      "Winter Event • Pay from inventory or Winter Sack."
+    ],
+    "inputs": [
+      {
+        "id": "winter_holly",
+        "count": 8
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "winter_3",
+    "title": "Winter Level 3",
+    "subtitle": "Negative Claus",
+    "lines": [
+      "+0.25 Defense • Scrap Recycler",
+      "+10 Legend XP",
+      "Winter Event • Pay from inventory or Winter Sack."
+    ],
+    "inputs": [
+      {
+        "id": "winter_holly",
+        "count": 16
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "winter_4",
+    "title": "Winter Level 4",
+    "subtitle": "Negative Claus",
+    "lines": [
+      "+10% Speed • /negativeclaus",
+      "+10 Legend XP",
+      "Winter Event • Pay from inventory or Winter Sack."
+    ],
+    "inputs": [
+      {
+        "id": "winter_holly",
+        "count": 32
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "winter_5",
+    "title": "Winter Level 5",
+    "subtitle": "Negative Claus",
+    "lines": [
+      "+2 Intelligence",
+      "+10 Legend XP",
+      "Winter Event • Pay from inventory or Winter Sack."
+    ],
+    "inputs": [
+      {
+        "id": "winter_holly",
+        "count": 64
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "winter_6",
+    "title": "Winter Level 6",
+    "subtitle": "Negative Claus",
+    "lines": [
+      "+10% Fishing Speed",
+      "+10 Legend XP",
+      "Winter Event • Pay from inventory or Winter Sack."
+    ],
+    "inputs": [
+      {
+        "id": "winter_holly",
+        "count": 128
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "winter_7",
+    "title": "Winter Level 7",
+    "subtitle": "Negative Claus",
+    "lines": [
+      "+10 Mining Fortune",
+      "+10 Legend XP",
+      "Winter Event • Pay from inventory or Winter Sack."
+    ],
+    "inputs": [
+      {
+        "id": "winter_holly",
+        "count": 256
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "scrap_recycle",
+    "title": "Scrap Recycler",
+    "subtitle": "Winter Level 3",
+    "lines": [
+      "7 weapons → 2 Winter Holly",
+      "Add 1 or 2 Santa Hats for 4 or 8 Holly.",
+      "Ice Wand, Ice Shortbow or Candy Cane.",
+      "Two hats and Engine Coolant give 64 Holly."
+    ],
+    "inputs": [],
+    "related": [
+      "candy_cane",
+      "engine_coolant",
+      "ice_shortbow",
+      "ice_wand",
+      "santa_hat",
+      "winter_holly"
+    ]
+  },
+  {
+    "id": "storage_fishing",
+    "title": "Fishing Sack",
+    "subtitle": "Eligible deposits",
+    "lines": [
+      "20,000 per item",
+      "29 eligible items",
+      "Presents, Underwater Souls and Size Two Fish are excluded."
+    ],
+    "inputs": [
+      {
+        "id": "fishing_sack",
+        "count": 1
+      }
+    ],
+    "related": [
+      "abyssalfish",
+      "anglerfish",
+      "blobfish",
+      "dark_obelisk",
+      "fragment_of_the_abyss",
+      "gill_splashed_tider",
+      "hallucinogenic_core",
+      "jellyfish",
+      "mossy_lakegrass",
+      "murky_swimmer",
+      "murky_water_vines",
+      "pale_dream_fish",
+      "pale_ray_fish",
+      "pale_water_orb",
+      "proficiently_terrestrial_melon",
+      "raw_carp",
+      "raw_chub",
+      "raw_cod",
+      "raw_herring",
+      "refractal_shard",
+      "riptide_scale",
+      "riverbed_material",
+      "rusty_anchor",
+      "sea_pickle",
+      "shrimp",
+      "snowball",
+      "solid_ice",
+      "sunfish",
+      "vampire_squid"
+    ]
+  },
+  {
+    "id": "storage_foraging",
+    "title": "Foraging Sack",
+    "subtitle": "Eligible deposits",
+    "lines": [
+      "20,000 per item",
+      "20 eligible items",
+      "The compressor accepts stored wood."
+    ],
+    "inputs": [
+      {
+        "id": "foraging_sack",
+        "count": 1
+      }
+    ],
+    "related": [
+      "dark_oak_bark",
+      "dark_oak_log",
+      "dark_oak_singularity",
+      "dark_oak_wood",
+      "enchanted_dark_oak_wood",
+      "enchanted_magical_wood",
+      "enchanted_pale_oak_wood",
+      "enchanted_spruce_wood",
+      "magic_bark",
+      "magical_log",
+      "magical_singularity",
+      "magical_wood",
+      "pale_oak_bark",
+      "pale_oak_log",
+      "pale_oak_singularity",
+      "pale_oak_wood",
+      "spruce_bark",
+      "spruce_log",
+      "spruce_singularity",
+      "spruce_wood"
+    ]
+  },
+  {
+    "id": "storage_gardening",
+    "title": "Gardening Sack",
+    "subtitle": "Eligible deposits",
+    "lines": [
+      "20,000 per item",
+      "27 eligible items",
+      "Pay for planting, upgrades, breeding, pollen, compression and purchases directly."
+    ],
+    "inputs": [
+      {
+        "id": "gardening_sack",
+        "count": 1
+      }
+    ],
+    "related": [
+      "azalea_petals",
+      "bee_pollen",
+      "crystalcomb",
+      "dandelion_petals",
+      "darkcomb",
+      "enchanted_azalea_petal",
+      "enchanted_dandelion_petal",
+      "enchanted_pale_daisy_petal",
+      "enchanted_pale_tulip_petal",
+      "enchanted_pollen_block",
+      "enchanted_poppy_petal",
+      "firecomb",
+      "greenhouse_azalea",
+      "greenhouse_dandelion",
+      "greenhouse_pale_daisy",
+      "greenhouse_pale_tulip",
+      "greenhouse_poppy",
+      "honey_jar",
+      "honeycomb",
+      "moonbloom",
+      "mossycomb",
+      "pale_daisy_petals",
+      "pale_tulip_petals",
+      "poppy_petals",
+      "robocomb",
+      "stonecomb",
+      "sunburst_bloom"
+    ]
+  },
+  {
+    "id": "storage_winter",
+    "title": "Winter Sack",
+    "subtitle": "Eligible deposits",
+    "lines": [
+      "20,000 per item",
+      "6 eligible items",
+      "Modified gear stays in inventory.",
+      "Pay for winter levels or recycling from storage."
+    ],
+    "inputs": [
+      {
+        "id": "winter_sack",
+        "count": 1
+      }
+    ],
+    "related": [
+      "candy_cane",
+      "ice_shortbow",
+      "ice_wand",
+      "present",
+      "santa_hat",
+      "winter_holly"
+    ]
+  },
+  {
+    "id": "storage_bait",
+    "title": "Bait Sack",
+    "subtitle": "Eligible deposits",
+    "lines": [
+      "20,000 per item",
+      "23 eligible items",
+      "Choose one stored bait each for Cast, Pull and Catch.",
+      "Depleted selections do not fall back. Clear a selection to use loose bait.",
+      "Sab purchases route into storage."
+    ],
+    "inputs": [
+      {
+        "id": "bait_sack",
+        "count": 1
+      }
+    ],
+    "related": [
+      "abyssal_bait",
+      "anchor_bait",
+      "angler_bait",
+      "blob_bait",
+      "bloody_fish_bait",
+      "carp_bait",
+      "chub_bait",
+      "cod_bait",
+      "dream_bait",
+      "fragmented_bait",
+      "hallucinogenic_bait",
+      "herring_bait",
+      "ice_bait",
+      "jellyfish_bait",
+      "lost_dream_bait",
+      "moss_infested_swamp_bait",
+      "refractal_bait",
+      "riptide_bait",
+      "shrimp_bait",
+      "snow_bait",
+      "sunfish_bait",
+      "swamp_bait",
+      "void_bait"
+    ]
+  },
+  {
+    "id": "winter_waters",
+    "title": "Winter Waters",
+    "subtitle": "During Winter Event",
+    "lines": [
+      "Five new variants • 35% replacement",
+      "Ice Skater and Underwater Krampus use rolls 50–100. Krampus needs Power 8.",
+      "Ice Bait forces the eligible counterpart.",
+      "Fragmented Bait blocks winter variants.",
+      "Power and location gates still apply.",
+      "Treasure and sea creatures roll separately."
+    ],
+    "inputs": [
+      {
+        "id": "ice_bait",
+        "count": 1
+      },
+      {
+        "id": "fragmented_bait",
+        "count": 1
+      }
+    ],
+    "related": [
+      "bait_sack",
+      "snow_bait"
+    ]
+  },
+  {
+    "id": "phone_auction",
+    "title": "Curator’s Sister",
+    "subtitle": "Magical Phone",
+    "lines": [
+      "1,000,000 Coins per contact",
+      "Entry • Legend 180 and a 250,000 Coin purse. Entry is free.",
+      "Collect pending prizes by phone.",
+      "The history book shows up to five sales, their median and highest bid."
+    ],
+    "inputs": [
+      {
+        "id": "magical_phone",
+        "count": 1
+      }
+    ],
+    "related": [
+      "dark_auction_dye",
+      "dark_auction_parry_sword",
+      "exquisite_cube",
+      "strength_plating"
+    ]
+  },
+  {
+    "id": "profiles_expert",
+    "title": "Expert Mode",
+    "subtitle": "Legend 150",
+    "lines": [
+      "New Ironman + Hardcore + Ultra Hardcore profile",
+      "+25% Skill XP • +1 Luck",
+      "Purple ⚚ marks changed costs.",
+      "Ore Forge • +50% fuel and +25% time, rounded up.",
+      "Bosses can have additional attacks."
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "profiles_coop",
+    "title": "Co-op",
+    "subtitle": "Up to five players",
+    "lines": [
+      "LEGEND creates • VIP+ joins with an empty unlocked slot.",
+      "Shared progress, quests and Coins. Personal gear and inventory.",
+      "−5% Skill XP per extra member.",
+      "Placement weight = max(0.05, 1 − 0.05 × peak member count).",
+      "/cooppv • Five 45-slot vaults",
+      "/cooppt • /coopnote",
+      "Daily and 1h rewards remain."
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "profiles_journey",
+    "title": "Journey Mode",
+    "subtitle": "Legend 20",
+    "lines": [
+      "Separate Ironman profile",
+      "Choose difficulty, XP and yield.",
+      "No co-op, trading, Bazaar, Dark Auction or Tokens.",
+      "No Legend XP or ranking. Skill and quest requirements still apply.",
+      "Unlocker and Duplicator share 14 favorites. Copies use base stats.",
+      "Coin Generator • 1 trillion Coins",
+      "Profile-specific research"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_milestones",
+    "title": "Bestiary",
+    "subtitle": "Every 15 levels",
+    "lines": [
+      "+2 Legend XP • +0.02 Defense",
+      "Claim All grants equal XP in each combat class.",
+      "Tier 28 • 75,000 each",
+      "Above 28, let n = tier − 28.",
+      "XP = 75,000 + 5,000n + 250n(n − 1)",
+      "530 levels • 35 milestones",
+      "Journey excludes Arachnid Hybrid and Minion, leaving 510 levels and 34 milestones."
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "shop_rules",
+    "title": "Merchants",
+    "subtitle": "Selling items",
+    "lines": [
+      "Buy back the five latest sales on this profile.",
+      "Daily NPC limit • 50m Coins",
+      "Ironman and Journey are exempt.",
+      "Bazaar listings require trade access and a tradeable item."
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "foraging_t1i1",
+    "title": "Task Deleter",
+    "subtitle": "Foraging • Tier 1",
+    "lines": [
+      "8 ranks • 100 task credits",
+      "+1 Legend XP per rank",
+      "Remove wood and then enchanted wood tasks by difficulty.",
+      "Reputation per rank",
+      "25 / 50 / 100 / 250",
+      "500 / 1k / 50k / 75k"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "foraging_t2i1",
+    "title": "Foraging Insight",
+    "subtitle": "Foraging • Tier 2",
+    "lines": [
+      "10 ranks • 400 task credits",
+      "+2 Legend XP per rank",
+      "+100 Rep on singularity tasks",
+      "Reputation per rank",
+      "50 / 100 / 175 / 255",
+      "565 / 750 / 1k / 1,200",
+      "1,650 / 2,500"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "foraging_t2i2",
+    "title": "Foraging Master",
+    "subtitle": "Foraging • Tier 2",
+    "lines": [
+      "10 ranks • 400 task credits",
+      "+2 Legend XP per rank",
+      "+5 Foraging Fortune",
+      "Reputation per rank",
+      "50 / 100 / 200 / 300",
+      "450 / 650 / 850 / 1,150",
+      "1,300 / 1,750"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "foraging_t2i3",
+    "title": "Godly Call",
+    "subtitle": "Foraging • Tier 2",
+    "lines": [
+      "5 ranks • 400 task credits",
+      "+2 Legend XP per rank",
+      "+2% triple reputation chance",
+      "Reputation per rank",
+      "150 / 375 / 450 / 750",
+      "1,450"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "foraging_t3i1",
+    "title": "Recall Your Roots",
+    "subtitle": "Foraging • Tier 3",
+    "lines": [
+      "5 ranks • 1,250 task credits",
+      "+2 Legend XP per rank",
+      "+2 Strength",
+      "Reputation per rank",
+      "250 / 750 / 1,750 / 4,500",
+      "7,500"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "foraging_t3i2",
+    "title": "Destructive Spores",
+    "subtitle": "Foraging • Tier 3",
+    "lines": [
+      "3 ranks • 1,250 task credits",
+      "+2 Legend XP per rank",
+      "+2 Felling Power",
+      "Reputation per rank",
+      "1k / 5k / 8,500"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "foraging_t3i3",
+    "title": "Gone Like The Wind",
+    "subtitle": "Foraging • Tier 3",
+    "lines": [
+      "10 ranks • 1,250 task credits",
+      "+2 Legend XP per rank",
+      "+0.5% Speed",
+      "Reputation per rank",
+      "100 / 300 / 500 / 700",
+      "900 / 1,250 / 1,850 / 2,650",
+      "3,500 / 4,500"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "foraging_t3i4",
+    "title": "Magical Essence",
+    "subtitle": "Foraging • Tier 3",
+    "lines": [
+      "10 ranks • 1,250 task credits",
+      "+2 Legend XP per rank",
+      "+2% Foraging Fortune",
+      "Reputation per rank",
+      "1k / 2k / 3k / 5k",
+      "7k / 9k / 12k / 16k",
+      "20k / 22k"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "foraging_t4i1",
+    "title": "Smithing Whisper",
+    "subtitle": "Foraging • Tier 4",
+    "lines": [
+      "2 ranks • 4,500 task credits",
+      "+5 Legend XP per rank",
+      "+5% Smithing XP",
+      "Reputation per rank",
+      "15k / 35k"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "foraging_t4i2",
+    "title": "Axe Alignment",
+    "subtitle": "Foraging • Tier 4",
+    "lines": [
+      "5 ranks • 4,500 task credits",
+      "+5 Legend XP per rank",
+      "+20% Get Axed duration",
+      "Reputation per rank",
+      "5k / 15k / 25k / 35k",
+      "45k"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "foraging_t4i3",
+    "title": "Foraging God",
+    "subtitle": "Foraging • Tier 4",
+    "lines": [
+      "1 ranks • 4,500 task credits",
+      "+5 Legend XP per rank",
+      "+0.1 Strength per Foraging level",
+      "Reputation per rank",
+      "50k"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "foraging_t4i4",
+    "title": "Riptide Fishing",
+    "subtitle": "Foraging • Tier 4",
+    "lines": [
+      "2 ranks • 4,500 task credits",
+      "+5 Legend XP per rank",
+      "+5% Fishing XP",
+      "Reputation per rank",
+      "25k / 50k"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "foraging_t5i1",
+    "title": "Resourceful Gatherer",
+    "subtitle": "Foraging • Tier 5",
+    "lines": [
+      "5 ranks • 25,000 task credits",
+      "+5 Legend XP per rank",
+      "+5% chance to recover half the submitted Expert materials.",
+      "Reputation per rank",
+      "75k / 125k / 175k / 225k",
+      "300k"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "foraging_t5i2",
+    "title": "Forest Supremacy",
+    "subtitle": "Foraging • Tier 5",
+    "lines": [
+      "10 ranks • 25,000 task credits",
+      "+5 Legend XP per rank",
+      "+10 Foraging Fortune",
+      "Reputation per rank",
+      "40k / 60k / 80k / 100k",
+      "120k / 140k / 160k / 180k",
+      "220k / 300k"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "foraging_t5i3",
+    "title": "Expert Devotion",
+    "subtitle": "Foraging • Tier 5",
+    "lines": [
+      "5 ranks • 25,000 task credits",
+      "+5 Legend XP per rank",
+      "+5% Expert Task reputation",
+      "Reputation per rank",
+      "80k / 120k / 180k / 260k",
+      "360k"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "foraging_t5i4",
+    "title": "Heart of the Forest",
+    "subtitle": "Foraging • Tier 5",
+    "lines": [
+      "5 ranks • 25,000 task credits",
+      "+5 Legend XP per rank",
+      "+2% ordinary double logs and +2% Foraging XP. Max all six other Tier V nodes first.",
+      "Reputation per rank",
+      "350k / 500k / 650k / 850k",
+      "1150k"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "foraging_t5i5",
+    "title": "Ancient Roots",
+    "subtitle": "Foraging • Tier 5",
+    "lines": [
+      "10 ranks • 25,000 task credits",
+      "+5 Legend XP per rank",
+      "+10% starting Bark pity after a pity reward and +1% Gardening XP.",
+      "Reputation per rank",
+      "40k / 50k / 60k / 70k",
+      "80k / 100k / 120k / 140k",
+      "160k / 180k"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "foraging_t5i6",
+    "title": "Nature's Wisdom",
+    "subtitle": "Foraging • Tier 5",
+    "lines": [
+      "3 ranks • 25,000 task credits",
+      "+5 Legend XP per rank",
+      "+5 Smithing Time and +2 Fishing Luck",
+      "Reputation per rank",
+      "250k / 450k / 700k"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "foraging_t5i7",
+    "title": "Expert Blessing",
+    "subtitle": "Foraging • Tier 5",
+    "lines": [
+      "5 ranks • 25,000 task credits",
+      "+5 Legend XP per rank",
+      "+1% Expert triple reputation chance, up to 25% total.",
+      "Reputation per rank",
+      "60k / 100k / 140k / 200k",
+      "300k"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "task_spruce_wood",
+    "title": "Foraging Task",
+    "subtitle": "Easy",
+    "lines": [
+      "6 Reputation",
+      "1.5 Coins",
+      "10 Foraging XP",
+      "1 task credits",
+      "One-minute cooldown"
+    ],
+    "inputs": [
+      {
+        "id": "spruce_wood",
+        "count": 64
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "task_enchanted_spruce_wood",
+    "title": "Foraging Task",
+    "subtitle": "Easy",
+    "lines": [
+      "14 Reputation",
+      "4 Coins",
+      "20 Foraging XP",
+      "3 task credits",
+      "One-minute cooldown"
+    ],
+    "inputs": [
+      {
+        "id": "enchanted_spruce_wood",
+        "count": 16
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "task_spruce_singularity",
+    "title": "Foraging Task",
+    "subtitle": "Easy",
+    "lines": [
+      "112 Reputation",
+      "28.75 Coins",
+      "60 Foraging XP",
+      "24 task credits",
+      "One-minute cooldown"
+    ],
+    "inputs": [
+      {
+        "id": "spruce_singularity",
+        "count": 2
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "task_dark_oak_wood",
+    "title": "Foraging Task",
+    "subtitle": "Medium",
+    "lines": [
+      "30 Reputation",
+      "145 Coins",
+      "30 Foraging XP",
+      "2 task credits",
+      "One-minute cooldown"
+    ],
+    "inputs": [
+      {
+        "id": "dark_oak_wood",
+        "count": 64
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "task_enchanted_dark_oak_wood",
+    "title": "Foraging Task",
+    "subtitle": "Medium",
+    "lines": [
+      "70 Reputation",
+      "338 Coins",
+      "60 Foraging XP",
+      "5 task credits",
+      "One-minute cooldown"
+    ],
+    "inputs": [
+      {
+        "id": "enchanted_dark_oak_wood",
+        "count": 16
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "task_dark_oak_singularity",
+    "title": "Foraging Task",
+    "subtitle": "Medium",
+    "lines": [
+      "560 Reputation",
+      "2750 Coins",
+      "180 Foraging XP",
+      "40 task credits",
+      "One-minute cooldown"
+    ],
+    "inputs": [
+      {
+        "id": "dark_oak_singularity",
+        "count": 2
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "task_magical_wood",
+    "title": "Foraging Task",
+    "subtitle": "Hard",
+    "lines": [
+      "150 Reputation",
+      "375 Coins",
+      "90 Foraging XP",
+      "4 task credits",
+      "One-minute cooldown"
+    ],
+    "inputs": [
+      {
+        "id": "magical_wood",
+        "count": 64
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "task_enchanted_magical_wood",
+    "title": "Foraging Task",
+    "subtitle": "Hard",
+    "lines": [
+      "342 Reputation",
+      "838 Coins",
+      "180 Foraging XP",
+      "11 task credits",
+      "One-minute cooldown"
+    ],
+    "inputs": [
+      {
+        "id": "enchanted_magical_wood",
+        "count": 16
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "task_magical_singularity",
+    "title": "Foraging Task",
+    "subtitle": "Hard",
+    "lines": [
+      "2732 Reputation",
+      "6500 Coins",
+      "540 Foraging XP",
+      "88 task credits",
+      "One-minute cooldown"
+    ],
+    "inputs": [
+      {
+        "id": "magical_singularity",
+        "count": 2
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "task_pale_oak_wood",
+    "title": "Foraging Task",
+    "subtitle": "Expert",
+    "lines": [
+      "750 Reputation",
+      "1000 Coins",
+      "270 Foraging XP",
+      "8 task credits",
+      "One-minute cooldown"
+    ],
+    "inputs": [
+      {
+        "id": "pale_oak_wood",
+        "count": 64
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "task_enchanted_pale_oak_wood",
+    "title": "Foraging Task",
+    "subtitle": "Expert",
+    "lines": [
+      "1710 Reputation",
+      "2250 Coins",
+      "540 Foraging XP",
+      "21 task credits",
+      "One-minute cooldown"
+    ],
+    "inputs": [
+      {
+        "id": "enchanted_pale_oak_wood",
+        "count": 16
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "task_pale_oak_singularity",
+    "title": "Foraging Task",
+    "subtitle": "Expert",
+    "lines": [
+      "13660 Reputation",
+      "40000 Coins",
+      "1620 Foraging XP",
+      "375 task credits",
+      "One-minute cooldown"
+    ],
+    "inputs": [
+      {
+        "id": "pale_oak_singularity",
+        "count": 2
+      }
+    ],
+    "related": []
+  },
+  {
+    "id": "fitsu",
+    "title": "Fitsu",
+    "subtitle": "During the term",
+    "lines": [
+      "10% sales tax • Voters split the pool and receive 50,000 Coins each.",
+      "+1 to Strength, Intelligence, Luck and Speed",
+      "+1 to Breaking Power, Felling Power, Mining Fortune, Foraging Fortune and Smithing Time",
+      "+1 to Fishing Damage, Luck, Power, Pull and Speed",
+      "+1 to Sea Creature and Treasure Chance"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "hex_tools",
+    "title": "The Hex",
+    "subtitle": "Gear upgrades",
+    "lines": [
+      "Select equipped armor or gear.",
+      "Apply a material you own or confirm a Bazaar purchase.",
+      "Compatible ranks carry through supported exchanges up to the target cap.",
+      "A gold star marks a fully upgraded item.",
+      "Journey duplication gives clean gear."
+    ],
+    "inputs": [],
+    "related": [
+      "abyssal_lens",
+      "amber_lure",
+      "casting_line",
+      "dark_oak_augment",
+      "deepwater_catalyst",
+      "depth_strider_ii_book",
+      "divine_spinner",
+      "fishing_iron",
+      "fossil_pickhead",
+      "frozen_pickhead",
+      "gardening_chip",
+      "goblin_hook",
+      "hallucinogenic_resin",
+      "haste_augment",
+      "lapis_sights",
+      "magical_augment",
+      "magical_weave",
+      "pale_heart_hook",
+      "pale_oak_charm",
+      "pickaxe/drill_polish",
+      "proficiently_terrestrial_melon",
+      "refinement_crystal",
+      "refractal_hilt",
+      "riptide_fletching",
+      "royal_jelly_seal",
+      "silken_bootlace",
+      "soulsteel_edge",
+      "spruce_grip",
+      "strength_plating",
+      "tempered_lining",
+      "thermal_filament",
+      "tungsten_bracing",
+      "verdant_stitch",
+      "weapon_plating"
+    ]
+  },
+  {
+    "id": "journey_settings",
+    "title": "Journey settings",
+    "subtitle": "Difficulty and rates",
+    "lines": [
+      "Easy through Expert • Optional Permadeath",
+      "Skill XP and gathering • 10–400%",
+      "Speed cap • 50–500",
+      "Easy adds 10% damage, 25% Health and Defense, 20% Intelligence, 5% Strength and regeneration, 10 Speed and 0.5% Dodge.",
+      "Research later gear to unlock listed predecessors. Independent sidegrades stay separate."
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "profile_slots",
+    "title": "Profile slots",
+    "subtitle": "Account unlocks",
+    "lines": [
+      "Slots 6 and 7 cost 200,000 Tokens each.",
+      "Unlock the previous five slots, then purchase in order.",
+      "Each slot holds a separate profile."
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "goblin_royalty",
+    "title": "Goblin Royalty",
+    "subtitle": "Goblin Keep",
+    "lines": [
+      "5,500 HP • 16 base damage",
+      "Reach the Underbelly after starting the Lorekeeper quest.",
+      "50% HP • Landed attacks heal the boss.",
+      "12% HP • Final Stand",
+      "Deal at least 550 damage to qualify for Soulsteel."
+    ],
+    "inputs": [],
+    "related": [
+      "goblin_soulsteel"
+    ]
+  },
+  {
+    "id": "goblin_underbelly",
+    "title": "Goblin Underbelly",
+    "subtitle": "Royal Guards",
+    "lines": [
+      "Warcallers take guard slots 2 and 8.",
+      "Interrupt the horn to prevent nearby guards from rallying.",
+      "Deal at least 350 damage.",
+      "Both drop 1–2 Soulbones."
+    ],
+    "inputs": [],
+    "related": [
+      "goblin_soulbone"
+    ]
+  },
+  {
+    "id": "combat_rules",
+    "title": "Combat skills",
+    "subtitle": "Damage and XP",
+    "lines": [
+      "Ranged XP • 1.5× from all sources",
+      "Melee and Ranged damage include skill level bonuses.",
+      "Crowncleaver’s dash leaves the three empowered hits available.",
+      "A missed Domain Wand cast spends no mana and starts no cooldown."
+    ],
+    "inputs": [],
+    "related": [
+      "bubble_wand",
+      "crowncleaver_sword",
+      "domain_wand",
+      "kingspiercer_shortbow"
+    ]
+  },
+  {
+    "id": "journey_catalog",
+    "title": "Unlocker",
+    "subtitle": "Journey research",
+    "lines": [
+      "Research from your inventory or pay the listed Coin cost.",
+      "Unlocker shows remaining items. Duplicator shows researched items.",
+      "Research is shared only within this profile.",
+      "Click a researched stack to open its exact entry.",
+      "14 favorites • Search • Sort • Trash"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "forage_task_rules",
+    "title": "Foraging tasks",
+    "subtitle": "Reputation",
+    "lines": [
+      "Task difficulty determines wood type.",
+      "Bark and wood can go straight to storage.",
+      "Fractional Fortune can grant extra logs.",
+      "Tier V • 25,000 task credits",
+      "Max all other Tier V perks before Heart of the Forest."
+    ],
+    "inputs": [],
+    "related": [
+      "foraging_sack",
+      "pale_oak_bark",
+      "spruce_bark"
+    ]
+  },
+  {
+    "id": "bestiary_xp_1",
+    "title": "Bestiary XP",
+    "subtitle": "Milestones 1–5",
+    "lines": [
+      "Melee, Ranged and Magic each receive",
+      "1 • 15 levels • 750 XP",
+      "2 • 30 levels • 1,000 XP",
+      "3 • 45 levels • 1,500 XP",
+      "4 • 60 levels • 2,500 XP",
+      "5 • 75 levels • 3,500 XP",
+      "+2 Legend XP and +0.02 Defense per milestone"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_xp_6",
+    "title": "Bestiary XP",
+    "subtitle": "Milestones 6–10",
+    "lines": [
+      "Melee, Ranged and Magic each receive",
+      "6 • 90 levels • 4,500 XP",
+      "7 • 105 levels • 5,500 XP",
+      "8 • 120 levels • 6,500 XP",
+      "9 • 135 levels • 7,500 XP",
+      "10 • 150 levels • 9,000 XP",
+      "+2 Legend XP and +0.02 Defense per milestone"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_xp_11",
+    "title": "Bestiary XP",
+    "subtitle": "Milestones 11–15",
+    "lines": [
+      "Melee, Ranged and Magic each receive",
+      "11 • 165 levels • 10,500 XP",
+      "12 • 180 levels • 12,500 XP",
+      "13 • 195 levels • 14,500 XP",
+      "14 • 210 levels • 17,000 XP",
+      "15 • 225 levels • 19,500 XP",
+      "+2 Legend XP and +0.02 Defense per milestone"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_xp_16",
+    "title": "Bestiary XP",
+    "subtitle": "Milestones 16–20",
+    "lines": [
+      "Melee, Ranged and Magic each receive",
+      "16 • 240 levels • 22,000 XP",
+      "17 • 255 levels • 25,000 XP",
+      "18 • 270 levels • 28,500 XP",
+      "19 • 285 levels • 32,000 XP",
+      "20 • 300 levels • 36,000 XP",
+      "+2 Legend XP and +0.02 Defense per milestone"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_xp_21",
+    "title": "Bestiary XP",
+    "subtitle": "Milestones 21–25",
+    "lines": [
+      "Melee, Ranged and Magic each receive",
+      "21 • 315 levels • 40,000 XP",
+      "22 • 330 levels • 44,500 XP",
+      "23 • 345 levels • 49,000 XP",
+      "24 • 360 levels • 54,000 XP",
+      "25 • 375 levels • 59,000 XP",
+      "+2 Legend XP and +0.02 Defense per milestone"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_xp_26",
+    "title": "Bestiary XP",
+    "subtitle": "Milestones 26–30",
+    "lines": [
+      "Melee, Ranged and Magic each receive",
+      "26 • 390 levels • 64,000 XP",
+      "27 • 405 levels • 70,000 XP",
+      "28 • 420 levels • 75,000 XP",
+      "29 • 435 levels • 80,000 XP",
+      "30 • 450 levels • 85,500 XP",
+      "+2 Legend XP and +0.02 Defense per milestone"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_xp_31",
+    "title": "Bestiary XP",
+    "subtitle": "Milestones 31–35",
+    "lines": [
+      "Melee, Ranged and Magic each receive",
+      "31 • 465 levels • 91,500 XP",
+      "32 • 480 levels • 98,000 XP",
+      "33 • 495 levels • 105,000 XP",
+      "34 • 510 levels • 112,500 XP",
+      "35 • 525 levels • 120,500 XP",
+      "+2 Legend XP and +0.02 Defense per milestone"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_mob_runt_pig",
+    "title": "Runt Pig",
+    "subtitle": "Bestiary • Common",
+    "lines": [
+      "Pig Fields",
+      "X: -179, Y: 82, Z: 725",
+      "A silly little pig that runs around the outskirts of Costen, friendly and non-hostile.",
+      "Drops • Raw Porkchop, Pig Leather"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_mob_leaflet_zombie",
+    "title": "Leaflet Zombie",
+    "subtitle": "Bestiary • Rare",
+    "lines": [
+      "Zombie Rift",
+      "X: -167, Y: 82, Z: 766",
+      "A curious ceature orignating from a Rift that opened just outside of Costen. It's origins are unknown, yet it's made of organic material, like leaves and bush.",
+      "Drops • Leaflet Head"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_mob_wooden_zombie",
+    "title": "Wooden Zombie",
+    "subtitle": "Bestiary • Rare",
+    "lines": [
+      "Zombie Rift",
+      "X: -173, Y: 82, Z: 783",
+      "A curious ceature orignating from a Rift that opened just outside of Costen. It's origins are unknown, yet it's made of organic material, like sticks and wood.",
+      "Drops • Wooden Heart"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_mob_wild_sheep",
+    "title": "Wild Sheep",
+    "subtitle": "Bestiary • Rare",
+    "lines": [
+      "Sheep Plains",
+      "X: -262, Y: 82, Z: 747",
+      "A free roaming animal left to its own devices after the war, ended up sticking around just outside of Astralwave.",
+      "Drops • Raw Mutton, White Wool"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_mob_goblin_mage",
+    "title": "Goblin Mage",
+    "subtitle": "Bestiary • Rare",
+    "lines": [
+      "Goblin Holdout",
+      "X: -217, Y: 82, Z: 768",
+      "A once smart and sentient race of goblins, now hungry for blood after being transformed by a rift. This one in particular is akin to it's magic, likely still vaguely remembering its past.",
+      "Drops • Goblin Soul, Copper Ore, Coal"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_mob_goblin_warrior",
+    "title": "Goblin Warrior",
+    "subtitle": "Bestiary • Rare",
+    "lines": [
+      "Goblin Holdout",
+      "X: -217, Y: 82, Z: 768",
+      "A once smart and sentient race of goblins, now hungry for blood after being transformed by a rift. This one in particular is akin to it's blade, likely still vaguely remembering its past.",
+      "Drops • Goblin Iron, Iron Ore, Coal"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_mob_corrupt_knight",
+    "title": "Corrupt Knight",
+    "subtitle": "Bestiary • Mythic",
+    "lines": [
+      "Corrupt Rift",
+      "X: -221, Y: 81, Z: 714",
+      "The apprentice to the Astral Being, after being corrupted, he swore to protect his master at all costs!"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_mob_astral_being",
+    "title": "Astral Being",
+    "subtitle": "Bestiary • Mythic",
+    "lines": [
+      "Corrupt Rift",
+      "X: -221, Y: 81, Z: 714",
+      "A once beloved 14-year-old legend prodigy, who attempted to defeat a rift and never came back out. To this day tales are told of what could've been."
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_mob_crypt_walker",
+    "title": "Crypt Walker",
+    "subtitle": "Bestiary • Common",
+    "lines": [
+      "The Forgotten Crypts",
+      "X: -138, Y: 49, Z: 689",
+      "A biomutated corpse shambler from a crypt where Costen laid to rest it's strongest soldiers. The top scientists have no clue as to why this genetic transformation occured.",
+      "Drops • Fossilized Flesh, Vial of Frost"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_mob_cryptking",
+    "title": "Cryptking",
+    "subtitle": "Bestiary • Mythic",
+    "lines": [
+      "The Forgotten Crypts",
+      "X: -138, Y: 49, Z: 689",
+      "An un-understandable machine of a time once gone, clearly only held together by it's bones, this ferocious beast awakens any time it's shamblers are being slaughtered, coming to their rescue for unexplainable reasons.",
+      "Drops • Enriched Fossilized Flesh, Vial of Frost, Royal Gem"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_mob_cave_dweller",
+    "title": "Cave Dweller",
+    "subtitle": "Bestiary • Epic",
+    "lines": [
+      "Shattered Depths",
+      "X: -175, Y: 53, Z: 690",
+      "A somewhat sentient infested skeleton, now covered in rock and debris from it's time spent in the caves. The imperials have no explanation for it's neutrality, often wondering if the brain is still processing inside.",
+      "Drops • Stone Tablet, Stone Spear"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_mob_energetic_vampire",
+    "title": "Energetic Vampire",
+    "subtitle": "Bestiary • Rare",
+    "lines": [
+      "Energetic Outpost",
+      "X: -307, Y: 43, Z: 823",
+      "A once strong race of vampires living out of the ruins of their collapsed and devastated castle. The only explainable reason for their loss of knowledge is the lack of blood and bookkeeping, perhaps due to the war.",
+      "Drops • Vampiric Tooth, Vampiric Soul, Energetic Core"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_mob_brood_spider",
+    "title": "Brood Spider",
+    "subtitle": "Bestiary • Rare",
+    "lines": [
+      "Broodlair",
+      "X: -307, Y: 82, Z: 747",
+      "A mutated spider that found a nice muddy cave to call home! Generally not too aggressive, but it can hurt!",
+      "Drops • Unspindled String, Brood Egg"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_mob_arachnid_minion",
+    "title": "Arachnid Minion",
+    "subtitle": "Bestiary • Epic",
+    "lines": [
+      "Arachnid Hideout",
+      "X: -298, Y: 57, Z: 735",
+      "Excluded from Journey completion.",
+      "A baby spider helping to defend it's queen!",
+      "Drops • Soul String"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_mob_arachnid_hybrid",
+    "title": "Arachnid Hybrid",
+    "subtitle": "Bestiary • Mythic",
+    "lines": [
+      "Arachnid Hideout",
+      "X: -298, Y: 57, Z: 735",
+      "Excluded from Journey completion.",
+      "A half spider, half mutated queen, lying dormant unless woken up by the movement of it's altar. Summons minions.",
+      "Drops • Soul String, Arachnid Fang"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_mob_wandering_golem",
+    "title": "Wandering Golem",
+    "subtitle": "Bestiary • Epic",
+    "lines": [
+      "The Undergrove",
+      "X: -267, Y: 38, Z: 900",
+      "A sentient machine built to wander and attack any living being that attacks it first. It's purpose is now lost, as it wanders around in a dead cave alone.",
+      "Drops • Ruined Plating, Weapon Plating"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_mob_underwater_dweller",
+    "title": "Underwater Dweller",
+    "subtitle": "Bestiary • Epic",
+    "lines": [
+      "Underwater Abyss",
+      "X: -363, Y: 78, Z: 787",
+      "An old creature lurking within a long forgotten laboratory, built for purposes unknown nowadays.",
+      "Drops • Underwater Soul"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_mob_clock_king",
+    "title": "Clock King",
+    "subtitle": "Bestiary • Mythic",
+    "lines": [
+      "Underwater Abyss",
+      "X: -363, Y: 78, Z: 787",
+      "A king protecting something that no longer exists, the rubble blocking his path from ever seeing what once was again.",
+      "Drops • Time Keeper Key, Depth Fragment"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_mob_skeleton_mage",
+    "title": "Skeleton Mage",
+    "subtitle": "Bestiary • Epic",
+    "lines": [
+      "Underwater Abyss",
+      "X: -363, Y: 78, Z: 787",
+      "A mage with the only purpose to heal his king until death."
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_mob_skeleton_king",
+    "title": "Skeleton King",
+    "subtitle": "Bestiary • Legendary",
+    "lines": [
+      "Underwater Abyss",
+      "X: -363, Y: 78, Z: 787",
+      "A long dead ruler, locked away due to his failures in life. Can only be summoned with a key.",
+      "Drops • Underwater Soul, Fractured Handle, Fractured Shaft, Depth Fragment"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_mob_pale_infested_zombie",
+    "title": "Pale Infested Zombie",
+    "subtitle": "Bestiary • Legendary",
+    "lines": [
+      "Pale Gardens",
+      "X: -450, Y: 81, Z: 704",
+      "A reanimated corpse with a living heart of the pale forest this creature was designed to prevent people it finds hostile from entering its land, keeping its people safe from harm during the war. It failed.",
+      "Drops • Pale Heart, Pale Vines"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_mob_ancient_pale_skeleton",
+    "title": "Ancient Pale Skeleton",
+    "subtitle": "Bestiary • Legendary",
+    "lines": [
+      "Pale Gardens",
+      "X: -450, Y: 81, Z: 704",
+      "A rotten skeleton with a living heart of the pale forest this creature was designed to prevent people it finds hostile from entering its land, keeping its people safe from harm during the war. It failed.",
+      "Drops • Pale Mossy Bone, Pale Vines"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_mob_reaper_of_fire",
+    "title": "Reaper of Fire",
+    "subtitle": "Bestiary • Mythic",
+    "lines": [
+      "The Throne Room",
+      "X: -309, Y: 82, Z: 929",
+      "A puppetered shell of a demigod being controlled by the Ancient Colossal for his own joy."
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_mob_iron_willed_wisp",
+    "title": "Iron Willed Wisp",
+    "subtitle": "Bestiary • Mythic",
+    "lines": [
+      "The Throne Room",
+      "X: -309, Y: 82, Z: 929",
+      "A puppetered shell of a demigod being controlled by the Ancient Colossal for his own joy."
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_mob_guardian_of_abyss",
+    "title": "Guardian of Abyss",
+    "subtitle": "Bestiary • Mythic",
+    "lines": [
+      "The Throne Room",
+      "X: -309, Y: 82, Z: 929",
+      "A puppetered shell of a demigod being controlled by the Ancient Colossal for his own joy."
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_mob_necromancer's_student",
+    "title": "Necromancer's Student",
+    "subtitle": "Bestiary • Mythic",
+    "lines": [
+      "The Throne Room",
+      "X: -309, Y: 82, Z: 929",
+      "A puppetered shell of a demigod being controlled by the Ancient Colossal for his own joy."
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_mob_ascended_astral_being",
+    "title": "Ascended Astral Being",
+    "subtitle": "Bestiary • Mythic",
+    "lines": [
+      "The Throne Room",
+      "X: -309, Y: 82, Z: 929",
+      "A puppetered shell of a demigod being controlled by the Ancient Colossal for his own joy."
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_mob_the_being_of_no_names",
+    "title": "The Being of no Names",
+    "subtitle": "Bestiary • Mythic",
+    "lines": [
+      "The Throne Room",
+      "X: -309, Y: 82, Z: 929",
+      "A puppetered shell of a demigod being controlled by the Ancient Colossal for his own joy."
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_mob_reaper_of_the_cosmos",
+    "title": "Reaper of the Cosmos",
+    "subtitle": "Bestiary • Mythic",
+    "lines": [
+      "The Throne Room",
+      "X: -309, Y: 82, Z: 929",
+      "A puppetered shell of a demigod being controlled by the Ancient Colossal for his own joy."
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_mob_defensive_overlord",
+    "title": "Defensive Overlord",
+    "subtitle": "Bestiary • Mythic",
+    "lines": [
+      "The Throne Room",
+      "X: -309, Y: 82, Z: 929",
+      "A puppetered shell of a demigod being controlled by the Ancient Colossal for his own joy."
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_mob_death_seeker",
+    "title": "Death Seeker",
+    "subtitle": "Bestiary • Mythic",
+    "lines": [
+      "The Throne Room",
+      "X: -309, Y: 82, Z: 929",
+      "An ancient necromancer, seeking to expand his army! Works for the Ancient Colossal."
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_mob_flame_bringer's_minion",
+    "title": "Flame Bringer's Minion",
+    "subtitle": "Bestiary • Legendary",
+    "lines": [
+      "The Throne Room",
+      "X: -309, Y: 82, Z: 929",
+      "A hollow being of fire, born from the Flame Bringers magical abilities!"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_mob_flame_bringer",
+    "title": "Flame Bringer",
+    "subtitle": "Bestiary • Mythic",
+    "lines": [
+      "The Throne Room",
+      "X: -309, Y: 82, Z: 929",
+      "The Ancient Colossals favorite disciple! Raised up from birth this guy has something to prove!"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_mob_mossy_strider",
+    "title": "Mossy Strider",
+    "subtitle": "Bestiary • Epic",
+    "lines": [
+      "Astralwave Lake",
+      "X: -344, Y: 82, Z: 778",
+      "8 HP • 1 base damage",
+      "Fishing Power 2+ • 6 hook XP • 7.5 kill XP",
+      "One equally likely fish per kill.",
+      "A creepy little guy who sweeps the depths of the lake, scavenging for any scraps!",
+      "Drops • Raw Cod, Raw Chub, Raw Carp, Raw Herring, Mossy Lakegrass"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_mob_river_feeder",
+    "title": "River Feeder",
+    "subtitle": "Bestiary • Epic",
+    "lines": [
+      "Far Delta River",
+      "12 HP • 2 base damage",
+      "Fishing Power 2+ • 11.5 hook XP • 15.5 kill XP",
+      "One equally likely fish per kill.",
+      "As much as the town people want to hate him the materials he digs up from the bottom of the river contribute to the economy greatly!",
+      "Drops • Sunfish, Vampire Squid, Raw Herring, Riverbed Material, Sea Pickle"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_mob_riptide_walker",
+    "title": "Riptide Walker",
+    "subtitle": "Bestiary • Epic",
+    "lines": [
+      "Surface Fishing Spots",
+      "20 HP • 2 base damage",
+      "Fishing Power 4+ • 12 hook XP • 25 kill XP",
+      "Lootshare • Deal at least 1 damage.",
+      "A ferocious beast that loves to ride the ripples of the tide.",
+      "Drops • Riptide Scale"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_mob_refractal_champion",
+    "title": "Refractal Champion",
+    "subtitle": "Bestiary • Epic",
+    "lines": [
+      "Surface Fishing Spots",
+      "40 HP • 2 base damage",
+      "Fishing Power 4+ • 30 hook XP • 150 kill XP",
+      "Lootshare • Deal at least 2 damage.",
+      "A beast in the water world! Earned it's name by defeating all the other sea creatures on the surface in a... hotdog eating contest...?",
+      "Drops • Refractal Shard"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_mob_ice_skater",
+    "title": "Ice Skater",
+    "subtitle": "Bestiary • Epic",
+    "lines": [
+      "Surface Fishing Spots",
+      "35 HP • 3 base damage",
+      "Fishing Power 4+ • 75 hook XP • 50 kill XP",
+      "Winter Event • 51% of eligible Riptide Walker rolls",
+      "Riptide walkers gay cousin!",
+      "Drops • Snowball, Present, Proficiently Terrestrial Melon, Riptide Scale"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_mob_cavernous_lurker",
+    "title": "Cavernous Lurker",
+    "subtitle": "Bestiary • Epic",
+    "lines": [
+      "Abyssal Waters",
+      "X: -265, Y: 38, Z: 807",
+      "55 HP • 2 base damage",
+      "Fishing Power 6+ • 80 hook XP • 225 kill XP",
+      "50% fish roll, then one of four equally likely catches.",
+      "A being made from void and aspects of another time.",
+      "Drops • Anglerfish, Abyssalfish, Blobfish, Jellyfish, Dark Obelisk"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_mob_abyssal_guardian",
+    "title": "Abyssal Guardian",
+    "subtitle": "Bestiary • Legendary",
+    "lines": [
+      "Abyssal Waters",
+      "X: -274, Y: 38, Z: 807",
+      "80 HP • 4 base damage",
+      "Fishing Power 7+ • 300 hook XP • 1000 kill XP",
+      "Requires Fishing Level 19.",
+      "A ferocious beast lurking within the depths of the Abyssal Waters, known for its dark complexion and mysterious plating.",
+      "Drops • Fragment of the Abyss"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_mob_underwater_krampus",
+    "title": "Underwater Krampus",
+    "subtitle": "Bestiary • Legendary",
+    "lines": [
+      "Abyssal Waters",
+      "X: -274, Y: 38, Z: 807",
+      "125 HP • 6 base damage",
+      "Fishing Power 8+ • 300 hook XP • 1250 kill XP",
+      "Winter Event • 51% of eligible Abyssal Guardian rolls",
+      "Since all the children died in the war, the krampus spends it's time during winter bringing flowers to the corpses thrown into the waters. Dark!",
+      "Drops • Solid Ice, Snowball, Present, Proficiently Terrestrial Melon, Fragment of the Abyss"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_mob_hallucinogenic_nightmare",
+    "title": "Hallucinogenic Nightmare",
+    "subtitle": "Bestiary • Mythic",
+    "lines": [
+      "Pale Gardens",
+      "X: -485, Y: 81, Z: 699",
+      "150 HP • 6 base damage",
+      "Fishing Power 10+ • 500 hook XP • 2750 kill XP",
+      "Fishing Level 25 required for rewards.",
+      "A sea creature so hideous it literally learned to warp reality using the heart of the pale woods, masking its presence in reality.",
+      "Drops • Hallucinogenic Core"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_mob_frostbound_strider",
+    "title": "Frostbound Strider",
+    "subtitle": "Bestiary • Epic",
+    "lines": [
+      "Astralwave Lake",
+      "12 HP • 2 base damage",
+      "Fishing Power 2+ • 9 hook XP • 12 kill XP",
+      "Winter Event • 35% of eligible Mossy Strider rolls",
+      "A chilly little scavenger that digs through the lakebed for scraps frozen in the mud.",
+      "Drops • Raw Cod, Raw Chub, Raw Carp, Raw Herring, Mossy Lakegrass, Snowball, Present, Proficiently Terrestrial Melon"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_mob_rimewater_feeder",
+    "title": "Rimewater Feeder",
+    "subtitle": "Bestiary • Epic",
+    "lines": [
+      "Far Delta River",
+      "16 HP • 2 base damage",
+      "Fishing Power 2+ • 16 hook XP • 25 kill XP",
+      "Winter Event • 35% of eligible River Feeder rolls",
+      "Even a frozen river cannot stop this fellow from digging up treasures from the riverbed.",
+      "Drops • Sunfish, Vampire Squid, Raw Herring, Riverbed Material, Sea Pickle, Snowball, Present, Proficiently Terrestrial Melon"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_mob_glacial_champion",
+    "title": "Glacial Champion",
+    "subtitle": "Bestiary • Epic",
+    "lines": [
+      "Surface Fishing Spots",
+      "55 HP • 3 base damage",
+      "Fishing Power 4+ • 45 hook XP • 200 kill XP",
+      "Winter Event • 35% of eligible Refractal Champion rolls",
+      "The champion of frozen waters! Rumor has it that its greatest victory was in a snowball fight.",
+      "Drops • Refractal Shard, Snowball, Present, Proficiently Terrestrial Melon"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_mob_frostveil_lurker",
+    "title": "Frostveil Lurker",
+    "subtitle": "Bestiary • Epic",
+    "lines": [
+      "Abyssal Waters",
+      "70 HP • 3 base damage",
+      "Fishing Power 6+ • 115 hook XP • 325 kill XP",
+      "Winter Event • 35% of eligible Cavernous Lurker rolls",
+      "A creature of the deep wrapped in frost and shadows. Even the void feels cold now.",
+      "Drops • Anglerfish, Abyssalfish, Blobfish, Jellyfish, Dark Obelisk, Snowball, Present, Proficiently Terrestrial Melon"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_mob_permafrost_nightmare",
+    "title": "Permafrost Nightmare",
+    "subtitle": "Bestiary • Mythic",
+    "lines": [
+      "Pale Gardens",
+      "200 HP • 8 base damage",
+      "Fishing Power 10+ • 650 hook XP • 3500 kill XP",
+      "Winter Event • 35% of eligible Hallucinogenic Nightmare rolls",
+      "A nightmare buried beneath the frozen pale woods. Not even winter can quell its uneasy dreams.",
+      "Drops • Hallucinogenic Core, Solid Ice, Snowball, Present, Proficiently Terrestrial Melon"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_mob_goblin_royal_guard",
+    "title": "Goblin Royal Guard",
+    "subtitle": "Bestiary • Legendary",
+    "lines": [
+      "Goblin Underbelly",
+      "X: -221, Y: 72, Z: 789",
+      "1,400 HP • 13 base damage • 1,750 XP",
+      "Begin Memories of the Depths to enter.",
+      "An elite guardian of the Goblin Underbelly, trained in shield charges and devastating ground slams.",
+      "Drops • Goblin Soulbone"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_mob_goblin_warcaller",
+    "title": "Goblin Warcaller",
+    "subtitle": "Bestiary • Legendary",
+    "lines": [
+      "Goblin Underbelly",
+      "1,400 HP • 13 base damage • 1,750 XP",
+      "Begin Memories of the Depths to enter.",
+      "A Goblin Underbelly guard whose horn rally inspires nearby guards. Strike during its windup to disrupt the rally.",
+      "Drops • Goblin Soulbone"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "bestiary_mob_goblin_royalty",
+    "title": "Goblin Royalty",
+    "subtitle": "Bestiary • Mythic",
+    "lines": [
+      "Goblin Keep",
+      "5,500 HP • 16 base damage • 7,900 XP",
+      "Begin Memories of the Depths to enter.",
+      "The ruler beneath the Goblin Holdout. Its royal techniques grow more dangerous as its health falls.",
+      "Drops • Goblin Soulsteel"
+    ],
+    "inputs": [],
+    "related": [
+      "quest_tracker"
+    ]
+  },
+  {
+    "id": "hex_fishing_iron",
+    "title": "Fishing Iron",
+    "subtitle": "The Hex",
+    "lines": [
+      "Fishing rods",
+      "+1.5% Fishing Speed per use",
+      "Limit • 3 per item",
+      "Apply via The Hex.",
+      "Journey • Free from The Hex after researching this material."
+    ],
+    "inputs": [
+      {
+        "id": "fishing_iron",
+        "count": 1
+      }
+    ],
+    "related": [
+      "abyssal_fishing_rod",
+      "angler_fishing_rod",
+      "blob_fishing_rod",
+      "bloody_fishing_rod",
+      "boring_fishing_rod",
+      "carp_fishing_rod",
+      "chub_fishing_rod",
+      "cod_fishing_rod",
+      "fragmented_fishing_rod",
+      "goblin_iron_fishing_rod",
+      "hallucinogenic_fishing_rod",
+      "herring_fishing_rod",
+      "jelly_fishing_rod",
+      "pale_fishing_rod",
+      "refractal_fishing_rod",
+      "riptide_fishing_rod",
+      "stinger_fishing_rod",
+      "sunfish_fishing_rod"
+    ]
+  },
+  {
+    "id": "hex_fossil_pickhead",
+    "title": "Fossil Pickhead",
+    "subtitle": "The Hex",
+    "lines": [
+      "Mining pickaxes and drills",
+      "+4 Mining Fortune per use",
+      "Limit • 3 per item",
+      "Apply via The Hex.",
+      "Journey • Free from The Hex after researching this material."
+    ],
+    "inputs": [
+      {
+        "id": "fossil_pickhead",
+        "count": 1
+      }
+    ],
+    "related": [
+      "basic_drill",
+      "coalbliterator_drill",
+      "cobalt_pickaxe",
+      "copper_pickaxe",
+      "coreinfused_pickaxe",
+      "diamond_drill",
+      "gemstone_drill",
+      "gemstone_pickaxe",
+      "gold_pickaxe",
+      "infernal_drill",
+      "infernal_pickaxe",
+      "iron_pickaxe",
+      "lapis_drill",
+      "mithril_drill",
+      "nickel_drill",
+      "overly_plated_drill",
+      "redstone_drill",
+      "redstone_pickaxe",
+      "steelrefined_pickaxe",
+      "tungsten_pickaxe"
+    ]
+  },
+  {
+    "id": "hex_amber_lure",
+    "title": "Amber Lure",
+    "subtitle": "The Hex",
+    "lines": [
+      "Fishing rods",
+      "+0.3% Fishing Luck per use",
+      "Limit • 2 per item",
+      "Apply via The Hex.",
+      "Journey • Free from The Hex after researching this material."
+    ],
+    "inputs": [
+      {
+        "id": "amber_lure",
+        "count": 1
+      }
+    ],
+    "related": [
+      "abyssal_fishing_rod",
+      "angler_fishing_rod",
+      "blob_fishing_rod",
+      "bloody_fishing_rod",
+      "boring_fishing_rod",
+      "carp_fishing_rod",
+      "chub_fishing_rod",
+      "cod_fishing_rod",
+      "fragmented_fishing_rod",
+      "goblin_iron_fishing_rod",
+      "hallucinogenic_fishing_rod",
+      "herring_fishing_rod",
+      "jelly_fishing_rod",
+      "pale_fishing_rod",
+      "refractal_fishing_rod",
+      "riptide_fishing_rod",
+      "stinger_fishing_rod",
+      "sunfish_fishing_rod"
+    ]
+  },
+  {
+    "id": "hex_deepwater_catalyst",
+    "title": "Deepwater Catalyst",
+    "subtitle": "The Hex",
+    "lines": [
+      "Magic or ability weapons",
+      "+1 Intelligence per use",
+      "Limit • 4 per item",
+      "Apply via The Hex.",
+      "Journey • Free from The Hex after researching this material."
+    ],
+    "inputs": [
+      {
+        "id": "deepwater_catalyst",
+        "count": 1
+      }
+    ],
+    "related": [
+      "ancestral_scepter_wand",
+      "arachnid_shortbow",
+      "blood_infused_speedy_sword",
+      "blood_soaked_wand",
+      "bubble_wand",
+      "corrupt_nature_wand",
+      "crowncleaver_sword",
+      "cursed_wand",
+      "dark_auction_parry_sword",
+      "domain_wand",
+      "doombringer",
+      "energetic_hollow_wand",
+      "energetic_vampiric_staff",
+      "forgotten_sword",
+      "fossilized_wand",
+      "frosted_over_dagger",
+      "goblin_soul_wand",
+      "godly_healing_wand",
+      "godly_hollow_wand",
+      "godly_wand",
+      "hollow_wand",
+      "ice_wand",
+      "infinity_wand",
+      "iron_weighted_wand",
+      "kingspiercer_shortbow",
+      "mutton_club",
+      "nature_wand",
+      "pale_greatsword",
+      "refractal_wand",
+      "rekindled_wand",
+      "rough_pale_sword",
+      "royalty_foil",
+      "speedy_sword",
+      "talisman_infused_shortbow",
+      "the_sting",
+      "vampiric_staff",
+      "waterfury_sword",
+      "waterfury_wand",
+      "wooden_wand"
+    ]
+  },
+  {
+    "id": "hex_spruce_grip",
+    "title": "Spruce Grip",
+    "subtitle": "The Hex",
+    "lines": [
+      "Mining pickaxes and drills",
+      "+3 Mining Fortune per use",
+      "Limit • 2 per item",
+      "Apply via The Hex.",
+      "Journey • Free from The Hex after researching this material."
+    ],
+    "inputs": [
+      {
+        "id": "spruce_grip",
+        "count": 1
+      }
+    ],
+    "related": [
+      "basic_drill",
+      "coalbliterator_drill",
+      "cobalt_pickaxe",
+      "copper_pickaxe",
+      "coreinfused_pickaxe",
+      "diamond_drill",
+      "gemstone_drill",
+      "gemstone_pickaxe",
+      "gold_pickaxe",
+      "infernal_drill",
+      "infernal_pickaxe",
+      "iron_pickaxe",
+      "lapis_drill",
+      "mithril_drill",
+      "nickel_drill",
+      "overly_plated_drill",
+      "redstone_drill",
+      "redstone_pickaxe",
+      "steelrefined_pickaxe",
+      "tungsten_pickaxe"
+    ]
+  },
+  {
+    "id": "hex_goblin_hook",
+    "title": "Goblin Hook",
+    "subtitle": "The Hex",
+    "lines": [
+      "Fishing rods",
+      "+0.5 Fishing Damage per use",
+      "Limit • 2 per item",
+      "Apply via The Hex.",
+      "Journey • Free from The Hex after researching this material."
+    ],
+    "inputs": [
+      {
+        "id": "goblin_hook",
+        "count": 1
+      }
+    ],
+    "related": [
+      "abyssal_fishing_rod",
+      "angler_fishing_rod",
+      "blob_fishing_rod",
+      "bloody_fishing_rod",
+      "boring_fishing_rod",
+      "carp_fishing_rod",
+      "chub_fishing_rod",
+      "cod_fishing_rod",
+      "fragmented_fishing_rod",
+      "goblin_iron_fishing_rod",
+      "hallucinogenic_fishing_rod",
+      "herring_fishing_rod",
+      "jelly_fishing_rod",
+      "pale_fishing_rod",
+      "refractal_fishing_rod",
+      "riptide_fishing_rod",
+      "stinger_fishing_rod",
+      "sunfish_fishing_rod"
+    ]
+  },
+  {
+    "id": "hex_lapis_sights",
+    "title": "Lapis Sights",
+    "subtitle": "The Hex",
+    "lines": [
+      "Ranged weapons",
+      "+0.25 Arrow Damage per use",
+      "Limit • 2 per item",
+      "Apply via The Hex.",
+      "Journey • Free from The Hex after researching this material."
+    ],
+    "inputs": [
+      {
+        "id": "lapis_sights",
+        "count": 1
+      }
+    ],
+    "related": [
+      "arachnid_shortbow",
+      "blood_soaked_shortbow",
+      "clock_shortbow",
+      "cobalt_shortbow",
+      "copper_shortbow",
+      "energetic_vampiric_shortbow",
+      "fossilized_shortbow",
+      "goblin_soul_shortbow",
+      "ice_shortbow",
+      "iron_weighted_shortbow",
+      "kingspiercer_shortbow",
+      "leaflet_shortbow",
+      "refractal_shortbow",
+      "rekindled_shortbow",
+      "riptide_shortbow",
+      "soul_infused_clock_shortbow",
+      "talisman_infused_shortbow",
+      "vampiric_shortbow",
+      "waterfury_shortbow"
+    ]
+  },
+  {
+    "id": "hex_soulsteel_edge",
+    "title": "Soulsteel Edge",
+    "subtitle": "The Hex",
+    "lines": [
+      "Foraging axes",
+      "+4 Foraging Fortune per use",
+      "Limit • 2 per item",
+      "Apply via The Hex.",
+      "Journey • Free from The Hex after researching this material."
+    ],
+    "inputs": [
+      {
+        "id": "soulsteel_edge",
+        "count": 1
+      }
+    ],
+    "related": [
+      "amalgamated_axe",
+      "dark_oak_refined_axe",
+      "dark_oak_singularity_axe",
+      "enchanted_dark_oak_axe",
+      "enhanced_pale_axe",
+      "enhanced_stone_axe",
+      "magical_axe",
+      "pale_magic_axe",
+      "rough_stone_axe",
+      "rough_wooden_axe",
+      "stone_axe",
+      "wooden_axe"
+    ]
+  },
+  {
+    "id": "hex_divine_spinner",
+    "title": "Divine Spinner",
+    "subtitle": "The Hex",
+    "lines": [
+      "Fishing rods",
+      "+0.5% Sea Creature Chance per use",
+      "Limit • 2 per item",
+      "Apply via The Hex.",
+      "Journey • Free from The Hex after researching this material."
+    ],
+    "inputs": [
+      {
+        "id": "divine_spinner",
+        "count": 1
+      }
+    ],
+    "related": [
+      "abyssal_fishing_rod",
+      "angler_fishing_rod",
+      "blob_fishing_rod",
+      "bloody_fishing_rod",
+      "boring_fishing_rod",
+      "carp_fishing_rod",
+      "chub_fishing_rod",
+      "cod_fishing_rod",
+      "fragmented_fishing_rod",
+      "goblin_iron_fishing_rod",
+      "hallucinogenic_fishing_rod",
+      "herring_fishing_rod",
+      "jelly_fishing_rod",
+      "pale_fishing_rod",
+      "refractal_fishing_rod",
+      "riptide_fishing_rod",
+      "stinger_fishing_rod",
+      "sunfish_fishing_rod"
+    ]
+  },
+  {
+    "id": "hex_refractal_hilt",
+    "title": "Refractal Hilt",
+    "subtitle": "The Hex",
+    "lines": [
+      "Foraging axes",
+      "+2.5 Foraging Fortune per use",
+      "Limit • 4 per item",
+      "Apply via The Hex.",
+      "Journey • Free from The Hex after researching this material."
+    ],
+    "inputs": [
+      {
+        "id": "refractal_hilt",
+        "count": 1
+      }
+    ],
+    "related": [
+      "amalgamated_axe",
+      "dark_oak_refined_axe",
+      "dark_oak_singularity_axe",
+      "enchanted_dark_oak_axe",
+      "enhanced_pale_axe",
+      "enhanced_stone_axe",
+      "magical_axe",
+      "pale_magic_axe",
+      "rough_stone_axe",
+      "rough_wooden_axe",
+      "stone_axe",
+      "wooden_axe"
+    ]
+  },
+  {
+    "id": "hex_tempered_lining",
+    "title": "Tempered Lining",
+    "subtitle": "The Hex",
+    "lines": [
+      "Combat armor",
+      "+0.05 Defense per use",
+      "Limit • 2 per item",
+      "Apply via The Hex.",
+      "Journey • Free from The Hex after researching this material."
+    ],
+    "inputs": [
+      {
+        "id": "tempered_lining",
+        "count": 1
+      }
+    ],
+    "related": [
+      "arachnid_boots",
+      "arachnid_chestplate",
+      "arachnid_helmet",
+      "arachnid_leggings",
+      "clock_boots",
+      "clock_chestplate",
+      "clock_helmet",
+      "clock_leggings",
+      "coal_boots",
+      "coal_chestplate",
+      "coal_helmet",
+      "coal_leggings",
+      "cobalt_boots",
+      "cobalt_chestplate",
+      "cobalt_helmet",
+      "cobalt_leggings",
+      "copper_boots",
+      "copper_chestplate",
+      "copper_helmet",
+      "copper_leggings",
+      "corrupt_boots",
+      "corrupt_chestplate",
+      "corrupt_helmet",
+      "corrupt_leggings",
+      "dress_pants",
+      "energetic_vampiric_boots",
+      "energetic_vampiric_chestplate",
+      "energetic_vampiric_helmet",
+      "energetic_vampiric_leggings",
+      "fallen_godly_boots",
+      "fallen_godly_breastmail",
+      "fallen_godly_helm",
+      "fallen_godly_legs",
+      "flamin_hot_boots",
+      "flamin_hot_chestplate",
+      "flamin_hot_helmet",
+      "flamin_hot_leggings",
+      "formal_overcoat",
+      "frostbitten_boots",
+      "frostbitten_chestplate",
+      "frostbitten_helm",
+      "frostbitten_leggings",
+      "goblin_iron_boots",
+      "goblin_iron_chestplate",
+      "goblin_iron_helmet",
+      "goblin_iron_leggings",
+      "goblin_soul_boots",
+      "goblin_soul_chestplate",
+      "goblin_soul_helmet",
+      "goblin_soul_leggings",
+      "gold_boots",
+      "gold_chestplate",
+      "gold_helmet",
+      "gold_leggings",
+      "imperials_bandana",
+      "iron_boots",
+      "iron_chestplate",
+      "iron_helmet",
+      "iron_leggings",
+      "leaflet_boots",
+      "leaflet_chestplate",
+      "leaflet_helmet",
+      "leaflet_leggings",
+      "leather_dress_shoes",
+      "magical_pale_boots",
+      "magical_pale_chestplate",
+      "magical_pale_helmet",
+      "magical_pale_leggings",
+      "padded_goblin_boots",
+      "padded_goblin_chestplate",
+      "padded_goblin_helmet",
+      "padded_goblin_leggings",
+      "pale_skeletal_boots",
+      "pale_skeletal_chestplate",
+      "pale_skeletal_helmet",
+      "pale_skeletal_leggings",
+      "pig_hide_boots",
+      "pig_hide_chestplate",
+      "pig_hide_helmet",
+      "pig_hide_leggings",
+      "royal_boots",
+      "royal_chestplate",
+      "royal_crown",
+      "royal_deadeye_boots",
+      "royal_deadeye_chestplate",
+      "royal_deadeye_helmet",
+      "royal_deadeye_leggings",
+      "royal_leggings",
+      "royal_oracle_boots",
+      "royal_oracle_chestplate",
+      "royal_oracle_helmet",
+      "royal_oracle_leggings",
+      "royal_vanguard_boots",
+      "royal_vanguard_chestplate",
+      "royal_vanguard_helmet",
+      "royal_vanguard_leggings",
+      "soul_infused_clock_boots",
+      "soul_infused_clock_chestplate",
+      "soul_infused_clock_helmet",
+      "soul_infused_clock_leggings",
+      "stone_boots",
+      "stone_chestplate",
+      "stone_helmet",
+      "stone_leggings",
+      "toxin_boots",
+      "toxin_chestplate",
+      "toxin_helmet",
+      "toxin_leggings",
+      "tuxedo_top",
+      "vampiric_boots",
+      "vampiric_chestplate",
+      "vampiric_helmet",
+      "vampiric_leggings",
+      "wooden_boots",
+      "wooden_chestplate",
+      "wooden_helmet",
+      "wooden_leggings",
+      "wool_boots",
+      "wool_chestplate",
+      "wool_helmet",
+      "wool_leggings"
+    ]
+  },
+  {
+    "id": "hex_casting_line",
+    "title": "Casting Line",
+    "subtitle": "The Hex",
+    "lines": [
+      "Fishing rods",
+      "+0.2 Fishing Pull per use",
+      "Limit • 5 per item",
+      "Apply via The Hex.",
+      "Journey • Free from The Hex after researching this material."
+    ],
+    "inputs": [
+      {
+        "id": "casting_line",
+        "count": 1
+      }
+    ],
+    "related": [
+      "abyssal_fishing_rod",
+      "angler_fishing_rod",
+      "blob_fishing_rod",
+      "bloody_fishing_rod",
+      "boring_fishing_rod",
+      "carp_fishing_rod",
+      "chub_fishing_rod",
+      "cod_fishing_rod",
+      "fragmented_fishing_rod",
+      "goblin_iron_fishing_rod",
+      "hallucinogenic_fishing_rod",
+      "herring_fishing_rod",
+      "jelly_fishing_rod",
+      "pale_fishing_rod",
+      "refractal_fishing_rod",
+      "riptide_fishing_rod",
+      "stinger_fishing_rod",
+      "sunfish_fishing_rod"
+    ]
+  },
+  {
+    "id": "hex_thermal_filament",
+    "title": "Thermal Filament",
+    "subtitle": "The Hex",
+    "lines": [
+      "Armor",
+      "-0.25% Smithing Time per use",
+      "Limit • 2 per item",
+      "Apply via The Hex.",
+      "Journey • Free from The Hex after researching this material."
+    ],
+    "inputs": [
+      {
+        "id": "thermal_filament",
+        "count": 1
+      }
+    ],
+    "related": [
+      "abyssal_boots",
+      "abyssal_chestplate",
+      "abyssal_helmet",
+      "abyssal_leggings",
+      "advanced_gardener_boots",
+      "advanced_gardener_chestplate",
+      "advanced_gardener_helmet",
+      "advanced_gardener_leggings",
+      "advanced_mining_cape",
+      "advanced_smithing_cape",
+      "arachnid_boots",
+      "arachnid_chestplate",
+      "arachnid_helmet",
+      "arachnid_leggings",
+      "bark_boots",
+      "bark_chestplate",
+      "bark_helmet",
+      "bark_pants",
+      "bloody_fish_skin_boots",
+      "bloody_fish_skin_chestplate",
+      "bloody_fish_skin_helmet",
+      "bloody_fish_skin_leggings",
+      "clock_boots",
+      "clock_chestplate",
+      "clock_helmet",
+      "clock_leggings",
+      "coal_boots",
+      "coal_chestplate",
+      "coal_helmet",
+      "coal_leggings",
+      "cobalt_boots",
+      "cobalt_chestplate",
+      "cobalt_helmet",
+      "cobalt_leggings",
+      "copper_boots",
+      "copper_chestplate",
+      "copper_helmet",
+      "copper_leggings",
+      "corrupt_boots",
+      "corrupt_chestplate",
+      "corrupt_helmet",
+      "corrupt_leggings",
+      "dark_oak_boots",
+      "dark_oak_chestplate",
+      "dark_oak_helmet",
+      "dark_oak_leggings",
+      "decent_mining_boots",
+      "decent_mining_chestplate",
+      "decent_mining_helmet",
+      "decent_mining_leggings",
+      "diamond_boots",
+      "diamond_chestplate",
+      "diamond_helmet",
+      "diamond_leggings",
+      "dress_pants",
+      "elite_mining_boots",
+      "elite_mining_chestplate",
+      "elite_mining_helmet",
+      "elite_mining_leggings",
+      "energetic_vampiric_boots",
+      "energetic_vampiric_chestplate",
+      "energetic_vampiric_helmet",
+      "energetic_vampiric_leggings",
+      "error_cape",
+      "fallen_godly_boots",
+      "fallen_godly_breastmail",
+      "fallen_godly_helm",
+      "fallen_godly_legs",
+      "fish_skin_boots",
+      "fish_skin_chestplate",
+      "fish_skin_helmet",
+      "fish_skin_leggings",
+      "fishermans_boots",
+      "fishermans_cap",
+      "fishermans_pants",
+      "fishermans_top",
+      "fishing_cape",
+      "flamin_hot_boots",
+      "flamin_hot_chestplate",
+      "flamin_hot_helmet",
+      "flamin_hot_leggings",
+      "foraging_cape",
+      "foraging_master_boots",
+      "foraging_master_helmet",
+      "foraging_master_leggings",
+      "formal_overcoat",
+      "fragmented_boots",
+      "fragmented_helmet",
+      "fragmented_leggings",
+      "frostbitten_boots",
+      "frostbitten_chestplate",
+      "frostbitten_helm",
+      "frostbitten_leggings",
+      "gardening_boots",
+      "gardening_chestplate",
+      "gardening_helmet",
+      "gardening_leggings",
+      "gemstone_boots",
+      "gemstone_chestplate",
+      "gemstone_helmet",
+      "gemstone_leggings",
+      "glowing_dark_oak_boots",
+      "glowing_dark_oak_chestplate",
+      "glowing_dark_oak_helmet",
+      "glowing_dark_oak_leggings",
+      "glowing_spruce_boots",
+      "glowing_spruce_chestplate",
+      "glowing_spruce_helmet",
+      "glowing_spruce_leggings",
+      "goblin_iron_boots",
+      "goblin_iron_chestplate",
+      "goblin_iron_helmet",
+      "goblin_iron_leggings",
+      "goblin_soul_boots",
+      "goblin_soul_chestplate",
+      "goblin_soul_helmet",
+      "goblin_soul_leggings",
+      "godly_mining_boots",
+      "godly_mining_chestplate",
+      "godly_mining_helmet",
+      "godly_mining_leggings",
+      "gold_boots",
+      "gold_chestplate",
+      "gold_helmet",
+      "gold_leggings",
+      "hallucinogenic_boots",
+      "hallucinogenic_chestplate",
+      "hallucinogenic_helmet",
+      "hallucinogenic_leggings",
+      "icicle_boots",
+      "icicle_helmet",
+      "icicle_leggings",
+      "imperials_bandana",
+      "infernal_boots",
+      "infernal_chestplate",
+      "infernal_helmet",
+      "infernal_leggings",
+      "insane_mining_boots",
+      "insane_mining_chestplate",
+      "insane_mining_helmet",
+      "insane_mining_leggings",
+      "intricate_mining_boots",
+      "intricate_mining_chestplate",
+      "intricate_mining_helmet",
+      "intricate_mining_leggings",
+      "iron_boots",
+      "iron_chestplate",
+      "iron_helmet",
+      "iron_leggings",
+      "jellyfish_boots",
+      "jellyfish_chestplate",
+      "jellyfish_helmet",
+      "jellyfish_leggings",
+      "lapis_boots",
+      "lapis_chestplate",
+      "lapis_helmet",
+      "lapis_leggings",
+      "leaflet_boots",
+      "leaflet_chestplate",
+      "leaflet_helmet",
+      "leaflet_leggings",
+      "leather_dress_shoes",
+      "light_mining_boots",
+      "light_mining_chestplate",
+      "light_mining_helmet",
+      "light_mining_leggings",
+      "lucky_fish_skin_boots",
+      "lucky_fish_skin_chestplate",
+      "lucky_fish_skin_helmet",
+      "lucky_fish_skin_leggings",
+      "magical_chestplate",
+      "magical_pale_boots",
+      "magical_pale_chestplate",
+      "magical_pale_helmet",
+      "magical_pale_leggings",
+      "medicore_mining_boots",
+      "medicore_mining_chestplate",
+      "medicore_mining_helmet",
+      "medicore_mining_leggings",
+      "mining_cape",
+      "mithril_boots",
+      "mithril_chestplate",
+      "mithril_helmet",
+      "mithril_leggings",
+      "nickel_boots",
+      "nickel_chestplate",
+      "nickel_helmet",
+      "nickel_leggings",
+      "old_pants",
+      "padded_goblin_boots",
+      "padded_goblin_chestplate",
+      "padded_goblin_helmet",
+      "padded_goblin_leggings",
+      "pale_oak_boots",
+      "pale_oak_chestplate",
+      "pale_oak_helmet",
+      "pale_oak_leggings",
+      "pale_skeletal_boots",
+      "pale_skeletal_chestplate",
+      "pale_skeletal_helmet",
+      "pale_skeletal_leggings",
+      "pig_hide_boots",
+      "pig_hide_chestplate",
+      "pig_hide_helmet",
+      "pig_hide_leggings",
+      "rare_fish_skin_boots",
+      "rare_fish_skin_chestplate",
+      "rare_fish_skin_helmet",
+      "rare_fish_skin_leggings",
+      "redstone_boots",
+      "redstone_chestplate",
+      "redstone_helmet",
+      "redstone_leggings",
+      "refined_pale_oak_boots",
+      "refined_pale_oak_chestplate",
+      "refined_pale_oak_helmet",
+      "refined_pale_oak_leggings",
+      "refractal_boots",
+      "refractal_chestplate",
+      "refractal_helmet",
+      "refractal_leggings",
+      "riptide_boots",
+      "riptide_chestplate",
+      "riptide_helmet",
+      "riptide_leggings",
+      "royal_boots",
+      "royal_chestplate",
+      "royal_crown",
+      "royal_deadeye_boots",
+      "royal_deadeye_chestplate",
+      "royal_deadeye_helmet",
+      "royal_deadeye_leggings",
+      "royal_leggings",
+      "royal_miners_crown",
+      "royal_oracle_boots",
+      "royal_oracle_chestplate",
+      "royal_oracle_helmet",
+      "royal_oracle_leggings",
+      "royal_vanguard_boots",
+      "royal_vanguard_chestplate",
+      "royal_vanguard_helmet",
+      "royal_vanguard_leggings",
+      "santa_hat",
+      "singularity_dark_oak_boots",
+      "singularity_dark_oak_chestplate",
+      "singularity_dark_oak_helmet",
+      "singularity_dark_oak_leggings",
+      "singularity_spruce_boots",
+      "singularity_spruce_chestplate",
+      "singularity_spruce_helmet",
+      "singularity_spruce_leggings",
+      "smithing_cape",
+      "soul_infused_clock_boots",
+      "soul_infused_clock_chestplate",
+      "soul_infused_clock_helmet",
+      "soul_infused_clock_leggings",
+      "spruce_boots",
+      "spruce_chestplate",
+      "spruce_helmet",
+      "spruce_leggings",
+      "stinger_boots",
+      "stinger_chestplate",
+      "stinger_helmet",
+      "stinger_leggings",
+      "stone_boots",
+      "stone_chestplate",
+      "stone_helmet",
+      "stone_leggings",
+      "the_holy_helmet",
+      "toxin_boots",
+      "toxin_chestplate",
+      "toxin_helmet",
+      "toxin_leggings",
+      "tuxedo_top",
+      "undead_bandit_mage_boots",
+      "undead_bandit_mage_helmet",
+      "vampiric_boots",
+      "vampiric_chestplate",
+      "vampiric_helmet",
+      "vampiric_leggings",
+      "vision_boots",
+      "vision_chestplate",
+      "vision_helmet",
+      "vision_leggings",
+      "wooden_boots",
+      "wooden_chestplate",
+      "wooden_helmet",
+      "wooden_leggings",
+      "wool_boots",
+      "wool_chestplate",
+      "wool_helmet",
+      "wool_leggings"
+    ]
+  },
+  {
+    "id": "hex_verdant_stitch",
+    "title": "Verdant Stitch",
+    "subtitle": "The Hex",
+    "lines": [
+      "Combat armor",
+      "+0.01 HP Regen per use",
+      "Limit • 2 per item",
+      "Apply via The Hex.",
+      "Journey • Free from The Hex after researching this material."
+    ],
+    "inputs": [
+      {
+        "id": "verdant_stitch",
+        "count": 1
+      }
+    ],
+    "related": [
+      "arachnid_boots",
+      "arachnid_chestplate",
+      "arachnid_helmet",
+      "arachnid_leggings",
+      "clock_boots",
+      "clock_chestplate",
+      "clock_helmet",
+      "clock_leggings",
+      "coal_boots",
+      "coal_chestplate",
+      "coal_helmet",
+      "coal_leggings",
+      "cobalt_boots",
+      "cobalt_chestplate",
+      "cobalt_helmet",
+      "cobalt_leggings",
+      "copper_boots",
+      "copper_chestplate",
+      "copper_helmet",
+      "copper_leggings",
+      "corrupt_boots",
+      "corrupt_chestplate",
+      "corrupt_helmet",
+      "corrupt_leggings",
+      "dress_pants",
+      "energetic_vampiric_boots",
+      "energetic_vampiric_chestplate",
+      "energetic_vampiric_helmet",
+      "energetic_vampiric_leggings",
+      "fallen_godly_boots",
+      "fallen_godly_breastmail",
+      "fallen_godly_helm",
+      "fallen_godly_legs",
+      "flamin_hot_boots",
+      "flamin_hot_chestplate",
+      "flamin_hot_helmet",
+      "flamin_hot_leggings",
+      "formal_overcoat",
+      "frostbitten_boots",
+      "frostbitten_chestplate",
+      "frostbitten_helm",
+      "frostbitten_leggings",
+      "goblin_iron_boots",
+      "goblin_iron_chestplate",
+      "goblin_iron_helmet",
+      "goblin_iron_leggings",
+      "goblin_soul_boots",
+      "goblin_soul_chestplate",
+      "goblin_soul_helmet",
+      "goblin_soul_leggings",
+      "gold_boots",
+      "gold_chestplate",
+      "gold_helmet",
+      "gold_leggings",
+      "imperials_bandana",
+      "iron_boots",
+      "iron_chestplate",
+      "iron_helmet",
+      "iron_leggings",
+      "leaflet_boots",
+      "leaflet_chestplate",
+      "leaflet_helmet",
+      "leaflet_leggings",
+      "leather_dress_shoes",
+      "magical_pale_boots",
+      "magical_pale_chestplate",
+      "magical_pale_helmet",
+      "magical_pale_leggings",
+      "padded_goblin_boots",
+      "padded_goblin_chestplate",
+      "padded_goblin_helmet",
+      "padded_goblin_leggings",
+      "pale_skeletal_boots",
+      "pale_skeletal_chestplate",
+      "pale_skeletal_helmet",
+      "pale_skeletal_leggings",
+      "pig_hide_boots",
+      "pig_hide_chestplate",
+      "pig_hide_helmet",
+      "pig_hide_leggings",
+      "royal_boots",
+      "royal_chestplate",
+      "royal_crown",
+      "royal_deadeye_boots",
+      "royal_deadeye_chestplate",
+      "royal_deadeye_helmet",
+      "royal_deadeye_leggings",
+      "royal_leggings",
+      "royal_oracle_boots",
+      "royal_oracle_chestplate",
+      "royal_oracle_helmet",
+      "royal_oracle_leggings",
+      "royal_vanguard_boots",
+      "royal_vanguard_chestplate",
+      "royal_vanguard_helmet",
+      "royal_vanguard_leggings",
+      "soul_infused_clock_boots",
+      "soul_infused_clock_chestplate",
+      "soul_infused_clock_helmet",
+      "soul_infused_clock_leggings",
+      "stone_boots",
+      "stone_chestplate",
+      "stone_helmet",
+      "stone_leggings",
+      "toxin_boots",
+      "toxin_chestplate",
+      "toxin_helmet",
+      "toxin_leggings",
+      "tuxedo_top",
+      "vampiric_boots",
+      "vampiric_chestplate",
+      "vampiric_helmet",
+      "vampiric_leggings",
+      "wooden_boots",
+      "wooden_chestplate",
+      "wooden_helmet",
+      "wooden_leggings",
+      "wool_boots",
+      "wool_chestplate",
+      "wool_helmet",
+      "wool_leggings"
+    ]
+  },
+  {
+    "id": "hex_riptide_fletching",
+    "title": "Riptide Fletching",
+    "subtitle": "The Hex",
+    "lines": [
+      "Ranged weapons",
+      "+0.5 Arrow Damage per use",
+      "Limit • 2 per item",
+      "Apply via The Hex.",
+      "Journey • Free from The Hex after researching this material."
+    ],
+    "inputs": [
+      {
+        "id": "riptide_fletching",
+        "count": 1
+      }
+    ],
+    "related": [
+      "arachnid_shortbow",
+      "blood_soaked_shortbow",
+      "clock_shortbow",
+      "cobalt_shortbow",
+      "copper_shortbow",
+      "energetic_vampiric_shortbow",
+      "fossilized_shortbow",
+      "goblin_soul_shortbow",
+      "ice_shortbow",
+      "iron_weighted_shortbow",
+      "kingspiercer_shortbow",
+      "leaflet_shortbow",
+      "refractal_shortbow",
+      "rekindled_shortbow",
+      "riptide_shortbow",
+      "soul_infused_clock_shortbow",
+      "talisman_infused_shortbow",
+      "vampiric_shortbow",
+      "waterfury_shortbow"
+    ]
+  },
+  {
+    "id": "hex_silken_bootlace",
+    "title": "Silken Bootlace",
+    "subtitle": "The Hex",
+    "lines": [
+      "Boots",
+      "+0.05% Dodge Chance per use",
+      "Limit • 1 per item",
+      "Apply via The Hex.",
+      "Journey • Free from The Hex after researching this material."
+    ],
+    "inputs": [
+      {
+        "id": "silken_bootlace",
+        "count": 1
+      }
+    ],
+    "related": [
+      "abyssal_boots",
+      "advanced_gardener_boots",
+      "arachnid_boots",
+      "bark_boots",
+      "bloody_fish_skin_boots",
+      "clock_boots",
+      "coal_boots",
+      "cobalt_boots",
+      "copper_boots",
+      "corrupt_boots",
+      "dark_oak_boots",
+      "decent_mining_boots",
+      "diamond_boots",
+      "elite_mining_boots",
+      "energetic_vampiric_boots",
+      "fallen_godly_boots",
+      "fish_skin_boots",
+      "fishermans_boots",
+      "flamin_hot_boots",
+      "foraging_master_boots",
+      "fragmented_boots",
+      "frostbitten_boots",
+      "gardening_boots",
+      "gemstone_boots",
+      "glowing_dark_oak_boots",
+      "glowing_spruce_boots",
+      "goblin_iron_boots",
+      "goblin_soul_boots",
+      "godly_mining_boots",
+      "gold_boots",
+      "hallucinogenic_boots",
+      "icicle_boots",
+      "infernal_boots",
+      "insane_mining_boots",
+      "intricate_mining_boots",
+      "iron_boots",
+      "jellyfish_boots",
+      "lapis_boots",
+      "leaflet_boots",
+      "leather_dress_shoes",
+      "light_mining_boots",
+      "lucky_fish_skin_boots",
+      "magical_pale_boots",
+      "medicore_mining_boots",
+      "mithril_boots",
+      "nickel_boots",
+      "padded_goblin_boots",
+      "pale_oak_boots",
+      "pale_skeletal_boots",
+      "pig_hide_boots",
+      "rare_fish_skin_boots",
+      "redstone_boots",
+      "refined_pale_oak_boots",
+      "refractal_boots",
+      "riptide_boots",
+      "royal_boots",
+      "royal_deadeye_boots",
+      "royal_oracle_boots",
+      "royal_vanguard_boots",
+      "singularity_dark_oak_boots",
+      "singularity_spruce_boots",
+      "soul_infused_clock_boots",
+      "spruce_boots",
+      "stinger_boots",
+      "stone_boots",
+      "toxin_boots",
+      "undead_bandit_mage_boots",
+      "vampiric_boots",
+      "vision_boots",
+      "wooden_boots",
+      "wool_boots"
+    ]
+  },
+  {
+    "id": "hex_abyssal_lens",
+    "title": "Abyssal Lens",
+    "subtitle": "The Hex",
+    "lines": [
+      "Magic or ability weapons",
+      "+0.01 Mana Regen per use",
+      "Limit • 8 per item",
+      "Apply via The Hex.",
+      "Journey • Free from The Hex after researching this material."
+    ],
+    "inputs": [
+      {
+        "id": "abyssal_lens",
+        "count": 1
+      }
+    ],
+    "related": [
+      "ancestral_scepter_wand",
+      "arachnid_shortbow",
+      "blood_infused_speedy_sword",
+      "blood_soaked_wand",
+      "bubble_wand",
+      "corrupt_nature_wand",
+      "crowncleaver_sword",
+      "cursed_wand",
+      "dark_auction_parry_sword",
+      "domain_wand",
+      "doombringer",
+      "energetic_hollow_wand",
+      "energetic_vampiric_staff",
+      "forgotten_sword",
+      "fossilized_wand",
+      "frosted_over_dagger",
+      "goblin_soul_wand",
+      "godly_healing_wand",
+      "godly_hollow_wand",
+      "godly_wand",
+      "hollow_wand",
+      "ice_wand",
+      "infinity_wand",
+      "iron_weighted_wand",
+      "kingspiercer_shortbow",
+      "mutton_club",
+      "nature_wand",
+      "pale_greatsword",
+      "refractal_wand",
+      "rekindled_wand",
+      "rough_pale_sword",
+      "royalty_foil",
+      "speedy_sword",
+      "talisman_infused_shortbow",
+      "the_sting",
+      "vampiric_staff",
+      "waterfury_sword",
+      "waterfury_wand",
+      "wooden_wand"
+    ]
+  },
+  {
+    "id": "hex_royal_jelly_seal",
+    "title": "Royal Jelly Seal",
+    "subtitle": "The Hex",
+    "lines": [
+      "Combat armor",
+      "+0.01 Mana Regen per use",
+      "Limit • 2 per item",
+      "Apply via The Hex.",
+      "Journey • Free from The Hex after researching this material."
+    ],
+    "inputs": [
+      {
+        "id": "royal_jelly_seal",
+        "count": 1
+      }
+    ],
+    "related": [
+      "arachnid_boots",
+      "arachnid_chestplate",
+      "arachnid_helmet",
+      "arachnid_leggings",
+      "clock_boots",
+      "clock_chestplate",
+      "clock_helmet",
+      "clock_leggings",
+      "coal_boots",
+      "coal_chestplate",
+      "coal_helmet",
+      "coal_leggings",
+      "cobalt_boots",
+      "cobalt_chestplate",
+      "cobalt_helmet",
+      "cobalt_leggings",
+      "copper_boots",
+      "copper_chestplate",
+      "copper_helmet",
+      "copper_leggings",
+      "corrupt_boots",
+      "corrupt_chestplate",
+      "corrupt_helmet",
+      "corrupt_leggings",
+      "dress_pants",
+      "energetic_vampiric_boots",
+      "energetic_vampiric_chestplate",
+      "energetic_vampiric_helmet",
+      "energetic_vampiric_leggings",
+      "fallen_godly_boots",
+      "fallen_godly_breastmail",
+      "fallen_godly_helm",
+      "fallen_godly_legs",
+      "flamin_hot_boots",
+      "flamin_hot_chestplate",
+      "flamin_hot_helmet",
+      "flamin_hot_leggings",
+      "formal_overcoat",
+      "frostbitten_boots",
+      "frostbitten_chestplate",
+      "frostbitten_helm",
+      "frostbitten_leggings",
+      "goblin_iron_boots",
+      "goblin_iron_chestplate",
+      "goblin_iron_helmet",
+      "goblin_iron_leggings",
+      "goblin_soul_boots",
+      "goblin_soul_chestplate",
+      "goblin_soul_helmet",
+      "goblin_soul_leggings",
+      "gold_boots",
+      "gold_chestplate",
+      "gold_helmet",
+      "gold_leggings",
+      "imperials_bandana",
+      "iron_boots",
+      "iron_chestplate",
+      "iron_helmet",
+      "iron_leggings",
+      "leaflet_boots",
+      "leaflet_chestplate",
+      "leaflet_helmet",
+      "leaflet_leggings",
+      "leather_dress_shoes",
+      "magical_pale_boots",
+      "magical_pale_chestplate",
+      "magical_pale_helmet",
+      "magical_pale_leggings",
+      "padded_goblin_boots",
+      "padded_goblin_chestplate",
+      "padded_goblin_helmet",
+      "padded_goblin_leggings",
+      "pale_skeletal_boots",
+      "pale_skeletal_chestplate",
+      "pale_skeletal_helmet",
+      "pale_skeletal_leggings",
+      "pig_hide_boots",
+      "pig_hide_chestplate",
+      "pig_hide_helmet",
+      "pig_hide_leggings",
+      "royal_boots",
+      "royal_chestplate",
+      "royal_crown",
+      "royal_deadeye_boots",
+      "royal_deadeye_chestplate",
+      "royal_deadeye_helmet",
+      "royal_deadeye_leggings",
+      "royal_leggings",
+      "royal_oracle_boots",
+      "royal_oracle_chestplate",
+      "royal_oracle_helmet",
+      "royal_oracle_leggings",
+      "royal_vanguard_boots",
+      "royal_vanguard_chestplate",
+      "royal_vanguard_helmet",
+      "royal_vanguard_leggings",
+      "soul_infused_clock_boots",
+      "soul_infused_clock_chestplate",
+      "soul_infused_clock_helmet",
+      "soul_infused_clock_leggings",
+      "stone_boots",
+      "stone_chestplate",
+      "stone_helmet",
+      "stone_leggings",
+      "toxin_boots",
+      "toxin_chestplate",
+      "toxin_helmet",
+      "toxin_leggings",
+      "tuxedo_top",
+      "vampiric_boots",
+      "vampiric_chestplate",
+      "vampiric_helmet",
+      "vampiric_leggings",
+      "wooden_boots",
+      "wooden_chestplate",
+      "wooden_helmet",
+      "wooden_leggings",
+      "wool_boots",
+      "wool_chestplate",
+      "wool_helmet",
+      "wool_leggings"
+    ]
+  },
+  {
+    "id": "hex_tungsten_bracing",
+    "title": "Tungsten Bracing",
+    "subtitle": "The Hex",
+    "lines": [
+      "Combat armor",
+      "+0.05 Health per use",
+      "Limit • 5 per item",
+      "Apply via The Hex.",
+      "Journey • Free from The Hex after researching this material."
+    ],
+    "inputs": [
+      {
+        "id": "tungsten_bracing",
+        "count": 1
+      }
+    ],
+    "related": [
+      "arachnid_boots",
+      "arachnid_chestplate",
+      "arachnid_helmet",
+      "arachnid_leggings",
+      "clock_boots",
+      "clock_chestplate",
+      "clock_helmet",
+      "clock_leggings",
+      "coal_boots",
+      "coal_chestplate",
+      "coal_helmet",
+      "coal_leggings",
+      "cobalt_boots",
+      "cobalt_chestplate",
+      "cobalt_helmet",
+      "cobalt_leggings",
+      "copper_boots",
+      "copper_chestplate",
+      "copper_helmet",
+      "copper_leggings",
+      "corrupt_boots",
+      "corrupt_chestplate",
+      "corrupt_helmet",
+      "corrupt_leggings",
+      "dress_pants",
+      "energetic_vampiric_boots",
+      "energetic_vampiric_chestplate",
+      "energetic_vampiric_helmet",
+      "energetic_vampiric_leggings",
+      "fallen_godly_boots",
+      "fallen_godly_breastmail",
+      "fallen_godly_helm",
+      "fallen_godly_legs",
+      "flamin_hot_boots",
+      "flamin_hot_chestplate",
+      "flamin_hot_helmet",
+      "flamin_hot_leggings",
+      "formal_overcoat",
+      "frostbitten_boots",
+      "frostbitten_chestplate",
+      "frostbitten_helm",
+      "frostbitten_leggings",
+      "goblin_iron_boots",
+      "goblin_iron_chestplate",
+      "goblin_iron_helmet",
+      "goblin_iron_leggings",
+      "goblin_soul_boots",
+      "goblin_soul_chestplate",
+      "goblin_soul_helmet",
+      "goblin_soul_leggings",
+      "gold_boots",
+      "gold_chestplate",
+      "gold_helmet",
+      "gold_leggings",
+      "imperials_bandana",
+      "iron_boots",
+      "iron_chestplate",
+      "iron_helmet",
+      "iron_leggings",
+      "leaflet_boots",
+      "leaflet_chestplate",
+      "leaflet_helmet",
+      "leaflet_leggings",
+      "leather_dress_shoes",
+      "magical_pale_boots",
+      "magical_pale_chestplate",
+      "magical_pale_helmet",
+      "magical_pale_leggings",
+      "padded_goblin_boots",
+      "padded_goblin_chestplate",
+      "padded_goblin_helmet",
+      "padded_goblin_leggings",
+      "pale_skeletal_boots",
+      "pale_skeletal_chestplate",
+      "pale_skeletal_helmet",
+      "pale_skeletal_leggings",
+      "pig_hide_boots",
+      "pig_hide_chestplate",
+      "pig_hide_helmet",
+      "pig_hide_leggings",
+      "royal_boots",
+      "royal_chestplate",
+      "royal_crown",
+      "royal_deadeye_boots",
+      "royal_deadeye_chestplate",
+      "royal_deadeye_helmet",
+      "royal_deadeye_leggings",
+      "royal_leggings",
+      "royal_oracle_boots",
+      "royal_oracle_chestplate",
+      "royal_oracle_helmet",
+      "royal_oracle_leggings",
+      "royal_vanguard_boots",
+      "royal_vanguard_chestplate",
+      "royal_vanguard_helmet",
+      "royal_vanguard_leggings",
+      "soul_infused_clock_boots",
+      "soul_infused_clock_chestplate",
+      "soul_infused_clock_helmet",
+      "soul_infused_clock_leggings",
+      "stone_boots",
+      "stone_chestplate",
+      "stone_helmet",
+      "stone_leggings",
+      "toxin_boots",
+      "toxin_chestplate",
+      "toxin_helmet",
+      "toxin_leggings",
+      "tuxedo_top",
+      "vampiric_boots",
+      "vampiric_chestplate",
+      "vampiric_helmet",
+      "vampiric_leggings",
+      "wooden_boots",
+      "wooden_chestplate",
+      "wooden_helmet",
+      "wooden_leggings",
+      "wool_boots",
+      "wool_chestplate",
+      "wool_helmet",
+      "wool_leggings"
+    ]
+  },
+  {
+    "id": "hex_magical_weave",
+    "title": "Magical Weave",
+    "subtitle": "The Hex",
+    "lines": [
+      "Melee weapons",
+      "+0.5 Strength per use",
+      "Limit • 2 per item",
+      "Apply via The Hex.",
+      "Journey • Free from The Hex after researching this material."
+    ],
+    "inputs": [
+      {
+        "id": "magical_weave",
+        "count": 1
+      }
+    ],
+    "related": [
+      "arachnid_fang",
+      "blood_soaked_sword",
+      "candy_cane",
+      "crowncleaver_sword",
+      "dark_auction_parry_sword",
+      "doombringer",
+      "energetic_vampiric_dagger",
+      "forgotten_sword",
+      "fossilized_sword",
+      "fractured_blade",
+      "frosted_over_dagger",
+      "goblin_soul_dagger",
+      "goblin_soul_sword",
+      "gold_sword",
+      "iron_sword",
+      "iron_weighted_sword",
+      "leaflet_sword",
+      "moss_infested_pale_sword",
+      "mutton_club",
+      "pale_greatsword",
+      "rekindled_sword",
+      "rough_pale_sword",
+      "royalty_foil",
+      "stone_spear",
+      "the_sting",
+      "vampiric_dagger",
+      "waterfury_sword"
+    ]
+  },
+  {
+    "id": "hex_pale_oak_charm",
+    "title": "Pale Oak Charm",
+    "subtitle": "The Hex",
+    "lines": [
+      "Helmets",
+      "+0.5 Luck per use",
+      "Limit • 1 per item",
+      "Apply via The Hex.",
+      "Journey • Free from The Hex after researching this material."
+    ],
+    "inputs": [
+      {
+        "id": "pale_oak_charm",
+        "count": 1
+      }
+    ],
+    "related": [
+      "abyssal_helmet",
+      "advanced_gardener_helmet",
+      "arachnid_helmet",
+      "bark_helmet",
+      "bloody_fish_skin_helmet",
+      "clock_helmet",
+      "coal_helmet",
+      "copper_helmet",
+      "corrupt_helmet",
+      "dark_oak_helmet",
+      "decent_mining_helmet",
+      "diamond_helmet",
+      "elite_mining_helmet",
+      "energetic_vampiric_helmet",
+      "fallen_godly_helm",
+      "fish_skin_helmet",
+      "fishermans_cap",
+      "flamin_hot_helmet",
+      "foraging_master_helmet",
+      "fragmented_helmet",
+      "frostbitten_helm",
+      "gardening_helmet",
+      "gemstone_helmet",
+      "glowing_dark_oak_helmet",
+      "glowing_spruce_helmet",
+      "goblin_iron_helmet",
+      "goblin_soul_helmet",
+      "godly_mining_helmet",
+      "gold_helmet",
+      "hallucinogenic_helmet",
+      "icicle_helmet",
+      "imperials_bandana",
+      "infernal_helmet",
+      "insane_mining_helmet",
+      "intricate_mining_helmet",
+      "iron_helmet",
+      "jellyfish_helmet",
+      "lapis_helmet",
+      "light_mining_helmet",
+      "lucky_fish_skin_helmet",
+      "magical_pale_helmet",
+      "medicore_mining_helmet",
+      "mithril_helmet",
+      "nickel_helmet",
+      "padded_goblin_helmet",
+      "pale_oak_helmet",
+      "pale_skeletal_helmet",
+      "pig_hide_helmet",
+      "rare_fish_skin_helmet",
+      "redstone_helmet",
+      "refined_pale_oak_helmet",
+      "refractal_helmet",
+      "riptide_helmet",
+      "royal_crown",
+      "royal_deadeye_helmet",
+      "royal_miners_crown",
+      "royal_oracle_helmet",
+      "royal_vanguard_helmet",
+      "santa_hat",
+      "singularity_dark_oak_helmet",
+      "singularity_spruce_helmet",
+      "soul_infused_clock_helmet",
+      "spruce_helmet",
+      "stinger_helmet",
+      "stone_helmet",
+      "the_holy_helmet",
+      "toxin_helmet",
+      "tuxedo_top",
+      "undead_bandit_mage_helmet",
+      "vampiric_helmet",
+      "vision_helmet",
+      "wool_helmet"
+    ]
+  },
+  {
+    "id": "hex_frozen_pickhead",
+    "title": "Frozen Pickhead",
+    "subtitle": "The Hex",
+    "lines": [
+      "Mining pickaxes and drills",
+      "+5 Mining Fortune per use",
+      "Limit • 2 per item",
+      "Apply via The Hex.",
+      "Journey • Free from The Hex after researching this material."
+    ],
+    "inputs": [
+      {
+        "id": "frozen_pickhead",
+        "count": 1
+      }
+    ],
+    "related": [
+      "basic_drill",
+      "coalbliterator_drill",
+      "cobalt_pickaxe",
+      "copper_pickaxe",
+      "coreinfused_pickaxe",
+      "diamond_drill",
+      "gemstone_drill",
+      "gemstone_pickaxe",
+      "gold_pickaxe",
+      "infernal_drill",
+      "infernal_pickaxe",
+      "iron_pickaxe",
+      "lapis_drill",
+      "mithril_drill",
+      "nickel_drill",
+      "overly_plated_drill",
+      "redstone_drill",
+      "redstone_pickaxe",
+      "steelrefined_pickaxe",
+      "tungsten_pickaxe"
+    ]
+  },
+  {
+    "id": "hex_hallucinogenic_resin",
+    "title": "Hallucinogenic Resin",
+    "subtitle": "The Hex",
+    "lines": [
+      "Foraging axes",
+      "+2 Felling Power per use",
+      "Limit • 5 per item",
+      "Apply via The Hex.",
+      "Journey • Free from The Hex after researching this material."
+    ],
+    "inputs": [
+      {
+        "id": "hallucinogenic_resin",
+        "count": 1
+      }
+    ],
+    "related": [
+      "amalgamated_axe",
+      "dark_oak_refined_axe",
+      "dark_oak_singularity_axe",
+      "enchanted_dark_oak_axe",
+      "enhanced_pale_axe",
+      "enhanced_stone_axe",
+      "magical_axe",
+      "pale_magic_axe",
+      "rough_stone_axe",
+      "rough_wooden_axe",
+      "stone_axe",
+      "wooden_axe"
+    ]
+  },
+  {
+    "id": "hex_pale_heart_hook",
+    "title": "Pale Heart Hook",
+    "subtitle": "The Hex",
+    "lines": [
+      "Fishing rods",
+      "+0.5 Fishing Damage per use",
+      "Limit • 2 per item",
+      "Apply via The Hex.",
+      "Journey • Free from The Hex after researching this material."
+    ],
+    "inputs": [
+      {
+        "id": "pale_heart_hook",
+        "count": 1
+      }
+    ],
+    "related": [
+      "abyssal_fishing_rod",
+      "angler_fishing_rod",
+      "blob_fishing_rod",
+      "bloody_fishing_rod",
+      "boring_fishing_rod",
+      "carp_fishing_rod",
+      "chub_fishing_rod",
+      "cod_fishing_rod",
+      "fragmented_fishing_rod",
+      "goblin_iron_fishing_rod",
+      "hallucinogenic_fishing_rod",
+      "herring_fishing_rod",
+      "jelly_fishing_rod",
+      "pale_fishing_rod",
+      "refractal_fishing_rod",
+      "riptide_fishing_rod",
+      "stinger_fishing_rod",
+      "sunfish_fishing_rod"
+    ]
+  },
+  {
+    "id": "hex_weapon_plating",
+    "title": "Weapon Plating",
+    "subtitle": "The Hex",
+    "lines": [
+      "Non-relic gear with Damage",
+      "+1 Damage ×1",
+      "Apply via The Hex.",
+      "Journey • Free from The Hex after researching this material."
+    ],
+    "inputs": [
+      {
+        "id": "weapon_plating",
+        "count": 1
+      }
+    ],
+    "related": [
+      "advanced_gardener_boots",
+      "advanced_gardener_chestplate",
+      "advanced_gardener_helmet",
+      "advanced_gardener_leggings",
+      "arachnid_boots",
+      "arachnid_chestplate",
+      "arachnid_fang",
+      "arachnid_helmet",
+      "arachnid_leggings",
+      "blood_soaked_sword",
+      "broken_dagger",
+      "candy_cane",
+      "coal_boots",
+      "coal_helmet",
+      "coal_leggings",
+      "crowncleaver_sword",
+      "dark_auction_parry_sword",
+      "doombringer",
+      "energetic_vampiric_dagger",
+      "energetic_vampiric_staff",
+      "forgotten_sword",
+      "fossilized_sword",
+      "fractured_blade",
+      "frosted_over_dagger",
+      "goblin_soul_dagger",
+      "goblin_soul_sword",
+      "gold_sword",
+      "imperials_bandana",
+      "iron_sword",
+      "iron_weighted_sword",
+      "leaflet_sword",
+      "moss_infested_pale_sword",
+      "mutton_club",
+      "pale_greatsword",
+      "pig_sword",
+      "rekindled_sword",
+      "rough_pale_sword",
+      "royalty_foil",
+      "soul_infused_clock_boots",
+      "soul_infused_clock_chestplate",
+      "soul_infused_clock_helmet",
+      "soul_infused_clock_leggings",
+      "stone_spear",
+      "the_holy_helmet",
+      "the_sting",
+      "vampiric_dagger",
+      "vampiric_staff",
+      "waterfury_sword"
+    ]
+  },
+  {
+    "id": "hex_strength_plating",
+    "title": "Strength Plating",
+    "subtitle": "The Hex",
+    "lines": [
+      "Gear with a Strength stat",
+      "+2 Strength ×2",
+      "Apply via The Hex.",
+      "Journey • Free from The Hex after researching this material."
+    ],
+    "inputs": [
+      {
+        "id": "strength_plating",
+        "count": 1
+      }
+    ],
+    "related": [
+      "advanced_smithing_cape",
+      "arachnid_boots",
+      "arachnid_chestplate",
+      "arachnid_fang",
+      "arachnid_helmet",
+      "arachnid_leggings",
+      "arachnid_shortbow",
+      "bark_chestplate",
+      "bark_pants",
+      "blood_soaked_shortbow",
+      "blood_soaked_sword",
+      "candy_cane",
+      "clock_boots",
+      "clock_chestplate",
+      "clock_helmet",
+      "clock_leggings",
+      "clock_shortbow",
+      "corrupt_boots",
+      "corrupt_chestplate",
+      "corrupt_helmet",
+      "corrupt_leggings",
+      "crowncleaver_sword",
+      "dark_auction_parry_sword",
+      "decent_mining_boots",
+      "decent_mining_chestplate",
+      "decent_mining_helmet",
+      "decent_mining_leggings",
+      "diamond_boots",
+      "diamond_chestplate",
+      "diamond_helmet",
+      "diamond_leggings",
+      "doombringer",
+      "dress_pants",
+      "elite_mining_boots",
+      "elite_mining_chestplate",
+      "elite_mining_helmet",
+      "elite_mining_leggings",
+      "energetic_vampiric_boots",
+      "energetic_vampiric_chestplate",
+      "energetic_vampiric_dagger",
+      "energetic_vampiric_helmet",
+      "energetic_vampiric_leggings",
+      "energetic_vampiric_shortbow",
+      "fallen_godly_boots",
+      "fallen_godly_breastmail",
+      "fallen_godly_helm",
+      "fallen_godly_legs",
+      "flamin_hot_boots",
+      "flamin_hot_chestplate",
+      "flamin_hot_helmet",
+      "flamin_hot_leggings",
+      "foraging_cape",
+      "foraging_master_boots",
+      "foraging_master_helmet",
+      "foraging_master_leggings",
+      "forgotten_sword",
+      "formal_overcoat",
+      "fossilized_shortbow",
+      "fossilized_sword",
+      "fractured_blade",
+      "frostbitten_chestplate",
+      "frostbitten_leggings",
+      "frosted_over_dagger",
+      "gemstone_boots",
+      "gemstone_chestplate",
+      "gemstone_helmet",
+      "gemstone_leggings",
+      "goblin_iron_boots",
+      "goblin_iron_leggings",
+      "goblin_soul_boots",
+      "goblin_soul_dagger",
+      "goblin_soul_helmet",
+      "goblin_soul_leggings",
+      "godly_mining_boots",
+      "godly_mining_chestplate",
+      "godly_mining_helmet",
+      "godly_mining_leggings",
+      "gold_boots",
+      "gold_chestplate",
+      "gold_helmet",
+      "gold_leggings",
+      "ice_shortbow",
+      "infernal_boots",
+      "infernal_chestplate",
+      "infernal_helmet",
+      "infernal_leggings",
+      "insane_mining_boots",
+      "insane_mining_chestplate",
+      "insane_mining_helmet",
+      "insane_mining_leggings",
+      "intricate_mining_boots",
+      "intricate_mining_chestplate",
+      "intricate_mining_helmet",
+      "intricate_mining_leggings",
+      "iron_boots",
+      "iron_chestplate",
+      "iron_helmet",
+      "iron_leggings",
+      "iron_weighted_sword",
+      "kingspiercer_shortbow",
+      "lapis_boots",
+      "lapis_chestplate",
+      "lapis_helmet",
+      "lapis_leggings",
+      "leaflet_boots",
+      "leaflet_helmet",
+      "leather_dress_shoes",
+      "light_mining_boots",
+      "light_mining_chestplate",
+      "light_mining_helmet",
+      "light_mining_leggings",
+      "magical_pale_boots",
+      "magical_pale_chestplate",
+      "magical_pale_helmet",
+      "magical_pale_leggings",
+      "medicore_mining_boots",
+      "medicore_mining_chestplate",
+      "medicore_mining_helmet",
+      "medicore_mining_leggings",
+      "mithril_boots",
+      "mithril_chestplate",
+      "mithril_helmet",
+      "mithril_leggings",
+      "mutton_club",
+      "nickel_boots",
+      "nickel_chestplate",
+      "nickel_helmet",
+      "nickel_leggings",
+      "padded_goblin_boots",
+      "padded_goblin_chestplate",
+      "padded_goblin_helmet",
+      "padded_goblin_leggings",
+      "pale_greatsword",
+      "pale_oak_boots",
+      "pale_oak_chestplate",
+      "pale_oak_helmet",
+      "pale_oak_leggings",
+      "pale_skeletal_boots",
+      "pale_skeletal_chestplate",
+      "pale_skeletal_helmet",
+      "pale_skeletal_leggings",
+      "pig_hide_chestplate",
+      "redstone_boots",
+      "redstone_chestplate",
+      "redstone_helmet",
+      "redstone_leggings",
+      "refined_pale_oak_boots",
+      "refined_pale_oak_chestplate",
+      "refined_pale_oak_helmet",
+      "refined_pale_oak_leggings",
+      "rekindled_sword",
+      "rough_pale_sword",
+      "royal_boots",
+      "royal_chestplate",
+      "royal_crown",
+      "royal_deadeye_boots",
+      "royal_deadeye_chestplate",
+      "royal_deadeye_helmet",
+      "royal_deadeye_leggings",
+      "royal_leggings",
+      "royal_miners_crown",
+      "royal_oracle_boots",
+      "royal_oracle_chestplate",
+      "royal_oracle_helmet",
+      "royal_oracle_leggings",
+      "royal_vanguard_boots",
+      "royal_vanguard_chestplate",
+      "royal_vanguard_helmet",
+      "royal_vanguard_leggings",
+      "royalty_foil",
+      "santa_hat",
+      "smithing_cape",
+      "soul_infused_clock_boots",
+      "soul_infused_clock_chestplate",
+      "soul_infused_clock_helmet",
+      "soul_infused_clock_leggings",
+      "soul_infused_clock_shortbow",
+      "stone_boots",
+      "stone_chestplate",
+      "stone_helmet",
+      "stone_leggings",
+      "stone_spear",
+      "talisman_infused_shortbow",
+      "the_holy_helmet",
+      "the_sting",
+      "toxin_boots",
+      "toxin_chestplate",
+      "toxin_helmet",
+      "toxin_leggings",
+      "tuxedo_top",
+      "undead_bandit_mage_boots",
+      "undead_bandit_mage_helmet",
+      "vampiric_boots",
+      "vampiric_chestplate",
+      "vampiric_dagger",
+      "vampiric_helmet",
+      "vampiric_leggings",
+      "vampiric_shortbow",
+      "waterfury_shortbow",
+      "waterfury_sword",
+      "wooden_boots",
+      "wooden_chestplate",
+      "wooden_helmet",
+      "wooden_leggings",
+      "wool_boots",
+      "wool_chestplate",
+      "wool_helmet",
+      "wool_leggings"
+    ]
+  },
+  {
+    "id": "hex_gardening_chip",
+    "title": "Gardening Chip",
+    "subtitle": "The Hex",
+    "lines": [
+      "Positive base Speed",
+      "+2 Speed ×3",
+      "Apply via The Hex.",
+      "Journey • Free from The Hex after researching this material."
+    ],
+    "inputs": [
+      {
+        "id": "gardening_chip",
+        "count": 1
+      }
+    ],
+    "related": [
+      "abyssal_boots",
+      "abyssal_chestplate",
+      "abyssal_helmet",
+      "abyssal_leggings",
+      "advanced_azalea_clippers",
+      "advanced_flower_clippers",
+      "advanced_gardener_boots",
+      "advanced_gardener_chestplate",
+      "advanced_gardener_helmet",
+      "advanced_gardener_leggings",
+      "advanced_mining_cape",
+      "advanced_pale_clippers",
+      "advanced_smithing_cape",
+      "amalgamated_axe",
+      "ancestral_scepter_wand",
+      "arachnid_boots",
+      "arachnid_chestplate",
+      "arachnid_fang",
+      "arachnid_helmet",
+      "arachnid_leggings",
+      "arachnid_shortbow",
+      "azalea_clippers",
+      "blood_soaked_shortbow",
+      "blood_soaked_sword",
+      "blood_soaked_wand",
+      "bloody_fish_skin_boots",
+      "bloody_fish_skin_chestplate",
+      "bloody_fish_skin_helmet",
+      "bloody_fish_skin_leggings",
+      "candy_cane",
+      "clock_boots",
+      "clock_chestplate",
+      "clock_helmet",
+      "clock_leggings",
+      "clock_shortbow",
+      "coal_boots",
+      "coal_chestplate",
+      "coal_helmet",
+      "coal_leggings",
+      "cobalt_boots",
+      "cobalt_chestplate",
+      "cobalt_helmet",
+      "cobalt_leggings",
+      "cobalt_pickaxe",
+      "cobalt_shortbow",
+      "copper_boots",
+      "copper_chestplate",
+      "copper_helmet",
+      "copper_leggings",
+      "copper_shortbow",
+      "coreinfused_pickaxe",
+      "corrupt_boots",
+      "corrupt_chestplate",
+      "corrupt_leggings",
+      "crowncleaver_sword",
+      "dark_auction_parry_sword",
+      "dark_oak_boots",
+      "dark_oak_chestplate",
+      "dark_oak_helmet",
+      "dark_oak_leggings",
+      "dark_oak_refined_axe",
+      "dark_oak_singularity_axe",
+      "decent_mining_boots",
+      "decent_mining_chestplate",
+      "decent_mining_helmet",
+      "decent_mining_leggings",
+      "diamond_boots",
+      "diamond_chestplate",
+      "diamond_helmet",
+      "diamond_leggings",
+      "dress_pants",
+      "elite_mining_boots",
+      "elite_mining_chestplate",
+      "elite_mining_helmet",
+      "elite_mining_leggings",
+      "enchanted_dark_oak_axe",
+      "energetic_vampiric_boots",
+      "energetic_vampiric_chestplate",
+      "energetic_vampiric_dagger",
+      "energetic_vampiric_helmet",
+      "energetic_vampiric_leggings",
+      "energetic_vampiric_shortbow",
+      "energetic_vampiric_staff",
+      "enhanced_pale_axe",
+      "enhanced_stone_axe",
+      "error_cape",
+      "fallen_godly_boots",
+      "fallen_godly_breastmail",
+      "fallen_godly_helm",
+      "fallen_godly_legs",
+      "fishing_cape",
+      "flamin_hot_boots",
+      "flamin_hot_chestplate",
+      "flamin_hot_helmet",
+      "flamin_hot_leggings",
+      "flower_clippers",
+      "foraging_cape",
+      "foraging_master_boots",
+      "foraging_master_helmet",
+      "foraging_master_leggings",
+      "forgotten_sword",
+      "formal_overcoat",
+      "fossilized_shortbow",
+      "fossilized_sword",
+      "fossilized_wand",
+      "fragmented_boots",
+      "fragmented_helmet",
+      "fragmented_leggings",
+      "frostbitten_boots",
+      "frostbitten_chestplate",
+      "frostbitten_helm",
+      "frostbitten_leggings",
+      "frosted_over_dagger",
+      "gardening_boots",
+      "gardening_chestplate",
+      "gardening_helmet",
+      "gardening_leggings",
+      "gemstone_boots",
+      "gemstone_chestplate",
+      "gemstone_helmet",
+      "gemstone_leggings",
+      "glowing_dark_oak_boots",
+      "glowing_dark_oak_chestplate",
+      "glowing_dark_oak_helmet",
+      "glowing_dark_oak_leggings",
+      "glowing_spruce_boots",
+      "glowing_spruce_chestplate",
+      "glowing_spruce_helmet",
+      "glowing_spruce_leggings",
+      "goblin_iron_boots",
+      "goblin_iron_chestplate",
+      "goblin_iron_helmet",
+      "goblin_iron_leggings",
+      "goblin_soul_axe",
+      "goblin_soul_boots",
+      "goblin_soul_chestplate",
+      "goblin_soul_dagger",
+      "goblin_soul_sword",
+      "godly_mining_boots",
+      "godly_mining_chestplate",
+      "godly_mining_helmet",
+      "godly_mining_leggings",
+      "gold_pickaxe",
+      "gold_sword",
+      "hallucinogenic_boots",
+      "hallucinogenic_chestplate",
+      "hallucinogenic_helmet",
+      "hallucinogenic_leggings",
+      "ice_shortbow",
+      "icicle_boots",
+      "icicle_helmet",
+      "icicle_leggings",
+      "imperials_bandana",
+      "infernal_boots",
+      "infernal_chestplate",
+      "infernal_helmet",
+      "infernal_leggings",
+      "insane_mining_boots",
+      "insane_mining_chestplate",
+      "insane_mining_helmet",
+      "insane_mining_leggings",
+      "intricate_mining_boots",
+      "intricate_mining_chestplate",
+      "intricate_mining_helmet",
+      "intricate_mining_leggings",
+      "iron_pickaxe",
+      "iron_sword",
+      "iron_weighted_wand",
+      "jellyfish_boots",
+      "jellyfish_chestplate",
+      "jellyfish_helmet",
+      "jellyfish_leggings",
+      "kingspiercer_shortbow",
+      "lapis_boots",
+      "lapis_chestplate",
+      "lapis_helmet",
+      "lapis_leggings",
+      "leaflet_sword",
+      "leather_dress_shoes",
+      "light_mining_boots",
+      "light_mining_chestplate",
+      "light_mining_helmet",
+      "light_mining_leggings",
+      "lucky_fish_skin_boots",
+      "lucky_fish_skin_chestplate",
+      "lucky_fish_skin_helmet",
+      "lucky_fish_skin_leggings",
+      "magical_axe",
+      "magical_pale_boots",
+      "magical_pale_chestplate",
+      "magical_pale_helmet",
+      "magical_pale_leggings",
+      "medicore_mining_boots",
+      "medicore_mining_chestplate",
+      "medicore_mining_helmet",
+      "medicore_mining_leggings",
+      "mining_cape",
+      "mithril_boots",
+      "mithril_chestplate",
+      "mithril_helmet",
+      "mithril_leggings",
+      "mutton_club",
+      "nickel_boots",
+      "nickel_chestplate",
+      "nickel_helmet",
+      "nickel_leggings",
+      "padded_goblin_boots",
+      "padded_goblin_chestplate",
+      "padded_goblin_helmet",
+      "padded_goblin_leggings",
+      "pale_clippers",
+      "pale_greatsword",
+      "pale_magic_axe",
+      "pale_oak_boots",
+      "pale_oak_chestplate",
+      "pale_oak_helmet",
+      "pale_oak_leggings",
+      "pale_skeletal_boots",
+      "pale_skeletal_chestplate",
+      "pale_skeletal_helmet",
+      "pale_skeletal_leggings",
+      "pig_hide_boots",
+      "pig_sword",
+      "rare_fish_skin_boots",
+      "rare_fish_skin_chestplate",
+      "rare_fish_skin_helmet",
+      "rare_fish_skin_leggings",
+      "redstone_boots",
+      "redstone_chestplate",
+      "redstone_helmet",
+      "redstone_leggings",
+      "refined_pale_oak_boots",
+      "refined_pale_oak_chestplate",
+      "refined_pale_oak_helmet",
+      "refined_pale_oak_leggings",
+      "refractal_boots",
+      "refractal_chestplate",
+      "refractal_helmet",
+      "refractal_leggings",
+      "refractal_shortbow",
+      "rekindled_sword",
+      "rekindled_wand",
+      "riptide_boots",
+      "riptide_chestplate",
+      "riptide_helmet",
+      "riptide_leggings",
+      "riptide_shortbow",
+      "rough_pale_sword",
+      "rough_stone_axe",
+      "rough_wooden_axe",
+      "royal_boots",
+      "royal_chestplate",
+      "royal_crown",
+      "royal_deadeye_boots",
+      "royal_deadeye_chestplate",
+      "royal_deadeye_helmet",
+      "royal_deadeye_leggings",
+      "royal_leggings",
+      "royal_miners_crown",
+      "royal_oracle_boots",
+      "royal_oracle_chestplate",
+      "royal_oracle_helmet",
+      "royal_oracle_leggings",
+      "royal_vanguard_boots",
+      "royal_vanguard_chestplate",
+      "royal_vanguard_helmet",
+      "royal_vanguard_leggings",
+      "royalty_foil",
+      "santa_hat",
+      "singularity_dark_oak_boots",
+      "singularity_dark_oak_chestplate",
+      "singularity_dark_oak_helmet",
+      "singularity_dark_oak_leggings",
+      "singularity_spruce_boots",
+      "singularity_spruce_chestplate",
+      "singularity_spruce_helmet",
+      "singularity_spruce_leggings",
+      "smithing_cape",
+      "soul_infused_clock_boots",
+      "soul_infused_clock_chestplate",
+      "soul_infused_clock_helmet",
+      "soul_infused_clock_leggings",
+      "soul_infused_clock_shortbow",
+      "spruce_boots",
+      "spruce_chestplate",
+      "spruce_helmet",
+      "spruce_leggings",
+      "steelrefined_pickaxe",
+      "stinger_boots",
+      "stinger_chestplate",
+      "stinger_helmet",
+      "stinger_leggings",
+      "stone_axe",
+      "stone_spear",
+      "talisman_infused_shortbow",
+      "the_holy_helmet",
+      "the_sting",
+      "toxin_boots",
+      "toxin_chestplate",
+      "toxin_helmet",
+      "toxin_leggings",
+      "tungsten_pickaxe",
+      "tuxedo_top",
+      "vampiric_boots",
+      "vampiric_chestplate",
+      "vampiric_dagger",
+      "vampiric_helmet",
+      "vampiric_leggings",
+      "vampiric_shortbow",
+      "vampiric_staff",
+      "vision_boots",
+      "vision_chestplate",
+      "vision_helmet",
+      "vision_leggings",
+      "waterfury_shortbow",
+      "waterfury_sword",
+      "wooden_axe",
+      "wooden_boots",
+      "wooden_chestplate",
+      "wooden_leggings",
+      "wooden_wand",
+      "wool_boots",
+      "wool_chestplate",
+      "wool_helmet",
+      "wool_leggings"
+    ]
+  },
+  {
+    "id": "hex_haste_augment",
+    "title": "Haste Augment",
+    "subtitle": "The Hex",
+    "lines": [
+      "Any axe",
+      "+1 Efficiency ×1",
+      "Apply via The Hex.",
+      "Journey • Free from The Hex after researching this material."
+    ],
+    "inputs": [
+      {
+        "id": "haste_augment",
+        "count": 1
+      }
+    ],
+    "related": [
+      "amalgamated_axe",
+      "broken_axe",
+      "dark_oak_refined_axe",
+      "dark_oak_singularity_axe",
+      "enchanted_dark_oak_axe",
+      "enhanced_pale_axe",
+      "enhanced_stone_axe",
+      "goblin_soul_axe",
+      "magical_axe",
+      "pale_magic_axe",
+      "rough_stone_axe",
+      "rough_wooden_axe",
+      "stone_axe",
+      "wooden_axe"
+    ]
+  },
+  {
+    "id": "hex_dark_oak_augment",
+    "title": "Dark Oak Augment",
+    "subtitle": "The Hex",
+    "lines": [
+      "Stone or iron axe",
+      "+1 Efficiency ×1",
+      "Apply via The Hex.",
+      "Journey • Free from The Hex after researching this material."
+    ],
+    "inputs": [
+      {
+        "id": "dark_oak_augment",
+        "count": 1
+      }
+    ],
+    "related": [
+      "amalgamated_axe",
+      "dark_oak_refined_axe",
+      "dark_oak_singularity_axe",
+      "enchanted_dark_oak_axe",
+      "enhanced_pale_axe",
+      "enhanced_stone_axe",
+      "magical_axe",
+      "pale_magic_axe"
+    ]
+  },
+  {
+    "id": "hex_magical_augment",
+    "title": "Magical Augment",
+    "subtitle": "The Hex",
+    "lines": [
+      "Iron axe",
+      "+1 Efficiency ×1",
+      "Apply via The Hex.",
+      "Journey • Free from The Hex after researching this material."
+    ],
+    "inputs": [
+      {
+        "id": "magical_augment",
+        "count": 1
+      }
+    ],
+    "related": [
+      "enhanced_pale_axe",
+      "magical_axe",
+      "pale_magic_axe"
+    ]
+  },
+  {
+    "id": "hex_proficiently_terrestrial_melon",
+    "title": "Proficiently Terrestrial Melon",
+    "subtitle": "The Hex",
+    "lines": [
+      "Non-relic gear with Fishing Speed",
+      "+10% ×1",
+      "Apply via The Hex.",
+      "Journey • Free from The Hex after researching this material."
+    ],
+    "inputs": [
+      {
+        "id": "proficiently_terrestrial_melon",
+        "count": 1
+      }
+    ],
+    "related": [
+      "abyssal_boots",
+      "abyssal_chestplate",
+      "abyssal_fishing_rod",
+      "abyssal_helmet",
+      "abyssal_leggings",
+      "angler_fishing_rod",
+      "blob_fishing_rod",
+      "bloody_fish_skin_boots",
+      "bloody_fish_skin_chestplate",
+      "bloody_fish_skin_helmet",
+      "bloody_fish_skin_leggings",
+      "bloody_fishing_rod",
+      "boring_fishing_rod",
+      "carp_fishing_rod",
+      "chub_fishing_rod",
+      "cod_fishing_rod",
+      "fish_skin_boots",
+      "fish_skin_chestplate",
+      "fish_skin_helmet",
+      "fish_skin_leggings",
+      "fishermans_boots",
+      "fishermans_cap",
+      "fishermans_pants",
+      "fishermans_top",
+      "fishing_cape",
+      "fragmented_boots",
+      "fragmented_fishing_rod",
+      "fragmented_helmet",
+      "fragmented_leggings",
+      "goblin_iron_fishing_rod",
+      "hallucinogenic_boots",
+      "hallucinogenic_chestplate",
+      "hallucinogenic_fishing_rod",
+      "hallucinogenic_helmet",
+      "hallucinogenic_leggings",
+      "herring_fishing_rod",
+      "icicle_boots",
+      "icicle_helmet",
+      "icicle_leggings",
+      "jelly_fishing_rod",
+      "jellyfish_boots",
+      "jellyfish_chestplate",
+      "jellyfish_helmet",
+      "jellyfish_leggings",
+      "lucky_fish_skin_boots",
+      "lucky_fish_skin_chestplate",
+      "lucky_fish_skin_helmet",
+      "lucky_fish_skin_leggings",
+      "pale_fishing_rod",
+      "rare_fish_skin_boots",
+      "rare_fish_skin_chestplate",
+      "rare_fish_skin_helmet",
+      "rare_fish_skin_leggings",
+      "refractal_boots",
+      "refractal_chestplate",
+      "refractal_fishing_rod",
+      "refractal_helmet",
+      "refractal_leggings",
+      "riptide_boots",
+      "riptide_chestplate",
+      "riptide_fishing_rod",
+      "riptide_helmet",
+      "riptide_leggings",
+      "stinger_boots",
+      "stinger_chestplate",
+      "stinger_fishing_rod",
+      "stinger_helmet",
+      "stinger_leggings",
+      "sunfish_fishing_rod",
+      "the_holy_helmet",
+      "vision_boots",
+      "vision_chestplate",
+      "vision_helmet",
+      "vision_leggings"
+    ]
+  },
+  {
+    "id": "hex_depth_strider_ii_book",
+    "title": "Depth Strider II Book",
+    "subtitle": "The Hex",
+    "lines": [
+      "Fishing boots with Fishing Speed",
+      "Depth Strider II",
+      "Apply via The Hex.",
+      "Journey • Free from The Hex after researching this material."
+    ],
+    "inputs": [
+      {
+        "id": "depth_strider_ii_book",
+        "count": 1
+      }
+    ],
+    "related": [
+      "abyssal_boots",
+      "bloody_fish_skin_boots",
+      "fish_skin_boots",
+      "fragmented_boots",
+      "hallucinogenic_boots",
+      "icicle_boots",
+      "jellyfish_boots",
+      "lucky_fish_skin_boots",
+      "rare_fish_skin_boots",
+      "refractal_boots",
+      "riptide_boots",
+      "stinger_boots",
+      "vision_boots"
+    ]
+  },
+  {
+    "id": "hex_pickaxe/drill_polish",
+    "title": "Pickaxe/Drill Polish",
+    "subtitle": "The Hex",
+    "lines": [
+      "Mining picks and drills",
+      "+10 Mining Fortune ×1",
+      "Apply via The Hex."
+    ],
+    "inputs": [
+      {
+        "id": "pickaxe/drill_polish",
+        "count": 1
+      }
+    ],
+    "related": [
+      "basic_drill",
+      "coalbliterator_drill",
+      "cobalt_pickaxe",
+      "copper_pickaxe",
+      "coreinfused_pickaxe",
+      "diamond_drill",
+      "gemstone_drill",
+      "gemstone_pickaxe",
+      "gold_pickaxe",
+      "infernal_drill",
+      "infernal_pickaxe",
+      "iron_pickaxe",
+      "lapis_drill",
+      "mithril_drill",
+      "nickel_drill",
+      "overly_plated_drill",
+      "redstone_drill",
+      "redstone_pickaxe",
+      "steelrefined_pickaxe",
+      "tungsten_pickaxe"
+    ]
+  },
+  {
+    "id": "hex_refinement_crystal",
+    "title": "Refinement Crystal",
+    "subtitle": "The Hex",
+    "lines": [
+      "Mining picks and drills",
+      "+25 Mining Fortune ×1",
+      "Apply via The Hex.",
+      "Journey • Free from The Hex after researching this material."
+    ],
+    "inputs": [
+      {
+        "id": "refinement_crystal",
+        "count": 1
+      }
+    ],
+    "related": [
+      "basic_drill",
+      "coalbliterator_drill",
+      "cobalt_pickaxe",
+      "copper_pickaxe",
+      "coreinfused_pickaxe",
+      "diamond_drill",
+      "gemstone_drill",
+      "gemstone_pickaxe",
+      "gold_pickaxe",
+      "infernal_drill",
+      "infernal_pickaxe",
+      "iron_pickaxe",
+      "lapis_drill",
+      "mithril_drill",
+      "nickel_drill",
+      "overly_plated_drill",
+      "redstone_drill",
+      "redstone_pickaxe",
+      "steelrefined_pickaxe",
+      "tungsten_pickaxe"
+    ]
+  },
+  {
+    "id": "baits_on-cast0",
+    "title": "Bait Sack",
+    "subtitle": "On-Cast selection",
+    "lines": [
+      "Choose one stored bait.",
+      "Fishing requirements apply.",
+      "Use the selected bait at this stage of fishing.",
+      "Empty stock stops that selection."
+    ],
+    "inputs": [
+      {
+        "id": "cod_bait",
+        "count": 1
+      },
+      {
+        "id": "sunfish_bait",
+        "count": 1
+      },
+      {
+        "id": "shrimp_bait",
+        "count": 1
+      },
+      {
+        "id": "riptide_bait",
+        "count": 1
+      },
+      {
+        "id": "blob_bait",
+        "count": 1
+      },
+      {
+        "id": "moss_infested_swamp_bait",
+        "count": 1
+      }
+    ],
+    "related": [
+      "bait_sack"
+    ]
+  },
+  {
+    "id": "baits_on-pull0",
+    "title": "Bait Sack",
+    "subtitle": "On-Pull selection",
+    "lines": [
+      "Choose one stored bait.",
+      "Fishing requirements apply.",
+      "Use the selected bait at this stage of fishing.",
+      "Empty stock stops that selection."
+    ],
+    "inputs": [
+      {
+        "id": "chub_bait",
+        "count": 1
+      },
+      {
+        "id": "abyssal_bait",
+        "count": 1
+      },
+      {
+        "id": "dream_bait",
+        "count": 1
+      }
+    ],
+    "related": [
+      "bait_sack"
+    ]
+  },
+  {
+    "id": "baits_on-catch0",
+    "title": "Bait Sack",
+    "subtitle": "On-Catch selection",
+    "lines": [
+      "Choose one stored bait.",
+      "Fishing requirements apply.",
+      "Use the selected bait at this stage of fishing.",
+      "Empty stock stops that selection."
+    ],
+    "inputs": [
+      {
+        "id": "anchor_bait",
+        "count": 1
+      },
+      {
+        "id": "carp_bait",
+        "count": 1
+      },
+      {
+        "id": "herring_bait",
+        "count": 1
+      },
+      {
+        "id": "bloody_fish_bait",
+        "count": 1
+      },
+      {
+        "id": "snow_bait",
+        "count": 1
+      },
+      {
+        "id": "refractal_bait",
+        "count": 1
+      },
+      {
+        "id": "angler_bait",
+        "count": 1
+      }
+    ],
+    "related": [
+      "bait_sack"
+    ]
+  },
+  {
+    "id": "baits_on-catch7",
+    "title": "Bait Sack",
+    "subtitle": "On-Catch selection",
+    "lines": [
+      "Choose one stored bait.",
+      "Fishing requirements apply.",
+      "Use the selected bait at this stage of fishing.",
+      "Empty stock stops that selection."
+    ],
+    "inputs": [
+      {
+        "id": "void_bait",
+        "count": 1
+      },
+      {
+        "id": "jellyfish_bait",
+        "count": 1
+      },
+      {
+        "id": "fragmented_bait",
+        "count": 1
+      },
+      {
+        "id": "ice_bait",
+        "count": 1
+      },
+      {
+        "id": "swamp_bait",
+        "count": 1
+      },
+      {
+        "id": "lost_dream_bait",
+        "count": 1
+      },
+      {
+        "id": "hallucinogenic_bait",
+        "count": 1
+      }
+    ],
+    "related": [
+      "bait_sack"
+    ]
+  }
+]

@@ -3,6 +3,7 @@ package com.legendsrpg.jei.recipe;
 import com.legendsrpg.jei.data.CraftingRecipeData;
 import com.legendsrpg.jei.data.DropRecipeData;
 import com.legendsrpg.jei.data.ForgeRecipeData;
+import com.legendsrpg.jei.data.GuideData;
 import com.legendsrpg.jei.data.ItemInfoRecipeData;
 import com.legendsrpg.jei.data.OreForgeRecipeData;
 import com.legendsrpg.jei.data.RawMaterialsRecipeData;
@@ -16,6 +17,8 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 public final class LegendsRecipeTypes {
+	public static final IRecipeType<GuideData> PROGRESSION =
+		IRecipeType.create("legendsrpg_jei", "progression", GuideData.class);
 	public static final IRecipeType<CraftingRecipeData> CRAFTING =
 		IRecipeType.create("legendsrpg_jei", "crafting", CraftingRecipeData.class);
 	public static final IRecipeType<RawMaterialsRecipeData> RAW_MATERIALS =

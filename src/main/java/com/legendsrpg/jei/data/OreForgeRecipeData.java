@@ -9,7 +9,8 @@ public record OreForgeRecipeData(
 	double multiplier,
 	int baseAmount,
 	int baseTime,
-	int coalCost
+	int coalCost,
+	boolean expert
 ) {
 	public OreForgeRecipeData {
 		index = Math.max(1, index);
@@ -31,6 +32,11 @@ public record OreForgeRecipeData(
 	}
 
 	public int minutesAt(int forgeLevel) {
+		int minutes = baseMinutesAt(forgeLevel);
+		return expert ? (int) Math.ceil(minutes * 1.25D) : minutes;
+	}
+
+	private int baseMinutesAt(int forgeLevel) {
 		int level = clampLevel(forgeLevel);
 		int minutes = baseTime;
 		if (level >= 2) minutes--;
@@ -39,7 +45,7 @@ public record OreForgeRecipeData(
 	}
 
 	public int smithingXpAt(int forgeLevel) {
-		long value = (long) minutesAt(forgeLevel)
+		long value = (long) baseMinutesAt(forgeLevel)
 			* amountAt(forgeLevel)
 			* (long) Math.ceil(multiplier * 1.25D);
 		return (int) Math.min(Integer.MAX_VALUE, value);

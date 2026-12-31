@@ -38,7 +38,11 @@ public final class MobDropCategory implements IRecipeCategory<DropRecipeData> {
 		CompactItemStackRenderer.apply(builder.addInputSlot(28, 49).setStandardSlotBackground())
 			.add(ItemStackFactory.createVisual(recipe.icon(), 1));
 		CompactItemStackRenderer.apply(builder.addOutputSlot(139, 49).setStandardSlotBackground())
-			.add(ItemStackFactory.create(recipe.output().id(), recipe.output().count()));
+			.add(ItemStackFactory.create(recipe.output().id(), recipe.output().count()))
+			.addRichTooltipCallback((view, tooltip) -> {
+				CategoryUi.line(tooltip, recipe.amountText() + "× • " + formatChance(recipe.chance()) + "%", ChatFormatting.GOLD);
+				for (String note : recipe.notes()) CategoryUi.line(tooltip, note, ChatFormatting.AQUA);
+			});
 	}
 
 	@Override
@@ -64,7 +68,8 @@ public final class MobDropCategory implements IRecipeCategory<DropRecipeData> {
 		CategoryUi.line(tooltip, "Area: " + recipe.location(), ChatFormatting.GRAY);
 		if (recipe.coords() != null && !recipe.coords().isBlank()) CategoryUi.line(tooltip, recipe.coords(), ChatFormatting.DARK_GRAY);
 		CategoryUi.line(tooltip, "Drop chance: " + formatChance(recipe.chance()) + "%", ChatFormatting.GOLD);
-		CategoryUi.line(tooltip, "Amount: " + recipe.amount(), ChatFormatting.YELLOW);
+		CategoryUi.line(tooltip, "Amount: " + recipe.amountText(), ChatFormatting.YELLOW);
+		for (String note : recipe.notes()) CategoryUi.line(tooltip, note, ChatFormatting.AQUA);
 	}
 
 	private static RecipeSnapshot snapshot(DropRecipeData recipe) {
@@ -75,5 +80,5 @@ public final class MobDropCategory implements IRecipeCategory<DropRecipeData> {
 	@Override public Identifier getIdentifier(DropRecipeData recipe) {
 		return Identifier.fromNamespaceAndPath("legendsrpg_jei", "mob_drop/" + CategoryUi.sanitize(recipe.id()));
 	}
-	private static String formatChance(double chance) { return chance == Math.rint(chance) ? Long.toString(Math.round(chance)) : Double.toString(chance); }
+	private static String formatChance(double chance) { return java.math.BigDecimal.valueOf(chance).stripTrailingZeros().toPlainString(); }
 }

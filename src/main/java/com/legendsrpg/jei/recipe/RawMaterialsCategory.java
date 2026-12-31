@@ -38,9 +38,10 @@ public final class RawMaterialsCategory implements IRecipeCategory<RawMaterialsR
 	public void setRecipe(IRecipeLayoutBuilder builder, RawMaterialsRecipeData recipe, IFocusGroup focuses) {
 		int index = 0;
 		for (IngredientDefinition input : recipe.rawInputs()) {
-			if (index >= 25) break;
-			int x = 14 + (index % 5) * 23;
-			int y = 40 + (index / 5) * 22;
+			boolean wide = recipe.rawInputs().size() > 25;
+			int columns = wide ? 6 : 5;
+			int x = (wide ? 9 : 14) + index % columns * (wide ? 18 : 22);
+			int y = 39 + (index / columns) * 22;
 			CompactItemStackRenderer.apply(builder.addInputSlot(x, y).setStandardSlotBackground())
 				.add(ItemStackFactory.createIngredient(input));
 			index++;
@@ -49,7 +50,7 @@ public final class RawMaterialsCategory implements IRecipeCategory<RawMaterialsR
 			.add(ItemStackFactory.create(recipe.output().id(), recipe.output().count()))
 			.addRichTooltipCallback((view, tooltip) -> {
 				CategoryUi.blank(tooltip);
-				CategoryUi.line(tooltip, "Fully expanded raw resource total", ChatFormatting.AQUA);
+				CategoryUi.line(tooltip, recipe.source(), ChatFormatting.AQUA);
 			});
 	}
 
@@ -62,7 +63,7 @@ public final class RawMaterialsCategory implements IRecipeCategory<RawMaterialsR
 	@Override
 	public void draw(RawMaterialsRecipeData recipe, IRecipeSlotsView slots, GuiGraphicsExtractor graphics, double mouseX, double mouseY) {
 		CategoryUi.drawPanel(graphics, HEIGHT, ACCENT, "raw");
-		CategoryUi.drawArrow(graphics, 116, 78, 0xff8baec6);
+		CategoryUi.drawArrow(graphics, 119, 78, 0xff8baec6);
 		CategoryUi.drawActionButtons(graphics, snapshot(recipe), mouseX, mouseY, ACCENT);
 	}
 
